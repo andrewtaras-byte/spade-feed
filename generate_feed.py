@@ -130,7 +130,8 @@ def fetch_items(feeds, max_age_hours, limit):
         except Exception as error:
             log("feed error: %s (%s)" % (url, error))
             continue
-        for item in parsed.entries[:40]:
+              log("feed %s: http=%s entries=%d" % (url[:70], parsed.get("status"), len(parsed.entries))) 
+      for item in parsed.entries[:40]:
             link = item.get("link")
             title = strip_html(item.get("title", ""))
             if not link or not title:
@@ -154,12 +155,14 @@ def fetch_items(feeds, max_age_hours, limit):
 
 
 def fetch_closes(symbol, days=30):
+    ticker = {"^ndq": "^IXIC", "jpm.us": "JPM", "msft.us": "MSFT"}[symbol]
+    url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + quote(ticker) +
+           "?range=3mo&interval=1d")
     try:
-        response = requests.get("https://stooq.com/q/d/l/?s=%s&i=d" % quote(symbol),
-                                headers={"User-Agent": USER_AGENT}, timeout=20)
+        response = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=15)
         response.raise_for_status()
-        rows = list(csv.DictReader(io.StringIO(response.text)))
-        closes = [float(row["Close"]) for row in rows if row.get("Close")]
+        raw = response.json()["chart"]["result"][0]["indicators"]["quote"][0]["close"]
+        closes = [float(c) for c in raw if c is not None]
         return closes[-days:] if len(closes) >= 5 else None
     except Exception as error:
         log("price error for %s: %s" % (symbol, error))
