@@ -8,9 +8,7 @@ Runs once an hour (GitHub Actions). It:
   4. rejects any entry that cites unknown sources or contains unsupported numbers,
   5. writes feed.json, which the SPADE app downloads.
 """
-import csv
 import hashlib
-import io
 import json
 import os
 import re
@@ -39,7 +37,6 @@ def gnews(query):
             "&hl=en-US&gl=US&ceid=US:en")
 
 
-# VERIFY every URL below and check each publisher's terms before launch.
 TOPICS = {
     "hourly": [
         ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
@@ -54,7 +51,6 @@ TOPICS = {
     "msft": [("Google News", gnews("Microsoft Azure OR Copilot OR earnings when:2d"))],
 }
 
-# Daily-close CSV source (Stooq lists ^ndq as the Nasdaq Composite).
 SYMBOLS = {"nasdaq": "^ndq", "jpm": "jpm.us", "msft": "msft.us"}
 
 SPECS = {
@@ -130,8 +126,8 @@ def fetch_items(feeds, max_age_hours, limit):
         except Exception as error:
             log("feed error: %s (%s)" % (url, error))
             continue
-              log("feed %s: http=%s entries=%d" % (url[:70], parsed.get("status"), len(parsed.entries))) 
-      for item in parsed.entries[:40]:
+        log("feed %s: http=%s entries=%d" % (url[:70], parsed.get("status"), len(parsed.entries)))
+        for item in parsed.entries[:40]:
             link = item.get("link")
             title = strip_html(item.get("title", ""))
             if not link or not title:
@@ -174,7 +170,6 @@ def llm_json(user_prompt):
         raise RuntimeError("LLM_API_KEY and LLM_MODEL must be set")
     payload = {
         "model": MODEL,
-        "temperature": 0.2,
         "response_format": {"type": "json_object"},
         "messages": [
             {"role": "system", "content": SYSTEM_PROMPT},
@@ -186,6 +181,8 @@ def llm_json(user_prompt):
     for attempt in range(3):
         try:
             response = requests.post(API_URL, headers=headers, json=payload, timeout=90)
+            if response.status_code >= 400:
+                log("model http %s: %s" % (response.status_code, response.text[:300]))
             response.raise_for_status()
             content = response.json()["choices"][0]["message"]["content"]
             return json.loads(content)
@@ -310,7 +307,9 @@ def main():
             feed[key]["values"] = closes
 
     hourly_items = [i for i in fetch_items(TOPICS["hourly"], 3, 25) if i["url"] not in seen]
-    if hourly_items:
+    if not hourly_items:
+        log("no new items for hourly")
+    else:
         entry = write_entry("hourly", hourly_items, stamp)
         if entry and entry["id"] not in existing_ids:
             entries.append(entry)
