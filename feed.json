@@ -1,16 +1,198 @@
 {
-  "generatedAt": "2026-11-28T18:51:50Z",
+  "generatedAt": "2026-11-28T19:15:52Z",
   "nasdaq": {
-    "values": [],
-    "caption": ""
+    "values": [
+      26140.029296875,
+      26430.890625,
+      26424.8203125,
+      26702.859375,
+      26008.859375,
+      25955.33984375,
+      26169.380859375,
+      26477.810546875,
+      26549.849609375,
+      26184.720703125,
+      25437.0,
+      25164.310546875,
+      25372.009765625,
+      25736.509765625,
+      24315.0,
+      24579.4296875,
+      25253.140625,
+      25065.869140625,
+      25466.189453125,
+      25366.08984375,
+      25136.26953125,
+      24509.759765625,
+      24328.380859375,
+      24429.880859375,
+      23879.19921875,
+      22617.73046875,
+      24089.560546875,
+      23733.5390625,
+      23585.80078125,
+      24129.5
+    ],
+    "caption": "The Nasdaq Composite rose 2.31%, as headlines highlighted AI-driven investment and spending alongside an AI stock sell-off, without establishing which factor drove the move."
   },
   "jpm": {
-    "values": [],
+    "values": [
+      339.7200012207031,
+      333.5299987792969,
+      335.260009765625,
+      335.19000244140625,
+      336.5400085449219,
+      331.5799865722656,
+      334.0400085449219,
+      335.7900085449219,
+      339.29998779296875,
+      343.5799865722656,
+      337.0400085449219,
+      340.5799865722656,
+      337.9800109863281,
+      352.1099853515625,
+      337.3399963378906,
+      334.489990234375,
+      342.0799865722656,
+      342.07000732421875,
+      343.3900146484375,
+      342.82000732421875,
+      346.19000244140625,
+      338.2099914550781,
+      329.9599914550781,
+      324.1099853515625,
+      320.2200012207031,
+      310.5299987792969,
+      316.6600036621094,
+      317.1000061035156,
+      316.739990234375,
+      322.9599914550781
+    ],
     "caption": ""
   },
   "msft": {
-    "values": [],
+    "values": [
+      529.0499877929688,
+      533.52001953125,
+      531.8699951171875,
+      532.9500122070312,
+      521.0800170898438,
+      524.510009765625,
+      532.5999755859375,
+      531.3300170898438,
+      531.010009765625,
+      530.1400146484375,
+      521.9099731445312,
+      507.1199951171875,
+      520.989990234375,
+      555.7999877929688,
+      535.9299926757812,
+      530.6099853515625,
+      545.1799926757812,
+      533.1599731445312,
+      521.1300048828125,
+      523.0,
+      523.8800048828125,
+      517.989990234375,
+      506.239990234375,
+      508.2900085449219,
+      498.29998779296875,
+      484.5199890136719,
+      492.5,
+      496.1300048828125,
+      489.92999267578125,
+      492.8500061035156
+    ],
     "caption": ""
   },
-  "entries": []
+  "entries": [
+    {
+      "id": "d97209d6ab2f",
+      "publishedAt": "2026-11-28T19:00:00Z",
+      "section": "hourly",
+      "label": "Equity Markets",
+      "title": "Technology Share Weakness Puts Rates and Market Outlook in Focus",
+      "body": "U.S. markets are facing pressure from an AI-stock sell-off, while the Nasdaq has turned negative for the year, according to recent reports. The retreat matters beyond technology shares: HousingWire says the sell-off is complicating the outlook for the 10-year Treasury yield and mortgage rates, which affect borrowing costs for households and businesses. The available headlines do not quantify the stock declines or any change in yields or mortgage pricing, leaving the scale of the impact unclear. Investors are also watching upcoming U.S. jobs, manufacturing and services reports, alongside Salesforce and Marvell earnings, for further signals about economic activity and corporate demand.",
+      "uncertainty": "It is not yet clear how long the technology-share weakness will last or how it will affect Treasury yields and mortgage rates.",
+      "sources": [
+        {
+          "name": "Google News: AI stock sell-off complicates mortgage rates and 10-year yie",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUY1RyT0gtY042a3ZrWmNqR1FrY0xENlI1QnFHcVBIYVVyWUpwVGVkWWloOHk1b0N4eUxiSU5iQmNtZWFqajhvSkVwOHl1THR0ekJCRUdpRFh3TU01aUxCT1lXSGJQb0tWZ0FiSzB1SVhZQzJTTUpR?oc=5"
+        },
+        {
+          "name": "Google News: Nasdaq Turns Red For The Year - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaUhWLVdDQi05aHVLU1hiMkdFRnIyYmNObm9fNV93R3Z5ZEt1b0QzTHdUSmVJOWZaNGlheDdnckJWNWNKcW5zNkMtOUJHWmg3Q1hNUkFyTUwxSFNlMUVacV95dGllbkM1MlUxV2FlUVl3YmRMdXpjdWxWemV1Zw?oc=5"
+        },
+        {
+          "name": "Google News: US markets week ahead: Investors eye jobs data, manufacturin",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdlhVdXJuSHJlZ2JaVzRZVWlPUHE3UFNmQVpTcVc5a2ZfYk5FcnpUN1pmczU3MVJlcjhTVVphc3p3OUwxY2stWmpmaXN1VWxhbnZqcDFhR2pOQWdHV2RYR1dkUmFtNDZZbks1VE1ncWhiN3h6RXB0ejJHVG1RbkVSMzEzSG5BT19vQXlRc3JnU2t0WHNMMWJTZDUyRExFZ1paRVY4VHhkSFdYYWphRUFjNEZPdV9tUjd5SUVOLVc5T19xbEJYMks3NHJlbWV3c1FLZF9KdDl1V2UwcDd0U3VUNlZPZ0hWc3FYQUxIbVllZmExNjUtRl9nMm9CVDNXZ183YUMyZdIBigJBVV95cUxNendkaUpxVjN2clktSHkxYktoOXhpa2FvWUhSS1gxbG9xeFdLZjJMcFQ0Y3AxUlE3VzFGU3NNVE5ERUZJOXBqR0ZyR1pHelJiMEI3V2FhT1BJczFsdF9DWVdEbWhzOEE0Q2JENlN1T0lHaUE4ckg3dFBvSlVvdFpUWkJSbmFfWHR1Zi1HN2Q2cFAyejRXX1VvV1FVYl8zM21HV2FYOHhFRmJlSXUtUTFtZjVJaE9DQldSUzZIMDFjNkg1aHBSVTliZHRxMVhGZUwwODF1blJlLWpZc1ZEcE42bEYwZkktV0xZbU83VGtOTnZFNzJ0bVlXeDA1Zk8zMDJUM2JmWFVxeFkzZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0bf22dc8f56a",
+      "publishedAt": "2026-11-28T19:00:00Z",
+      "section": "ai",
+      "label": "AI Investment",
+      "title": "AI Infrastructure Spending Reshapes Corporate Costs and Market Sentiment",
+      "body": "Recent coverage points to a widening AI infrastructure build-out by large technology companies, with spending on data centers and AI-related capacity drawing investor attention. A report says cloud companies’ revenue growth may outpace their investment growth in 2027, while other coverage highlights Alphabet’s heavy AI spending and the potential growth from AI chip sales. Data-center expansion is also affecting businesses beyond technology: one report says electricians are being drawn from other crews by data centers offering substantially higher pay. Markets are responding unevenly to the investment cycle. Alphabet shares were reported near a one-year low amid spending concerns, and Meta shares were reported 23% below their peak as its $145 billion AI commitment tested investor patience. At the same time, AI-related stocks have featured in both reports of a technology sell-off and coverage of a market rally. The developments matter because companies are committing capital and competing for labor to build AI capacity, while investors weigh those costs against prospective revenue and chip demand.",
+      "uncertainty": "It is not yet clear whether AI-related revenue growth will keep pace with infrastructure spending or how consistently that spending will translate into business returns.",
+      "sources": [
+        {
+          "name": "Google News: Cloud giants' revenue growth may outpace investment growth i",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN19vWHR0X1FCVWc2Q1BBakNQRHRxcFJ6S05rT0o3WUtpX1REcmFETjFFSmY3WGNBeVRReU95UWdMRlgxbXZfa2p5NXpiUFhVNlVYb010dzljdXpIYmRRNjllZDZ3b09SSkh1Nk1DYWpVT3hyY2dIM2VUal9SOVNKaVlyTFFONVRZdjc2ZHNBSm9yLWxSOXdkTUkyM05KMjRPQWR4bUI3eUZNaUxEU0M2WlZNMlREOWI1VzRRMXY5MThEQWp5NnR1TUZyMGVYN1VBQ0J5NWd1M3RpMllXdXlvbGNjN0HSAeQBQVVfeXFMTTdfb1h0dF9RQlVnNkNQQWpDUER0cXBSektOa09KN1lLaV9URHJhRE4xRUpmN1hjQXlUUXlPeVFnTEZYMW12X2tqeTV6YlBYVTZVWG9NdHc5Y3V6SGJkUTY5ZWQ2d29PUkpIdTZNQ2FqVU94cmNnSDNlVGpfUjlTSmlZckxRTjVUWXY3NmRzQUpvci1sUjl3ZE1JMjNOSjI0T0FkeG1CN3lGTWlMRFNDNlpWTTJURDliNVc0UTF2OTE4REFqeTZ0dU1GcjBlWDdVQUNCeTVndTN0aTJZV3V5b2xjYzdB?oc=5"
+        },
+        {
+          "name": "Google News: Alphabet stock dips near 1-year low amid heavy AI spending b",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNnJpV3JValJFWGdrOGEzTWM2M0NOS0RpZUNheDU5eEIweE0taXNDaUpManJQcDQ1d1NESHZJV0xGWjI3MWY3bjRieEhUeEJuTERYcHdlbHRudkRWM2JqRTdHN1A5M29Pc3l0SkpKaGlvRmhqM000MmUwa0tab2VBTUNtTzBGb0NLend3Z0ZPY2QtT3NtRV9UZUxvMXFkQQ?oc=5"
+        },
+        {
+          "name": "Google News: Meta Shares Sink 23% From Peak as $145 Billion AI Bet Tests ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kdjFnQXFaWWQwdmFOMUpXRmcwbkhxZnRSZHhqZFNMUm92UVVSUktFbzk1SjF3U2hhb1otOENUbHNWU3BjbHFsZnozYUxIQTROUlNpamxhcmN0eEluMVkxcWJCTDdyQ2hybE1VRHpxem1nNE1FNFE?oc=5"
+        },
+        {
+          "name": "Google News: Electricians Lose Crews to Data Centers Paying ‘Triple’ - Fo",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbFgtSlhqd0pZUEQwdUVjYTlheEcxYVhqODk2S0ZEa2tfZUFLM2NldVJkQjcyc0pWT0NGZURra21md1VTUmp2anFxTzNDTVBNNmk4TTBNRVpiMnFuUkFZNjJfZ0dITjBlakkzbEZleF9adVpxRnhSdWZLT0lZRnlsdXhDZVgyMzFL?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Market Enters Correction as Technology Stocks Fall ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcEF0MElWSS04Y0ZvQ1h3MDlmUjdHTm5RN2N3M1RDWlhjdjVXcUxraVhjblZmTW9wX3JzdzU2c19LVEdqQ3I5RG5FWUp4d01VUzRJLVJrQnBPaEt5OUJ3czVXMzRGTXBzOS1Zc3VURjhzV0hIWFA5d3RZVmNMWVc0STQ2SjRJelk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3ce79dce82cb",
+      "publishedAt": "2026-11-28T19:00:00Z",
+      "section": "jpm",
+      "label": "Loan Portfolio Sales",
+      "title": "JPMorgan and Citi Reportedly Seek Investors for Loan-Book Slices",
+      "body": "Crypto Briefing reports that JPMorgan and Citi are seeking outside investors for portions of what it describes as their “AI loan books.” The item gives no information about the loans, portfolio size, or whether any transactions have been completed, so it supports only that the banks are shopping slices, not that they have sold them. If confirmed, transfers of loan exposure could matter to banks and investors by changing who holds associated credit risk and by signaling investor interest in this lending category. The report does not explain what “AI” denotes here, limiting assessment of the assets and the potential implications for either bank.",
+      "uncertainty": "It remains unclear what “AI loan books” refers to, how much exposure is involved, and whether either bank will complete a sale.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan and Citi shop slices of their AI loan books to outs",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LOEdUVEJiSmtfbldBNHc3QTJ0YW96SnJCTURDNm5PODd5Z3g2QjdIZWVYeHJGUkhYR1FUSDNnQzFlVl8zZVVqem5DQ3ZiVnhvWHg0cU1jUm9CWFlzQVBDYzR6M3NiZUM5WFpVS1VpOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d33d6cefa067",
+      "publishedAt": "2026-11-28T19:00:00Z",
+      "section": "msft",
+      "label": "AI Infrastructure",
+      "title": "Microsoft Makes Azure AI Gateway Generally Available as a Standalone Service",
+      "body": "Microsoft has made Azure AI Gateway generally available as a standalone service, according to InfoQ. A separate report describes the release as including spending controls whose operation depends on traffic routing. The change matters to organizations deploying AI through Azure because a standalone gateway and routing-linked controls can form part of how they manage service access and spending. For businesses, the key point is that spending control is not described as independent of deployment design: traffic routing is relevant to how the controls work. This makes the announcement relevant to technology procurement and operational planning. The available reports establish the service’s general availability, but provide no pricing, detailed product specifications or adoption data, so its commercial effect cannot be assessed from these reports.",
+      "uncertainty": "The available reports do not establish the service’s pricing, the precise operation of its spending controls, or the extent of customer adoption.",
+      "sources": [
+        {
+          "name": "Google News: Azure AI Gateway Reaches General Availability as a Standalon",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRWdBSWlhMEkxMFFieFdQZmFhbno4VG9lSFhVODN0ZjhXYVpNR0pJZk5JUlZudlVndEVVWjZHOUpaYmhpTlNxNGlRZnBJSTRUU2ZNZFJhbXB5d1cyNzZFd0xCY21Mdw?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft releases standalone AI Gateway with spending contr",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHBMNVZCVVZ1SVNaeC1ZQWQwemxKQlhpelFWWkFYQVZSa3dfc056OWdoOXhIaGlZLWpoWlpHd3BSMmxqLXRiX3VlRzAxTkc0ckUwVVhXeFZuT1lGSWd3YXVQd1pVak9TLVdaWnRQR0Jrd196bVd6ZlQ5bFRQV2t5TWp2NE1hVFQzSGx5MG4xbktmNEo0UDM5QmxaZGZja3NBSldLRFZaOHBYR0JXa0RoRTRGN2s5aVlMVmFCZTJScU1YZkQ0V0Jv?oc=5"
+        }
+      ]
+    }
+  ]
 }
