@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:44:43Z",
+  "generatedAt": "2026-11-29T17:49:37Z",
   "nasdaq": {
     "values": [
       26140.029296875,
@@ -33,7 +33,7 @@
       23585.80078125,
       24129.5
     ],
-    "caption": "The Nasdaq Composite rose 2.31%; headlines cite AI-spending and interest-rate concerns across markets but do not identify a clear Nasdaq-specific driver."
+    "caption": "The Nasdaq Composite rose 2.31%, while headlines highlighted uncertainty over inflation, Federal Reserve policy and jobs data, alongside developments in AI stocks."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,59 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "0773866ed18f",
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "section": "hourly",
+      "label": "Economic Data",
+      "title": "Labor Data and Inflation Set the Near-Term Market Focus",
+      "body": "U.S. markets are entering a week in which employment data and views of consumers and businesses on the economy are in focus. The Federal Reserve is in its quiet period, while recent coverage says policymakers see inflation broadening. Bloomberg’s outlook says steady job growth would keep inflation central to the Fed’s attention. Together, the forthcoming indicators may help markets assess the economy’s momentum and how the inflation picture could shape expectations for monetary policy. For businesses, labor and sentiment readings offer signals about hiring conditions and demand. The combination makes the incoming data relevant to financial-market pricing and decisions tied to financing and operations, even before the Fed provides further public guidance.",
+      "uncertainty": "The actual jobs and sentiment readings, and how they may affect the Fed’s policy outlook, are not yet known.",
+      "sources": [
+        {
+          "name": "Google News: US Fed enters quiet period as policymakers see inflation bro",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5"
+        },
+        {
+          "name": "Google News: Steady US Job Growth Set to Keep the Fed’s Focus on Inflatio",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
+        },
+        {
+          "name": "Google News: Jobs and how consumers and businesses feel about the economy",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUTh5dFJoZ28xeVVQX1NfMzFKbFpuZ2E2bndnS3d4bjlveXV4YVk1MWFMUkJIRWtxNDcxUFBXekF4MlJvSjlQUE5kcFEtV2NmZDZSZFVrUFZhdzRncHVINzkwNE1kVEtMazVDTk5wWXJWdFdDaTZWWnoybG9jMElLbTNoc2dkSnNWdENWSkh6cGc4X21JdTVQOWxmQTRZS25pRm9LbHFn0gGuAUFVX3lxTE8ybUw5SENjVU9DT1JqVlZXcHhIUWY5MTA0cGFYZ0tVOG9rNHdXUnFHdEEtcEF0eThyeHZvVmJsbWZwbHJUa08wYVE1dk41UVA3XzN6eHVQMEVoLWF4OGVEbEJoVmF3OTNmdUJpUHI4SzgyekRmVUxUdF9vR0Nhdzc4QWJLZEtsQklycVF3UUxsUk5qWndjQXlFeXlTSm9KcktQaERFdjk1dDdTNTZTUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "57c5da5714f5",
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "section": "jpm",
+      "label": "AI Liability",
+      "title": "JPMorgan Warns Customers About Liability for AI Agents",
+      "body": "JPMorgan Chase, alongside Citi and Bank of America, is warning customers that they could be held liable for mistakes made by AI agents, according to Hindustan Times. The warning underscores that responsibility for an agent’s actions may not automatically rest with the bank. For businesses considering AI agents to carry out tasks, this distinction could affect how they assess operational risk, oversight and accountability before deploying such tools. It also signals that major banks are addressing potential liability connected with customer use of AI systems. As companies weigh automation, clarity over who bears responsibility for errors can shape internal controls and decisions about how these systems are used. The issue is relevant to financial institutions and business customers as AI agents become part of commercial activity.",
+      "uncertainty": "The report does not specify which AI-agent functions or customer agreements are covered by the warnings.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan, Citi, Bank of America warn customers they could be",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaHhzTGQ2bG9CcldtZldNQ1VvRmhYSTRPSUVKX2V2WnQ1RFVOT1R4NkJMOElia09XZUcwWTVDQjU4TmZLSGJTN3FoZnI0Y1JldmNKVEQ4UkNfelN5cnpkdFNQZEJGLTh6WW5YUW8tZHBZMUUzVXdOWWRUZGp5dWdQNE8tYmR1QTJqTHA1MXJoTWtGaFN6Q3E0VzUyXy0xXzJOc2RRM1d0dVVHTGtIMHVjWkpQR1hxNklQaUIxT2JXNFVmTm1QX1hHbk5ZT2Y4b3Y3aDNHc25NSXJQa0ZWeWprR05uRlFjQWVBWFBRU1dlWUzSAfYBQVVfeXFMTXlKZTREdjZpMjlZZzl1R3VkT1dpSjdQOWhSaEhjNWdER1hqNmZaMWhZbUFaN1lQeG85T0hIZkhEUkwwWXZ4ajRBTFJJeVo2azdkN0Yyd2llRXE0Sm1BVUh6TnNWVGtlTXZUN2NxYzFUNEc3Rlg5OXJpZmpsbkN4OGx5SHFmZl9URXBrbGV5b0xFQ0lUYTA4cEJtOElPWFd3cEE4d2puVjQzQzI1TDVlOGY3a1dTM3loYjRRVHNQaGFFeER0VVpEUnd4Y0ZUaGxSQ0hpb0VNUnE0dGdwLXJVR0txZVRxY2NWWFo1WWxfbThXZHdDWnJB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c9444157af3c",
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "section": "msft",
+      "label": "Copilot Integration",
+      "title": "Adobe Brings Customer Experience AI Into Microsoft Copilot",
+      "body": "Adobe is bringing customer-experience AI into Microsoft Copilot, according to a report by Small Business Trends. The item identifies the integration but does not describe its functions, availability or commercial terms. For Microsoft, adding third-party capabilities to Copilot could make its workplace assistant more useful to organizations seeking to connect AI tools with customer-facing work; for Adobe, the placement could provide an additional route for its AI offerings to reach business users. Such integrations matter because enterprise adoption depends not only on model performance but also on how tools fit into existing workflows. The report provides no evidence of customer uptake or financial contribution, so the business impact cannot yet be assessed from the available information.",
+      "uncertainty": "It is not yet known what capabilities the integration includes, when it will be available, or whether it will generate meaningful customer adoption or revenue.",
+      "sources": [
+        {
+          "name": "Google News: Adobe Brings Customer Experience AI Into Microsoft Copilot -",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0kwdTBJMjBiTXhwZEF3N2lnazFJa3hMUEdXMEo0TG1rLUgzcWxtVDZlUjZiOHV3aXNkMmFpTTNEWUhZcUMyWVFYRDFNa0llWEYtZ0U4OVlHLURmRFRGWkR5ZTR4dnhJNFo0TmpKaXRRV2N4b08yNzhjU3lZcExTMmY5WjFCTFp0SFNfd1dGZw?oc=5"
+        }
+      ]
+    },
     {
       "id": "3390c761f891",
       "publishedAt": "2026-11-29T08:00:00Z",
