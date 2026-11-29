@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:37:33Z",
+  "generatedAt": "2026-11-29T08:44:43Z",
   "nasdaq": {
     "values": [
       26140.029296875,
@@ -33,7 +33,7 @@
       23585.80078125,
       24129.5
     ],
-    "caption": "The Nasdaq Composite rose 2.31%, while headlines highlighted a broad stock rebound, Nvidia’s November decline and upcoming jobs, Federal Reserve and Nvidia developments."
+    "caption": "The Nasdaq Composite rose 2.31%; headlines cite AI-spending and interest-rate concerns across markets but do not identify a clear Nasdaq-specific driver."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,64 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "3390c761f891",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "section": "hourly",
+      "label": "Rates and Equities",
+      "title": "Treasury Yields Rise as Markets Weigh AI Spending and Rate Concerns",
+      "body": "U.S. market signals were mixed in the latest reports. Treasury yields rose in a report following Nvidia Chief Executive Jensen Huang’s return, while U.S. stock futures advanced ahead of a shortened post-Thanksgiving session. Another report said the S&P 500 fell amid concerns about AI spending and interest rates. The developments matter because Treasury yields influence borrowing costs and the rates used to value future corporate earnings, while scrutiny of AI spending bears on expectations for technology companies’ investment and returns. Futures gains ahead of a shortened session do not resolve those concerns; the headlines show investors weighing growth-related spending against financing conditions, rather than a clear, uniform market direction.",
+      "uncertainty": "The reports do not establish whether the rise in Treasury yields or the concerns about AI spending and interest rates will persist.",
+      "sources": [
+        {
+          "name": "Google News: S&P 500 Falls as AI Spending and Rate Worries Grow - Journal",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmxMRHg4cEN0OGx0cHBuOGtZako0blB6SFJRb3d4ejlTNUJyOVlLWTRVZlAtcUtYVFZ1WE5TU09udmViLV80cktHV1JuMVpxODV0WE15Z2lkZjFwRlFNRmRGc3dtTDJtbzdjLUlhNGRzLVR3S0xYYmkyN2NOT0JqYXhjNE9EbGJJ?oc=5"
+        },
+        {
+          "name": "Google News: U.S. stock futures rise ahead of shortened post-Thanksgiving",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQWRVbkxCa2c1VWc2enpid1ZTWlBMZWx5LUIwRWdzY0o4SlNfdkZzc0kxem83TTRKRGVNVGt2UmUzVDBFUGNxVDJUWDBQbHBTSG5jcnBoLVp4UDFNNkdHaEFvRkVKSHNKMFUyVUMweGZjVzFfT2VCQVpQdEY4SjYza0VKaVAtckV1YmFBR0dLSXJCbC1ybHRwVjE2S1VBeWZwYUQ0LWx1bWh4dw?oc=5"
+        },
+        {
+          "name": "Google News: Treasury Yields Rise After Huang Returns as Nvidia CEO; Euro",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d83d253adcc6",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "section": "ai",
+      "label": "AI Infrastructure",
+      "title": "AI Investment Focuses Attention on Infrastructure, Costs and Returns",
+      "body": "Recent coverage points to a broadening AI investment cycle, with large technology companies’ spending on cloud and data-centre infrastructure drawing particular attention. Headlines cite an Amazon cloud-spending plan and a projection that Microsoft could spend $190 billion on AI infrastructure in 2026, while another report says cloud giants’ revenue growth may outpace investment growth in 2027. These figures are presented in article headlines, and the supplied summaries do not provide supporting detail. The business adoption picture also extends beyond technology providers: a report on Yoo Pharm describes its chief executive linking cost innovation with AI, robotics and solar power. For markets, the central issue is how spending on computing capacity translates into revenue, productivity or lower costs. Coverage of data-centre suppliers and memory shortages suggests that demand for AI systems is also attracting attention to the hardware supply chain. At the same time, the emphasis on investment growth and returns underscores that substantial spending alone does not establish the commercial payoff. These developments matter because companies’ capital plans and ability to use AI efficiently can shape expectations for costs, growth and suppliers.",
+      "uncertainty": "The supplied summaries do not establish the full terms of the spending plans, the scale of realized business benefits, or how durable AI-related demand will be.",
+      "sources": [
+        {
+          "name": "Google News: Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s ",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenNfU3IzcnVxVzZrTGpLNTUxSDV1QmsxdU10cFhsR3h2WENsMldpV2pncHQydlpLOW9sdGFCa29mSmNEbUgyeEU1SDFNbm5pU3J3RU9za2dxWnhWVmJhdVVVZ05mb1BPTzQyTHJEVXp3TXlaUjJUaHdSalB3WkxJaWduSWJHSF9MWWtMMlFMd3I0dXE5U2V4UzJ1Z3J5Qjg?oc=5"
+        },
+        {
+          "name": "Google News: Cisco Stock And Other AI Infrastructure Names For The Next D",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcThjYlJjMHJsOTRfMzFNSEFVWUx6VGNENjBabmRXSkRQSXIwTFY1U2VXTDNZUjdWeWtYUjhvSzN5TWtNdE92UDFMcm9GZzFHQWtlaXVHQm1aenNUQ19nSXJ4alI1X0dNSk5sTTJ2bElIRjd6cC0zTjhDQVNfRmdZQmtJeGIxeHh6aGdPSXVyblJFT3F0eWxoejh2cWhhM0FseDJtMEJWMG5tM0ZOMndpbHVWckdXcWw4ekpNcVZYdG0yZl9CQWhJ0gHMAUFVX3lxTFBZUVJNY2ctSDV6Rnh5VWFfZjV4SXRHOF8zZ0RLdlFFWDVvdzd6SHV0TnYtS2ppMGktN05wLVNTT2FNQXFaOWkwSVRPd2NPNTFzMEt0WkdXcEQzS2VEZElJd185OGJWTVJVLXhuM2FTSVlBZHN0TGZhTmRsckludFctM3pWWWxubnF3dnR5OXV2V0pYbVl4cnRjMmVjWkhVbmtROTN6WWtZc1BmOWhrMHVkZTNCRkRtaVZ3ZTVlUHR4WVhiNVl6VHl3WUNfeA?oc=5"
+        },
+        {
+          "name": "Google News: Yoo Pharm CEO: \"Cost innovation through AI, robotics, and so",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52VkdjdHFOMG0ydmVoS3Q2Q01pNHVCb21FZHgyT0d1ZlY1UnByb3didkt2dWZTRXJEWU5JOU11bEctZzRjS0UySkxReXp2dWZfSXc0aGJNWFN6bVN4cHhVeC1taERuNWNHcHVBdkNn?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft Stock Forecast: Is Spending $190 Billion on AI Inf",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSzQzUHo1QjF5QktqWDB4dWJVLXhIYldVYlQ5TW14ai12WG0yQlhGcjUxSW5ZMHBtZExmNkMzVXBqd3E1Wk1vcjBsQlhDelBZQXNLQWtfTDhIZUdGVjRKYXNjZUw5RlFlMmpsNUE3Y3AxWGJIYnlVcUs3Ym1JX21CSTZfT1FkSEdHR0FjTW1MSXkyYWNicXV1Zm1nZ1VUNm1ydHMwbVl3TExqaVpjQTl3QzBaZV8tTVRtN3RmX3dGSWVTdjl6NmQtN0NNNGNwV0E?oc=5"
+        },
+        {
+          "name": "Google News: Cloud giants' revenue growth may outpace investment growth i",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEwzb3RqWjBFMF90U0ZVSVFNLUZObTNLNVVCdDlVcVZyNExlUTFOZ25pdDFFeS1NVnBaQWZvSWI1SS02bnQxWkJVN1k2RFMtX3BiRU1nNFRfVmJHNWFZNEdNSWdvMzZhU0JRVXRmWmNneDNzNnJCNXVfTDRmWTZBWGh3LTZkREl6ckVqZ2RkMEZSN3J2dG1FYXluSVpWTEtrbGx5bEpNUEpzU3NfWENRS2ZXM3FkTXBvT25md0ZJT1I?oc=5"
+        },
+        {
+          "name": "Google News: Is AI Making iPhones More Expensive? Micron Among Big Winner",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFp2TEJ4cGwtLUhPWkFJTGJvTXlrblIxOXpuMDliR20tZ2NhTGVWUW5GeHdSRExqUzI0QV9nR1pKYnpEdFViMHBBaHlJdFluMHdOWXlGN2FRQ3ZYZVItX0FidWVucDh1dHFXQVhveUNKWVc5Y2pLQVl2UU5MdW1WMHVzcmRqNFQ3S3VHZkRnci1PLWtoNjZtTldVZUxpWWhtWWx3NUZjRzNydGVrRzJPU21QYjA1WnQyWDk2bW5qU29sZm5tTExYRw?oc=5"
+        }
+      ]
+    },
     {
       "id": "f2fe5650c1a6",
       "publishedAt": "2026-11-29T00:00:00Z",
