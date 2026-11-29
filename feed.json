@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:15:52Z",
+  "generatedAt": "2026-11-29T00:37:33Z",
   "nasdaq": {
     "values": [
       26140.029296875,
@@ -33,7 +33,7 @@
       23585.80078125,
       24129.5
     ],
-    "caption": "The Nasdaq Composite rose 2.31%, as headlines highlighted AI-driven investment and spending alongside an AI stock sell-off, without establishing which factor drove the move."
+    "caption": "The Nasdaq Composite rose 2.31%, while headlines highlighted a broad stock rebound, Nvidia’s November decline and upcoming jobs, Federal Reserve and Nvidia developments."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,25 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f2fe5650c1a6",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "section": "hourly",
+      "label": "Technology Shares",
+      "title": "Nvidia Shares Record Sharp November Decline",
+      "body": "Nvidia shares fell 26% in November, their steepest monthly decline since April 2022, according to two reports in the supplied items. One report frames the move as a reassessment of the company’s valuation, while the other confirms the size and historical comparison. The decline matters because sharp changes in a company’s share price affect its market valuation and can influence investor sentiment. For businesses and market participants, the episode also highlights the importance of how investors value the company’s shares. The reports do not provide underlying financial results or explain the factors behind the month’s fall, so they establish a significant market move but not a definitive account of its cause.",
+      "uncertainty": "The available reports do not establish what drove the decline or whether the valuation reassessment will continue.",
+      "sources": [
+        {
+          "name": "Google News: Nvidia Shares Fall 26% in November as Valuation Faces Reasse",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5weTVJOVhFdmY3dDVEa09FRFZ0WnlPYWxJTjFldmdPOW1OY3NHWlM1elpXaF96MW50WUZZakxMRldFZGVkMEhKZnlGT1pWck1JS29SVGRWZFllUQ?oc=5"
+        },
+        {
+          "name": "Google News: Nvidia stock drops 26% in November, worst month since April ",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnFDZUtQSk9XSF9qaVNwVklDUElNLUdwTjY0T3NGZXRHNnJkWk9iMkktUGdxYmttTTdhb1BRZFNkZm9lM3pvLXFNTENFbzBNcEFkTER2bTVWa1pZSWtLSWozY1FDb3VMS2JpQWxBNkgyMEMzWndaWDQyb1JzQ0hOSDZPcUIxVlBIT0dENHJmREVndzhj?oc=5"
+        }
+      ]
+    },
     {
       "id": "d97209d6ab2f",
       "publishedAt": "2026-11-28T19:00:00Z",
