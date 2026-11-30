@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-11-30T08:19:08Z",
+  "generatedAt": "2026-11-30T22:32:02Z",
   "nasdaq": {
     "values": [
-      26140.029296875,
       26430.890625,
       26424.8203125,
       26702.859375,
@@ -31,13 +30,13 @@
       24089.560546875,
       23733.5390625,
       23585.80078125,
-      24129.5
+      24129.5,
+      24479.20703125
     ],
-    "caption": "The Nasdaq Composite rose 2.31% as a tech rebound, led by chip-stock gains, lifted global markets."
+    "caption": "The Nasdaq Composite rose 1.45%, with headlines citing gains in AI and technology stocks, including a rebound led by Alphabet."
   },
   "jpm": {
     "values": [
-      339.7200012207031,
       333.5299987792969,
       335.260009765625,
       335.19000244140625,
@@ -66,13 +65,13 @@
       316.6600036621094,
       317.1000061035156,
       316.739990234375,
-      322.9599914550781
+      322.9599914550781,
+      322.30999755859375
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      529.0499877929688,
       533.52001953125,
       531.8699951171875,
       532.9500122070312,
@@ -101,11 +100,31 @@
       492.5,
       496.1300048828125,
       489.92999267578125,
-      492.8500061035156
+      492.8500061035156,
+      487.20001220703125
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "1d8d430dbf04",
+      "publishedAt": "2026-11-30T22:00:00Z",
+      "section": "jpm",
+      "label": "Defense financing",
+      "title": "JPMorgan Reports $10 Billion UK Defense Financing Initiative",
+      "body": "JPMorgan Chase is reported to be directing $10 billion into UK defense financing as part of a security-focused push, according to Bloomberg; a separate Finimize headline also reports the initiative. The announcement places a major bank’s financing activity alongside the UK defense sector, making it relevant to companies seeking funding and to markets assessing the flow of finance into strategic industries. The available reports do not specify whether the amount represents lending, investment, underwriting capacity or a combination, so it should not be treated as a single disbursement. The reported scale signals a substantial financing program, but the source information does not describe its structure or identify recipients.",
+      "uncertainty": "It is not yet clear how the $10 billion will be structured, allocated or distributed among recipients.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Channels $10 Billion Into UK Defense in Security Pu",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGdkMUlMaHVWOVZXUk1XeXRlS1RMNTdfNFJ3YUlUdlZQZG5PNU5vN3F5RURMbXRyaHAzUEx2QzV4bHE0OEtRZmZYWGw3VmF5RHlGMlRla3JKNlJtekRZSzFZR09XRDV6cU14ejM4YnVNVW1MZlRfTXAzT3g1Wkg5QUduS3hZRE5lMmdmeXZzZEhfX19UTUoyYTNhNHphZ3VQS25ueUlfN1AwTVl0QmN0cmdn?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Puts $10 Billion Into UK Defense Financing - Finimi",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTm1kZjdnMzJ5dkduTXJhakQ1STM5M1J6cDdVUjEzdnZCTEM4OUktN29ENHBNWFFkeWQ1bElfLUhvblI2c3N3VEZIZkppakdEZHVWYWNYN1lrdUVTSmk4YWNtQnFxNl9yc2czV1ZfTVVrdGR2Q2pMdmZVeTNFLXRxMTFLbml4UQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "692c4b4a1819",
       "publishedAt": "2026-11-30T08:00:00Z",
