@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:11:26Z",
+  "generatedAt": "2026-11-30T08:19:08Z",
   "nasdaq": {
     "values": [
       26140.029296875,
@@ -33,7 +33,7 @@
       23585.80078125,
       24129.5
     ],
-    "caption": "The Nasdaq Composite rose 2.31% as risk appetite recovered and futures extended their rebound ahead of the November U.S. jobs report."
+    "caption": "The Nasdaq Composite rose 2.31% as a tech rebound, led by chip-stock gains, lifted global markets."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,75 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "692c4b4a1819",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Rates",
+      "title": "Dollar Strength and Fed Rate Bets Shape U.S. Market Trading",
+      "body": "Market reports put the U.S. dollar near a 20-month high, citing an AI stock rally and expectations of a hawkish Federal Reserve. Other reports describe a technology rebound led by chip stocks and rising U.S. stock futures, with the Nasdaq leading gains. Together, the headlines show equity optimism and expectations of tighter monetary policy influencing markets at the same time. A firm dollar and higher expected rates matter because they affect currency values, borrowing costs and how investors price stocks and other assets. Businesses with cross-border sales or financing may also face changing conditions as currencies and rates move. The reports identify market drivers but provide limited detail on their effects on U.S. economic activity.",
+      "uncertainty": "It is not yet clear whether the market moves will persist or translate into broader changes in U.S. business and economic activity.",
+      "sources": [
+        {
+          "name": "Google News: Dollar hovers near 20-month high on AI rally, hawkish Fed be",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSllFUDkxSlNSaFl4VjFUM3FSUGtZWEhINlkxazQ5ZTlna3FuUUNaR1JoMmFoSFlrZTUyOWNsUmU1RWFHS3RpV1pmRlFERjBIU2xfM1puUzRlQ3BELVEybHlMNWNfMURGNGMtVXY4M2p0bG90REc3UVlRN0pmdWpselplS25pc1NOTEo5STdoSG5va3huVFJBYVkzb21RSUNwTFEzSmlIYzZ1Tkh4MFFuVg?oc=5"
+        },
+        {
+          "name": "Google News: Global markets rally on tech rebound amid chip stock gains -",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzB5RkVzRHZvdHJZdUk5V1dWc08yRkYwQnlUeHB3RVJfMnJUc2pJZkxfa01BRmtSdTdHOFN6aG9nUVlodm9raFpLSTBjalJNTGpILUlrWW03b2tqczRFczI0SGN6RnBQZjlBcllZS2FiYUlDeVY3Tk04S253ZFlob3lHN1VOWWZSVzJfZE1YVHh6amU5dzBwWXFqQkNiczlH?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Futures Rise as Nasdaq Leads Gains Aft - businessne",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVVfSzlKWFNHUTlraXdmdm02aDllbmY4NGhRemhLQkVvelVjOU5TXzZURE9JTnlqWk51NGpPVE83UWdUOGIzZ2lHR2U5Y201NlRxQ2UyZkg4MlBuQjhCOWF5MC1kUEd4S1pVOU1lTlNsaUNpcUFUNzBibWJVS1VVWnBhWTlwQkZNanlJUXk4UWtpTXNTTExvcGZsOEVEUHRZbm16SzlmNlhfSW41RTJEX05B?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "da8d8bc9480f",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "section": "ai",
+      "label": "AI and Markets",
+      "title": "AI Investment Faces Greater Scrutiny as Markets Weigh Costs and Returns",
+      "body": "Recent reports point to a shift in the AI market discussion from investment and infrastructure demand toward the question of returns. Demand for AI servers associated with Nvidia and AMD is putting supplier Wiwynn in focus, while concern about the scale of AI spending has been linked to a retreat in U.S. stocks. The contrast highlights how corporate adoption can support demand for computing equipment while also raising questions about the cost and payoff of deployment. In China, Baidu is weighing its first cash dividend as technology companies face pressure to demonstrate returns from AI investment. Separately, large funds are increasing scrutiny of investments amid uncertainty about AI, suggesting that capital providers are assessing exposure more cautiously. Together, the reports show that AI-related activity is affecting both business spending decisions and market sentiment: infrastructure demand remains a market theme, but spending without clear returns may be a source of concern. These developments matter to businesses because access to capital and confidence in expected payback can influence the pace and terms of AI investment.",
+      "uncertainty": "It is not yet known whether AI spending will produce returns sufficient to justify the investment or ease investor concerns.",
+      "sources": [
+        {
+          "name": "Google News: Baidu weighs first cash dividend as China’s tech giants face",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekhSM1FPRXktd25EUG1Qd3h2b0M1dzVETXZRajNnLUNzaV81Nk1VZXlmOGZHN3NzSlN4cVRTSVFwcGo2OHVteFJ4LUs5NHc3Si15dXNiZ3hIVjhBOXF4RlVkUndGOUYtUFZuVEJOMWJsbjV3R1Q2Mm1vM0xWUDVNRVdIcjJpNU5BN0trcHpZNDRKRmRubnIzM19YQXRuVUV2aUNUTzhwUVlJYjR0RTJTbVdzN2lLSm5MWXfSAboBQVVfeXFMTkFWb0t0WFFPZUFGZFNweUFFZmRXR3R4NmlGWlVtQkZrQUpyNGdoWmFPcVlBMkdSUkh2aENGV0dhVGd1U2ptTHlQRHNoWURkQWJzcDNES0NRcjUwNWY0LWpMQWFyaVJrRGFQcHNWNTFKUDZac1FmOTNMN21yT3N4VTRCTHlfWUsxakpERHZpaUVNZ0pSRUtuaksyekJ1RDhvbGpzR2lDbXBYTlh4STdTaXBva2JKZVVud29n?oc=5"
+        },
+        {
+          "name": "Google News: US stocks retreat as AI spending raises investor concerns - ",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV0MxMnVFZU5LdFF4N1VXYWZmMUhKVWE4OXd4VWR3ZFM2dkh5UjBnckM3dHNrLWVJM0FSM2MwZTViamRMUWVqMDNoYUlRVEJiWmNnWC1keUwxQ2hhUXRtRGVLUnA0ZXlGNGlVajAxTi03a195T0twSWM3ckIzRE9aRTFqSjlxSGN1QWRFc1JHeHV6cWJ3QUt1dWxTbw?oc=5"
+        },
+        {
+          "name": "Google News: Nvidia And AMD AI Server Demand Puts Wiwynn Stock In Focus -",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1BGUkcyUHVTb09yeGhxNmYtNXhhRUlKV0gzZ01XTV9ZMzRKRjlMWXF5SGZtS0tiUzdmWU1TUVdLUkM3ZlFNMWNhVTlXQmxsUFR5eXYxaHFLS043WUwyTkNtMjJsWERBQTRqQnB6ZUxCakRaTV9HOHFpUzNfQldPRWNwRlBvRjhqdXZHWjhpX1MtMmp6Q3RnVmFzZXNMZ3RpWlVGM3E1MFlaME9teU9rcGhUUE9sOTZRZnJKWHlacUVDZ9IBxwFBVV95cUxNTFZOOW5CcDBkSXlzcVdNWlc3NXpvZzVhOVJDbVJvWGR3dHRoam1QdzRnUW52N0lhRy1kNTNkTEdPbGxCajhVSU04QnZVZWNKdTMtVDYtaWpSY0t0cUdwRUpXaXZJZjNnVTJsNl9yMDBzc3d3LXlGYWptejNwZEdPazhuVDBvYmRScnlCZjFDTUR3Sm1QcDBKVUNuaUNMcFNKNDdidHpCcjBxTnE4cUNaUS1iUzlTVGFERDZOZXdaNjNRVHNYSVE0?oc=5"
+        },
+        {
+          "name": "Google News: Mega funds step up scrutiny of investments amid growing unce",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaU5kdEtJdkJTWUhlUzVRV0dHSDdzaGxOTmQwSWpjOEx5SlVJSmZWU1ZyNUd5SVJ1NHA0eEp4WTBqNktFU0I2QU1QcWd5MHI3YWpxTjRVTEZhcm9xMkpVQTcxSUwzX1E5QmlGWGpaNEJzcDQxTldhSXY4dHdsLUctV0o0X2taSmZmUWRyNkFjSk56UVJhWWxiYWJCek9TZmRRYTFqaHVsYVRqejFEbEpQVDZCSVI3VlJ6ZTFlUWdEZXNERUd4Y3FacXhsdk8tRVpPZTJrLWFpV2w4YUhqUlgwckdNN1pWOHFJd1FwaXozelA1bDhNdmpXa285MNIBgAJBVV95cUxPY2NDd2hwdnRoa25JcHhIYXB0aUNJSGZSVUgyekRyZDNONE9mak1VNTRzSjBUcmFvVVUtS2t4M2JWQ0FUSmUwRzNmZnI5dVNGNjQ3NmcxMnZvTWY2S2pmZTB5QUlzTmdLVHk0QlRPNlJ2blFlTzBwSGEzVExSYkpFTHlCel9KQ00xaFduMl9VaDRfMzBWRWtLdGxSZzJyREdzcm1jeUNCU3VlT1Q1MUQwREJ0cXFqSndBRnpBaTNjekJBYWR2SUVaQTZETzhjZ1ExWW02ejRBMnVSRldramRZc1hZSEs3eWtZZ2htWUJjX2NJWVV6aGxWWXJSc1pyZE5q?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6c0f3c058f74",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "section": "msft",
+      "label": "Productivity Software",
+      "title": "Amazon Enters the AI-Powered Productivity Software Market",
+      "body": "Amazon has unveiled AI-powered word-processing and spreadsheet applications, with related reporting describing a suite that also includes documents, spreadsheets and slides. The reports frame the launch as a challenge to Microsoft 365 and Google Docs, placing Amazon in competition with established productivity platforms. For Microsoft, the development adds a prominent technology company to the contest over business software and AI-assisted work tools. For organizations, another potential suite could expand the range of products considered for creating and handling office documents, although the supplied reports do not establish how the apps compare with Microsoft’s offerings. The announcement matters because productivity software is an important area where technology providers seek business users, and competition may influence future product choices.",
+      "uncertainty": "The reports provided do not specify the apps’ pricing, availability, detailed capabilities or level of customer adoption.",
+      "sources": [
+        {
+          "name": "Google News: Amazon takes on Microsoft 365 and Google Docs with its own A",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0swc0dQdmNiYkIxR0ZGME9kUjRvTUtGMk4tSXp3QmlYU1NvekdMZEZKc1FoSERTb0xMZU1hSDBEQV9KcXp5RTFDRUE3aTRHTS1mcGNiSFVKd3piVVhyMWt3ZDhoX0tIbjBOVDdZeTYzcFNfeGxoSmlsRFJUcE1SMVlacm50VFhVT0kycDRuS3hQWmwzc2I2NzV1TndYV3gyWFNlVVNHWURVLTNXd2ptenBIdkxRb1o5ZUl5U1BLdnVCYzBzVDZR?oc=5"
+        },
+        {
+          "name": "Google News: Amazon unveils AI-powered word processor, spreadsheet apps t",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "9f0e3d394bd7",
       "publishedAt": "2026-11-30T00:00:00Z",
