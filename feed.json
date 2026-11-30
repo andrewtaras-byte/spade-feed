@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:49:37Z",
+  "generatedAt": "2026-11-30T00:11:26Z",
   "nasdaq": {
     "values": [
       26140.029296875,
@@ -33,7 +33,7 @@
       23585.80078125,
       24129.5
     ],
-    "caption": "The Nasdaq Composite rose 2.31%, while headlines highlighted uncertainty over inflation, Federal Reserve policy and jobs data, alongside developments in AI stocks."
+    "caption": "The Nasdaq Composite rose 2.31% as risk appetite recovered and futures extended their rebound ahead of the November U.S. jobs report."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,33 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "9f0e3d394bd7",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "section": "hourly",
+      "label": "Market Focus",
+      "title": "U.S. Futures Extend Rebound Ahead of Jobs Report",
+      "body": "U.S. stock futures rose as markets extended a rebound from the prior week, with technology shares among the areas in focus. The move comes before the November nonfarm payrolls report, which several market previews identify as a central event for the week; a separate outlook also points to Nvidia chief executive testimony as a potential market catalyst. Gold advanced as risk appetite recovered, with the move also coming ahead of the employment release. Together, these developments put attention on whether the jobs data and technology-related news support the recent equity recovery or alter market positioning. Employment conditions can influence expectations about the economy and policy, while shifts in technology shares can affect broader equity sentiment.",
+      "uncertainty": "The payroll figures, their market impact and the effect of the testimony remain unknown.",
+      "sources": [
+        {
+          "name": "Google News: Gold Advances as Risk Appetite Recovers Ahead of US Jobs Dat",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5"
+        },
+        {
+          "name": "Google News: Dow Jones and Nasdaq Futures Extend Rebound Ahead of Novembe",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEJuaHZ2WGZydjZlcy00VG5HR0o0a25FT3NfU0dQVC1fMExfSmphb0xia296eHFLcGR1UDZZb0w1RUlmWHEya3lMUnFQaGdKbTQ4ejkxSUlhUUl5eWtKeTAwZU96N2wtZ0I0Ull0VG5WMGxMU1dpYUdGTklXSF9BN0ZlMFJqbVNCOVRlZmwzZ1BMazd4RDVXU2tSZ29vc3M1OUtxb0pnWmNtbXJvRXVZbXhLY1RCQQ?oc=5"
+        },
+        {
+          "name": "Google News: Dow Jones, Nasdaq aim to build on last week's bounce - These",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVNQcDZOUjUybjZzRE96eXdabkhGd1dOb1FtaGJKVnVNQVNWTVUweVlnVm5RSFJva1ZuSmNZWDM4OW9vTHRMNVFRU2NQbWMzYnZGNThXZXZObXlqMmE4c0ZiWlNHWTNwVmt1LWNLNXpGV3U0UkNtRFlFYWdQNXJNTFE0NHo0UzRhbHhaVFJZOWh0WHM3R0VRTmF5MnZLWmxrbVBaWHdkVURQQWVwTm0zWTc2dThpeUVWeFpKeWdEVDRqaUNObGVsd2xlaVNUN2lvbENxMGJ1Um9Ud9IB3wFBVV95cUxPVG5XdEdPczBzS1JpN041NGRlX1dRdE5obEZxWEpCTmVNcUZ3STh1NkNhYndtaDFES2Fta25EOUNyT2I0YkVsOXQzc2tBREs2eEFGdmlHczJSNjUwZ1RJSzV0TThYVlBtcFJfTUlHaFNvVVJSUWVETXB0WG41Xzg5Ty0xZWZTQkZ4WlZ1NWlYOXo1TVg2bU9EZ0ZYaTZFV2EzYnAwOElnUjFpeFFUb3JPcmpqdjI4QXpYNUlEclF1czhRaHZjV3dYVVdST0owMDNmYlFENUlnUUQyTTRaUk5B?oc=5"
+        },
+        {
+          "name": "Google News: Nvidia CEO testimony and US jobs data set market tone for we",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTJOMVpjN3p1RDE1MUZVbkJnalJuNjF4TDcxM3ZzLS10TlFfUTV1bHpEejN5MGJWSmZCNXBZbGRZTWlIVUdRZjl0X1c0S3E5WmlrUnpSd1NEQ0tNYkFmLWVVb2JBVE5qNExKQVFBalhTQkJIS3FoY1VMU0R0X3NfRnJXV2g5M2ozSG1uWkpNa0lwazF4cUlheG91a0RCVTdYZm5SSF9OV1VkZ09z?oc=5"
+        }
+      ]
+    },
     {
       "id": "0773866ed18f",
       "publishedAt": "2026-11-29T17:00:00Z",
