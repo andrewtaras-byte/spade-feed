@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:32:02Z",
+  "generatedAt": "2026-12-01T11:47:58Z",
   "nasdaq": {
     "values": [
       26430.890625,
@@ -31,9 +31,9 @@
       23733.5390625,
       23585.80078125,
       24129.5,
-      24479.20703125
+      24479.2109375
     ],
-    "caption": "The Nasdaq Composite rose 1.45%, with headlines citing gains in AI and technology stocks, including a rebound led by Alphabet."
+    "caption": "The Nasdaq Composite rose 1.45%, alongside headlines citing an AI-share rebound and higher U.S. stock futures as investors focused on Jensen Huang hearings."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,98 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f8c38b53a17d",
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "section": "hourly",
+      "label": "U.S. Markets",
+      "title": "U.S. Futures Rise as Investors Await Data and Earnings",
+      "body": "U.S. stock futures edged higher as technology shares extended a rebound, according to market reports. Investors were also looking ahead to Nvidia chief executive Jensen Huang’s meetings with lawmakers, manufacturing data and Marvell’s earnings; another report identified employment data and the Federal Reserve’s next decision as near-term focuses. The move puts attention on technology-sector sentiment alongside economic readings and interest-rate expectations. Futures gains reflect trading before the main stock-market session, rather than a settled change in the broader market. For businesses and markets, the data and earnings updates may influence assessments of economic conditions and financing expectations, while the technology rally shows that sentiment in the sector remains a focus for traders.",
+      "uncertainty": "It is not yet known what the upcoming data, earnings and Federal Reserve decision will show, or how markets will respond.",
+      "sources": [
+        {
+          "name": "Google News: U.S. stock futures edge higher as AI shares extend rebound -",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdllScklIWEFacndvWU96XzZRN3F4SjVNRWNfeU5jWmRwVWxsN3lET0RvRkRGSlhXWjFNVHE1ZDl6VWw3LThybWdfd0lhX3hMRE9rM3JTVDRMUkFfeEtPLVdlQWFwY3l1MkN1ZE5LTE5WdTJXcWlBeDQ3VXZRcTk4OTFfemU?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZndEUUV0cXEwVnV4LU1fSUFUUzhfTGhfTEo5clRCRUNiVmRmcHRiamViZVMtRm5yUWpnUWpjemJPZ2VVOWtuWFJFaUFNZ0l1YmwyblphSk9TaFNhUjA0SkZqd05LZS02QVd2dXFvcG44cFp0MEk3aV8xOV9rMU5sX0dDbnZXQ3ZHdVQwYngwREZzYUQ2SHlCMndwNA?oc=5"
+        },
+        {
+          "name": "Google News: Spot Gold Rises to $3,635 as US Gold Futures Slip Ahead of E",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGNNNk9jdW5wMjVCM3k4ZHQxeWdRZkR1dmlEOThQcFRNd1VFNHdDY0swRWFjVDhUZlFjWnRMV3pWSC1WUUl1RUxiMVJNQVZtMUZRdlIzRUpsQkFfMElTa1IzX1BBTE5Lal9rd0V1U1RGVVBRdGQ3NF9ZcXVOYzZYTDc2dzJUTVZYRFR4TDYzX1B3dGxxZlE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e8369a4e6847",
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "section": "ai",
+      "label": "AI and Markets",
+      "title": "AI Adoption Meets Scrutiny Over Revenue and Market Returns",
+      "body": "Artificial intelligence is increasingly being assessed not only as an investment theme but as a source of revenue. Coverage of software stocks highlights companies seeking to use AI to grow, while other reporting frames the sector’s next test as whether spending converts into earnings. This shift matters because businesses face pressure to connect AI adoption with commercial results, rather than treating it solely as a spending program. At the same time, AI-led price deflation may weigh on providers: one report forecasts that it could reduce Indian IT revenue by 3–4% in FY27, though pressure may ease later. Market signals have been mixed. US AI shares rallied for a second straight day, with the Nasdaq up 1.45% and Google rising more than 7%, while Nvidia fell more than 25% in November; US stocks nevertheless finished the month lower. These divergences show how market assessments of AI growth and returns remain uneven and can influence valuations across technology and related businesses.",
+      "uncertainty": "It remains unclear whether AI deployments will generate durable revenue gains or how quickly price deflation will affect IT providers.",
+      "sources": [
+        {
+          "name": "Google News: What SaaSpocalypse? Morgan Stanley says to buy these 5 softw",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMWFKczdSSEtfT0JsWHpXeDdMUUI4WnVpZnhNbFN6c01nQ001YnpBVlV5eHZtZUw4MWNjYlBVejFsYlNlV0RUOFI4NnlqdXcta3Bsa2RoSWNsU1dZUFo2cTljcS1TNy03TXhyMElNajdTTkZWVVpJRUx2a1oyeVgzLVFDMFZOMjJU?oc=5"
+        },
+        {
+          "name": "Google News: AI is moving from an investment to a revenue story - Profess",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43LUpmaGJwTDZJenR6VlNTVDBmMFdaM2VCd2l3bmJtNTYwUm9iZUJTWmpLVEVSVXBBNUYwUmFhM3g5dzVCbXpBdmpkRWFIMUpwcVd6dGI3OElOSUpnZnhYdFBTZEFxSmJXbl9CREdiaGJTZXlMQWc?oc=5"
+        },
+        {
+          "name": "Google News: AI-led price deflation to drag Indian IT revenue by 3-4% in ",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUMwQTQ5SXFmaVh1U0VFRUR1eTU4SWJyaWZ2WWFmc05ZYkttWXlXREN4cTlEMnRkWkkzdFVlNkJWY0J5ckZKTmlERlY1dnlXVHdFVTM2SWFuR1JyVWI3RmtJTGJVNGxTSUc2dHB0U0pvbmZ6RDA3SHRoTHpkbFJSSk9nWWcyVkF0Q00wQnBfSVcwWnQ2bk92V0VoMy1sM1FQckQydVVxME1nRmN6aWRNRmFVWm1OeThNNEl5VDlJdXA5TUNiT251VE9CSTlpZ2NhRXc2dm1lbw?oc=5"
+        },
+        {
+          "name": "Google News: AI-fueled rally lifts Wall Street, but US stocks finish Nove",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNlRrS1RHbnVDN0F5dUxHQTF2dzExMm05WllYanZWckJlRjJCelV5enhxQ3ZuLTQ4dXlIRFdiX3VMcEY5U3gxc2RiTjF5OWlrakQyUV9DaEVIcWdYLVdoVzFFUjNNcC01cVlXbDY2ejQ2MVdMNlRFQWV4cUJjeDN1djYtQmZUZ0ZYVExJQTB0TFFiOG8tM1J2WW1Id21ubThYYzkya3pUV3lMQ18ySG9N?oc=5"
+        },
+        {
+          "name": "Google News: US AI Stocks Rally for Second Straight Day; Nasdaq Gains 1.4",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EenBVLUh5d0FFVFZiTi1hZGJZM2VONDNSV2RKaEUzYnVpOWl2OHRlQnJINXJxeTZKeWlhRnRBSzZVWEZpX2JiV215STYxWFBIYjhVczE4Wi1aZTYxQUxLNGRvUkpYb29WbEpDOGZxTDZxcXg4VlE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c335cf8ba477",
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "section": "jpm",
+      "label": "Shareholder Voting",
+      "title": "JPMorganChase Announces Voluntary Investor Voting Program",
+      "body": "JPMorganChase announced a voluntary investor voting program, according to a company announcement carried by Business Wire and reports from Investing.com. A separate report describes it as a program for standing proxy votes. The launch concerns how investors may participate in shareholder voting at the bank, making it a corporate-governance development relevant to shareholders and businesses monitoring investor engagement. Voting arrangements provide a channel for shareholder views on company matters, so changes to them can affect how governance input is organized, even though the announcement alone does not establish any change in voting outcomes. The supplied reports identify no financial or operating effect. The program is voluntary, distinguishing it from a mandatory change to shareholder voting procedures.",
+      "uncertainty": "The available information does not specify eligibility, the matters covered, or how votes will be administered.",
+      "sources": [
+        {
+          "name": "Google News: JPMorganChase Launches Voluntary Investor Voting Program - B",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSkNkaExad1pSMGdpbmpBMUNIaS1Ob0Y3bGZoek00dlRpS2toY1JfUUhBOXNyTjJ1Qkt6bER1TWxjWUlEQjhDU1BaOVBBbE1odjhvaUl1YWpxMWUwLVl4UnZBdm5xWWxsUVFlcWdPYnE3N3EwX295Z0UtN0JHS2FDX0hyX0MxZjZhTGlESTRyTVZqSmZhVkFrTkpneFpzeHF4X0dDSllNelpqTjFDcTNuRE9lRQ?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Chase launches voluntary shareholder voting program",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkY2dEpLcFNuMlg0UGVYU3UwSm4tQVc0VUFkclhCeXhoMVJmc2JTQzJsdjBEX3hEM2VZWnZLOGdCMktVZ2FjRDZXSEFacm4wSHB1OVM4eFY1RlFMazB5SlEtZ0g4YUtrVndoeHlTaHJwRW9GVXJIU0RFOC1PZ3NNY25qbGF1dkV3WWJjTGxiTHlHQVFjanZ0VWhfNDZYWHhGbE5HSGVUeFBYTDhQLTlKNEZrV0dLOGls?oc=5"
+        },
+        {
+          "name": "Google News: JP Morgan Chase & (JPM): JPMorgan launches voluntary program",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUhITTFQTlVjdWRiX29pVm1fX1FkQkVFN0hURFFRbFFKZUVwdjgySWdfb0NReWdlVk5QazlROUFfSVNJcU9vNG1vWnFSbFhic2k3Nm5qR3BJZWZvNVZCd0txOWtjQ19Fd1ptNm93OWhuNnJpVjE0ZUloOGRlaVRYUG0xXy1XbVRUT3p0VmpUUEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "475249f490a2",
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "section": "msft",
+      "label": "EU Regulation",
+      "title": "EU Reportedly Set to Apply Gatekeeper Rules to Microsoft Azure",
+      "body": "Reuters reported that Amazon’s and Microsoft’s cloud units are expected to be brought under the European Union’s Digital Markets Act as gatekeepers, citing sources. The report describes the rules as onerous but does not specify the obligations or an implementation timetable. The development is material for Microsoft because Azure could face additional regulatory requirements in the EU, with implications for compliance planning and how its cloud services are offered to business customers. For competitors and customers, new requirements for major cloud providers could affect commercial practices and the competitive environment. The report signals a potential regulatory change, rather than confirming in the supplied material that a final designation has been made.",
+      "uncertainty": "It is not yet clear whether the EU has made a final designation, which obligations would apply, or when they would take effect.",
+      "sources": [
+        {
+          "name": "Google News: Amazon, Microsoft cloud units to fall under new onerous Big ",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVRoZmNMcVJQSkF3VE1jcVRiRTVjQ2Q5NGhFQTBfVktLeU5iTWJ4WEk3d1d2aS01UXBqbzBKOEZFTExTOTktNmR0amhZR1NfRGFnSndWM3dKVFFZMXFfQVRzZlVOOEMzdGlqVUVUOGdPazlzRXF1a0JhUXJ0TEdVUzdvNEhEQzZEWUZlNDJQVTM5eEV6ak5Yd0ZMMFlmbmRaX1JHc3pwWmktSEdQMzdsX0xDODc5eTBuNlZfdjlZd2NQZUZ2bHFDNE93?oc=5"
+        }
+      ]
+    },
     {
       "id": "1d8d430dbf04",
       "publishedAt": "2026-11-30T22:00:00Z",
