@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-01T11:47:58Z",
+  "generatedAt": "2026-12-02T10:50:25Z",
   "nasdaq": {
     "values": [
-      26430.890625,
       26424.8203125,
       26702.859375,
       26008.859375,
@@ -31,13 +30,13 @@
       23733.5390625,
       23585.80078125,
       24129.5,
-      24479.2109375
+      24479.2109375,
+      24800.05078125
     ],
-    "caption": "The Nasdaq Composite rose 1.45%, alongside headlines citing an AI-share rebound and higher U.S. stock futures as investors focused on Jensen Huang hearings."
+    "caption": "The Nasdaq Composite gained 1.31%, while headlines pointed to renewed technology pressure, including a 2.1% premarket drop in Nvidia shares and a nearly 1% slide in Nasdaq futures."
   },
   "jpm": {
     "values": [
-      333.5299987792969,
       335.260009765625,
       335.19000244140625,
       336.5400085449219,
@@ -66,13 +65,13 @@
       317.1000061035156,
       316.739990234375,
       322.9599914550781,
-      322.30999755859375
+      322.30999755859375,
+      324.1099853515625
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      533.52001953125,
       531.8699951171875,
       532.9500122070312,
       521.0800170898438,
@@ -101,11 +100,116 @@
       496.1300048828125,
       489.92999267578125,
       492.8500061035156,
-      487.20001220703125
+      487.20001220703125,
+      475.4599914550781
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "b6c687a2ddcf",
+      "publishedAt": "2026-12-02T10:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Rates",
+      "title": "U.S. Markets Weigh Technology Weakness Against Dollar Strength",
+      "body": "U.S. markets showed a split between technology-linked and broader equity futures: Nasdaq futures fell nearly 1% while Dow futures rose, and Nvidia shares declined 2.1% before the open. The U.S. dollar was also reported at a 21-month high, while higher real yields and increased expectations of Federal Reserve rate hikes weighed on gold. Reports linked those rate expectations to persistent inflation concerns. The moves matter because higher yields and a stronger dollar can tighten financial conditions, while renewed pressure on technology shares adds to uncertainty across equity markets. Together, the developments show investors responding to inflation and interest-rate concerns as performance diverges across markets and assets.",
+      "uncertainty": "It remains unclear whether the dollar’s strength and technology-share weakness will persist, or how the latest inflation data may affect Federal Reserve policy expectations.",
+      "sources": [
+        {
+          "name": "Google News: US Dollar Strengthens To 21-Month High - Forbes Middle East",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnFnYkpVTEZXTjA5c3pxQWdqc1NyVmFmNmVrZDNGdWN6ZG0zRmZVSTgwTnhTZ2d6dTduN3Y4akVmdXVybFNnTFQzTG80MXZKTHJPOHFHZXlSUGU4RDI3VDR1U0ptMjFGNG5ONEhrQ2tBWVMwRlgweDZyQ1VQZWs4VkVVbFNmX2EydmttbXhjTjdjRGQ4YmcwcjFmRTJMYzNfY0lNdGp3VWdZbERzNjlBaTdMVXFwZjhZRUhPMg?oc=5"
+        },
+        {
+          "name": "Google News: Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed a",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeThyZzJiV1k3U2UweG5fZElzY0JDNkVxc2gtbU50bHBkdHFUZUd2azZ4ZnJObW9XdURsWnZQMF81azdfVVVxWlR1cnRiU3J5ODM0d2FlSnNmMDlTaWdmV09VVmx4aU1CaWJsczFXcDlRX3A2MFd1eE4wSWhOdTBWbUpzV0hPMUFLNC12NUoyR1N5aFpSVThra2VNUkNFSERMVW9GdzMyQ2xTSFNpQnRwQ05xSEFQX005dU9GMWxJbGVNaFpFc0NtZmhmTlpBbk1McjVMYy1MU3g4cXMyc2g0U0d5b2w0YmdJMG5VMkVEb2VTWVJRY2hQQXRtX0g4QnkzYzVIamdqWTg2d1lqcldaRjJWWThaejBGM3JqcEFmVV9pMjB2YnFCSEtUZVJXajh4bjl3amV3UmJjdWVk?oc=5"
+        },
+        {
+          "name": "Google News: Nvidia shares fall 2.1% before market open as AI stock rally",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT1RzS2M4WE9nTVl3UWJlblU4VG9ZWVFmTGYxaFRhd1N0TDJ4b3FDdF9Qa2JvUTdxUnN5c1VFR2hYLW1hRklTOFRSN19nZ1dsaU5fVV9ROHFZMVlsZHN3S0lZdFlaU1NVTW5USXBEVE9fZnlhdzB6eWJ0Si0tQmhtU0R2LVpZWnk2cjNTZlBrVkFQQlhsSHZPcy1BdnVtRWdFanVYeU1IcmxUUlM4b29QaThhVkEtMThDaUU5dUZaUEctZ3ZIZEJMWA?oc=5"
+        },
+        {
+          "name": "Google News: Nasdaq futures slide nearly 1% while Dow futures rise as Wal",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXp3Z0tCUGZ5RDBmdTJnbnpHVFhtVGlCSk9qckZYbHNTWW5UVFZfOVJIQVpOY1d2YU13cFpZbUdVZVJRemtTb2lpQUZ3ZGtpRFBIamtDVXdNcWJMdmIwUGZ4TnZaN3Qta1lXQzdyUEx2WjdsLTBhUTRZSTNRYUtoLWZVWmRYMlVLMzZPSklFdV9JbnhuRk9CeXoyWHhJZUt0aHUzSHEzRWZWVjNSaDVXSlpTU3RvOXROMlo3dVVFdGlPZDNrTk16QUd1T3NvM0xfWDd3aEZQbFZrVkpxeDBOSmlpTk4?oc=5"
+        },
+        {
+          "name": "Google News: Higher real yields and a stronger US dollar keep weighing on",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdktyT21oRzlSYWY1Skp6YUZacGNlRHg1Q2lTb0FtOXpSM0d2OWpVRkpXX0RSTm50TUxMZzBxU1pfY1hwM2tZNDcxdk1KM21hNWlOUUY1NG14bWpkYTkzdG9fblVSbWtpR3V2MlFsYTE2d2hvOUZWeTN6VTRndkViTDU5cTJtYjBldy1DcFN4MV9wSG1KWUVDOFQ0MGM4clRoOVUwMHBEbm91TjZXUHFhTFptZjBwYUJRRldyc3YzcGtmRzJ2RDNTMWpCOGtYdUJH?oc=5"
+        },
+        {
+          "name": "Google News: Fed may raise rates as inflation persists, AI-driven stock m",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1JuRzd2cDR1N205blRFbEt1RS1OYi1xUTVUVjlBLW50NlM3NVRlU3lqZFMyY2FoV0pfOXlHanM5dUtXSjF4OFo0dTNDUWhOUUNpU0xmRGQ2TGRtMlBicVhYYlExVTMzYlNuVFZmVURDUTczWmJrdjhmWmFEM3dONmZ0NGY3ZGNzM0g1bzlGOG5JQy00NHBGQVctZ2tJWjFkcXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f71db674857c",
+      "publishedAt": "2026-12-02T10:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption and Markets",
+      "title": "AI Adoption Expands as Businesses and Markets Weigh the Returns",
+      "body": "Recent reports describe AI adoption as widening while commercial returns remain uneven. Singapore fintechs are embracing AI, but revenue gains are lagging, highlighting a gap between deployment and measurable business benefits. At the same time, corporate demand for computing capacity is drawing attention to infrastructure suppliers: Eaton’s record backlog has been linked in coverage to data-center demand, and Caterpillar has received a 2-gigawatt data-center order, with its delivery execution framed as a test for 2027. Market performance reflects both enthusiasm and volatility. On Dec. 1, the Nasdaq rose for a third day and the Philadelphia Semiconductor Index advanced 4.7%, while Anthropic gained another 4%. Yet Nvidia fell despite a reported SpaceX partnership, underlining that favorable AI news does not translate uniformly into share gains. Together, these developments matter because businesses are spending on AI adoption and related capacity, while investors are assessing whether that spending can produce revenue growth and justify companies’ market valuations.",
+      "uncertainty": "It remains unclear whether AI adoption will translate into sustained revenue gains and whether data-center orders will be executed as planned.",
+      "sources": [
+        {
+          "name": "Google News: Singapore Fintechs Embrace AI, But Revenue Gains Lag - SME &",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SX2x3TTczSGhsOEdZWnZLYlBLdnJyUERTMUoycVpwNkdDang1anNvRDRaTUU5RUtrWkdDRjhnMHA0Y0paWlhoREpQZXVRRXQwOUxXd21Zc2dOQWtPSVRmZGtmaGJkVjIwYzJDMjVvaWpzVDdoRU1NVg?oc=5"
+        },
+        {
+          "name": "Google News: How Is Data Center Demand Driving Eaton's (NYSE:ETN) Record ",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTDJnR3p3SGhjN25fUmpocUIxVnJ2N25yV1ozZC1VdzM1aF9Gdy1rY0szb3hOdTJvR1JVOEd6M1BqTC1ZdFhONVNEZ05Hd19NNnBFZWxHaHctYm9rMm9UemRHQmUteUdsVjZVeHRpR2RBakhxNGZEbUJuTktyWWFNblVob1RpNXVKMS1LOFJuNEFQRnM5UGZuM0M3T01GSUVyRWQxR0F6YjlmNkhibWc?oc=5"
+        },
+        {
+          "name": "Google News: Caterpillar’s 2-Gigawatt Data Center Order Brings a 2027 Exe",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVN2aW8wbldaRXJNNEZNVHlNWHFqU0VNRXVzV1I5YmZJNUxQckVhY19XazdDaUN5MXhTY2NGclhhd0R4SHAtdjJtRk5rdEQ3OHBRU3VadTg5WWxRZGVBVlg0ZzlfY3FRN0JOU3JaOGlTSXlpbTVMc2VhSUF4eUpVWXBtU1dKOFpLRWVDcGJpUWZfRnh6czdEdnhVc2gxWUk?oc=5"
+        },
+        {
+          "name": "Google News: Nasdaq Rises for Third Day, Philadelphia Semiconductor Index",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeG96QWhIeUFlcmhPODg1b0NxWDNUNTFVWU9lbUJGSnMtWGRNdWxQYjVvaGlBLUhiUHNrcnNzUnlqVlNDWFdPdW9zTWtDZjVZRXdYVmRQZWtFd3hpVFNNdlZIYU5UcTQ3cFRqS3VKXzJEVjJsSnhUeUo5aGdaVDRSTTF1M3JrQTNXcmFUWEtsejRhN0ZhUkFsT0VFclVLTURnRFRucjVXazVkWUV0TmZsemJYRU1Hd0VjMEJ5UHhiY2VrRmEzWVpfci1JUndlM09FWW1v?oc=5"
+        },
+        {
+          "name": "Google News: Nvidia Falls Despite SpaceX Partnership, Risks Retesting $10",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRW1sVVdEdTc5ZS1YaU1TQ1FWamhPQ0lFQllIbmVqcGcxNjFMNlgzSDcwQVl5M1NjMW1LNHVxRktJMTA2RG5Ga1dwREo4cjV5TWJ5Wko4NXd1OWI3SnJBa040bWJBbzdKY2tSMjhxUkQyTm9YWmFEQlZwNG1XemFIWkFQZHFUTzBLQ2FMM04wT0w3ZDF1WHZ1eExlWERBeEFLWDRodGJ4NGpCWkZyVGw1b2luQmwxU1RBam13TXMwRlJONHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c8d20768c0b7",
+      "publishedAt": "2026-12-02T10:00:00Z",
+      "section": "jpm",
+      "label": "Shareholder Voting",
+      "title": "JPMorgan Introduces Automatic Voting Plan for Small Investors",
+      "body": "JPMorgan Chase has rolled out an automatic-voting plan intended to make it easier for small investors to support the company’s board, according to the New York Post. The initiative concerns how retail shareholders take part in company voting. Its market and business relevance is that changing the process for casting votes could affect shareholder participation and the expression of investor preferences. The report describes the plan’s stated aim but does not explain how automatic voting will work or how broadly it will apply. It also gives no information about investor uptake or whether the plan will change voting outcomes. The announcement therefore signals a change in voting access, but its practical effect on shareholder decisions cannot yet be assessed.",
+      "uncertainty": "The plan’s mechanics, eligibility, uptake and effect on voting outcomes are not yet known.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan rolls out auto-vote plan to make it easier for smal",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa183a3JLc1NoSGpOc3czeTkyMXpuR1Bfc1VkVzZJSDhmTXJ6dFhGOFBnU2ZGTnEzMnF5RkdUelhQTldOSnN0VEhSS0t2bDRWeU15bWtDQnJlanVpNUJsajQzMFpuNFFUQUczMU44c2JHdzdtbG5ac1V5d3p3MExfSk13ZGlnNjVqejM3VUROYVFURUlmNFc5NTFicDNhMG53Q3lOdXhSSF9abGExTm8tcEMxTUdTcDNyMlhFR0lKWWpOdnU1UUZWUU8yQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9ad283f531ff",
+      "publishedAt": "2026-12-02T10:00:00Z",
+      "section": "msft",
+      "label": "Product Launch",
+      "title": "Microsoft Offers Copilot as a Standalone Business Seat",
+      "body": "Microsoft is reported to have introduced a standalone Copilot seat for business customers that does not require a Microsoft 365 licence. Coverage also describes a US plan, although the supplied reports provide no further terms. The change separates access to Copilot from Microsoft’s broader productivity suite, giving businesses another way to evaluate or buy the AI assistant without first licensing Microsoft 365. That could reduce a purchasing barrier for organizations using other software arrangements and make Copilot’s commercial offer more directly comparable with standalone workplace tools. For Microsoft, the move broadens the sales path for its AI product; for business buyers, it may alter how AI software is budgeted and procured. The reports do not establish customer uptake or financial effects.",
+      "uncertainty": "The available reports do not specify pricing, rollout details, customer uptake or the financial impact of the standalone offer.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Copilot without Microsoft 365: US plan - NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVEwNFhOUUV3NFJXYk90YW5SUjE1VkFRdV9xdHRIekNDbU5ZVFhyazNtdlBaeWNVZFhraU9ObG9GUDV0cUxXVHFuOE9EbWg2bUFkOWxINVVoUWgwa2tzQUVfelljVFZxN1M1TUJIaXVYQWhMcHpsaC1fU3ZGXzNHdVg2b3UyZGc?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft Drops Microsoft 365 Requirement, Sells Copilot as ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ELU83RFVHTXlpLTY1bl81SHFDNHdmMHllMlBMN1JHOGVQcmdHc2JEa2VOWFlobm9xVWRTb1l5bHYwUzhQdldMYWgxVzdLdDZMT2JLX2VzR0tTdGdFdVJrRWxjRlhNcHJrY3ZrUGpPWmNhM1JMY2c?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft launches standalone Copilot, no Microsoft 365 lice",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSi1WZERIU0tOVjByOEwxWDRMODgxQW9DT1hGNUxrN19XZzQ5d0ZuTVRCWUV5emFuUVBRUG9DejJNaWF4Y1c5Ym0tRzVYU2JiMmxWZHl0UEhROHJfVl9mUGNoMktmcnJzNlEwWWxMTVFfZ1d5OERDRGtaTGkxcGtfZDBWWURSUjZOTHo5b01RUjhMLWpzZXJpaVlPUDBZbHlMdWVXMnZ1Y3c4al9QeEdmRHhPOTQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "f8c38b53a17d",
       "publishedAt": "2026-12-01T11:00:00Z",
