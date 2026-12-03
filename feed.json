@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-02T10:50:25Z",
+  "generatedAt": "2026-12-03T13:22:33Z",
   "nasdaq": {
     "values": [
-      26424.8203125,
       26702.859375,
       26008.859375,
       25955.33984375,
@@ -31,13 +30,13 @@
       23585.80078125,
       24129.5,
       24479.2109375,
-      24800.05078125
+      24800.05078125,
+      24689.009765625
     ],
-    "caption": "The Nasdaq Composite gained 1.31%, while headlines pointed to renewed technology pressure, including a 2.1% premarket drop in Nvidia shares and a nearly 1% slide in Nasdaq futures."
+    "caption": "The Nasdaq Composite fell 0.45%, with headlines citing an Nvidia-led technology sell-off and concerns that artificial intelligence could threaten encryption security."
   },
   "jpm": {
     "values": [
-      335.260009765625,
       335.19000244140625,
       336.5400085449219,
       331.5799865722656,
@@ -66,13 +65,13 @@
       316.739990234375,
       322.9599914550781,
       322.30999755859375,
-      324.1099853515625
+      324.1099853515625,
+      325.1000061035156
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      531.8699951171875,
       532.9500122070312,
       521.0800170898438,
       524.510009765625,
@@ -101,11 +100,77 @@
       489.92999267578125,
       492.8500061035156,
       487.20001220703125,
-      475.4599914550781
+      475.4599914550781,
+      476.5400085449219
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "6321aaf471a5",
+      "publishedAt": "2026-12-03T13:00:00Z",
+      "section": "ai",
+      "label": "AI Investment",
+      "title": "AI Spending Continues as Investors Weigh Returns and Financing",
+      "body": "Recent reports point to continued investment in artificial intelligence infrastructure alongside closer scrutiny of the returns. Alphabet announced a $17 billion data-center investment, while Amazon was reported to have sold $13 billion in AI-related notes. These moves show how large companies are committing capital and using debt markets to fund capacity for AI-related activity. Business results offer a more mixed signal: Snowflake raised its full-year view as AI demand supported third-quarter revenue, while Salesforce shares fell after a weak revenue outlook overshadowed reported AI growth. The contrast matters because investors are assessing not only how much companies spend on AI, but whether demand can translate into revenue and meet expectations. Market coverage also describes continued growth in AI spending despite stress in AI-related bonds and recent volatility in stocks. That divergence suggests financing conditions and company forecasts are important parts of the market response, even as firms keep building infrastructure and integrating AI into their businesses. The available reports indicate activity, but do not establish how quickly investment will generate returns.",
+      "uncertainty": "It remains unclear how much of companies’ AI investment will translate into durable revenue and whether bond-market stress will affect future spending.",
+      "sources": [
+        {
+          "name": "Google News: Alphabet Announces $17 Billion Data Center Investment as Ris",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGtSMWlZUUh1cE9yeEgxdWMzM2pDRm44SFd6cTJHNXMwQ3FuMHpSeG1UQkFmU2RNOG0wZHRVLWZzWVhHak1tVm1FZ0c3d3phR3dpel82UEFMck14b3hfXzBlS2txOFozMG5nSDhfUHYzMTB0Z0lFVnlCaDJ4TlVaT2VILUlFMS1GX21fUTFBdVNNNHRiS1ZLTzRqeGcxV2U5M2UzbFRzS2xnRDk2Y05KdnVuMUd5bWp0UkxKNWNqN1k3MTls?oc=5"
+        },
+        {
+          "name": "Google News: Amazon (AMZN) Stock May Be A Bargain After $13B AI Notes Sal",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPekNtVE9LbGxRaVJOajR0dkRDalpxOUVBXzVYSzZfOUVVTjEwZkVZVUNsSlM0aEVkcE0zQy11bi1HaVBUS3hKckxRZ1dEcEs1TWdYRUhPb0xTMFd5elkyNFJLNWo4TUVoQzNhN01STUpkM1dDeHdQZWMtaWRqOUEzcE4wbWFiZzVOSjVLeGhzaUt4MF83Wmo2YU1R?oc=5"
+        },
+        {
+          "name": "Google News: Snowflake Raises Full-Year View as AI Demand Boosts 3Q Reven",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdGNYYzZMcG43Smx3WGh6Wi1ucmtadTExMGl6NVNueF9raEMyT1VwWDIxVHFxWjdzYXgtUU1VOU5ZSmMwS2JaUXRuM29zajZnQS14MjY4bVNkQzZ4VmE0UVFEV2swaTNqZ01UY2ZjbE1SNjA1VTBOU05TQ2d3bmtNNWRabVE2OTlDbGk4S0NsbDBxQkJQVU9EOEhGM1ZrSTA?oc=5"
+        },
+        {
+          "name": "Google News: Salesforce’s stock nosedives as soft guidance undermines a s",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQjUtRkRSaDFSdmxMbVdqMUg0b0I0TEsyRm5yMm5idWR6RDF6MEM2YkxSNENYc0pIeXJiWGtUSEFNbUFtcUU3cDA4TkFPTC1FWEc0SEpNSVdjUWo1VVZ5d1VBbXdGeGNfOWdKc0pqVDk1ZzZIc3dRaktKS1Y1ZVBuUjB5LVJ4aWdxaUdjMms4NVdiS2QtSWJDc2ZBb25mcmZYczJrVk82SDV6Mkl4ZWx3?oc=5"
+        },
+        {
+          "name": "Google News: Stocks are shrugging off November’s AI scare — but bonds are",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUdrWXJoUFdySEswVXd3djUweGNfUGl3WVZOUGVZQVJNZ3gybWZkUlJMM1ZqcE9NdmdUaW81SFl3LWlaTmpySXNmU3ItN3FGZUJQOHJUekdfVHRHalNjemJONkdvaGJEak9IQ0Jtb3VfMWU3aUF1aGFaQmtzc1gzUmNwYTlGaHM1ZXFKWGN0Q0dBX1JFMHhSTEgtQnRodndnQkJSYWpzQWU5UlhiX3NaOVRaUWNYTm1JVl9R?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6853788ffdba",
+      "publishedAt": "2026-12-03T13:00:00Z",
+      "section": "jpm",
+      "label": "IPO Mandate",
+      "title": "VNG Approaches JPMorgan and Other Banks About a Potential IPO",
+      "body": "VNG has sounded out JPMorgan Chase, Goldman Sachs and UBS about a possible US$300 million initial public offering, according to a MarketScreener report. The headline indicates the banks are being approached, not that JPMorgan has won an underwriting role or that an offering has been launched. If the process advances, JPMorgan could be considered for work on an equity-market transaction, while the offering could give VNG a route to seek public-market funding. For markets and businesses, the report is an early indication of potential IPO activity, and the proposed size signals the amount of capital under consideration. The source summary does not provide further details about the company, the terms being discussed or the progress of the potential offering.",
+      "uncertainty": "It is not yet known whether VNG will proceed with the IPO, what terms it may seek, or whether JPMorgan will be selected for a role.",
+      "sources": [
+        {
+          "name": "Google News: VNG Sounds Out Goldman Sachs, JPMorgan Chase, UBS for US $30",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWG9hMHFhdU1kV1VzMS0zTE5VMndlQ25QeWM3czBCSDVQRWZidnBLZTJRd0Z0Smw2RzdzNDA3a1JLRC1JQm5iNHphWGdWY05leXM1Xzctd1hBRVdGWVdaQ2xhekhTcnpOTllDX3FJdGFGeXhUNEljUFF3TWdDZ21aTUY4Q2hyWWtuNUFwQU5qcVAwYjFiX1BDeHNFM0lMaFZxRTZQRmlkSF90anJuVVgwZmhmQ0haLXMxX0xWNXFYSTg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dc5a76576758",
+      "publishedAt": "2026-12-03T13:00:00Z",
+      "section": "msft",
+      "label": "Cloud Partnership",
+      "title": "Snowflake Expands Its Azure Commitment to Support AI Initiatives",
+      "body": "Snowflake has expanded its partnership with Microsoft and agreed to commit billions of dollars to Microsoft Azure over five years, according to reports. The commitment is linked to Snowflake’s push to develop AI capabilities. For Microsoft, the deal represents a sizable, multiyear customer commitment to its cloud platform and illustrates how demand for AI-related services can support cloud relationships. For businesses, the expanded tie-up may offer a route to combine cloud infrastructure and data services, although the reports do not detail the arrangement’s operational scope. The agreement also places Azure within Snowflake’s plans for AI adoption, making the partnership relevant to competition for enterprise cloud and AI workloads. The announcement accompanies Snowflake’s raised annual product-revenue forecast, but the available reports do not attribute that forecast change solely to the Microsoft agreement.",
+      "uncertainty": "The precise value, commercial terms and expected timing of Snowflake’s Azure commitment have not been disclosed in the provided reports.",
+      "sources": [
+        {
+          "name": "Google News: Snowflake lifts annual product revenue forecast, deepens Mic",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUQ2WThUUG0zblZMX2ZlT0k4WWFPWHpqMWVWQUNlZXpIVWs3bXZIUW5Mb0NkMF9PYjRPcVV2aENJUGFfV2NXTGljZ0MyZ1NBTThYUnVXVFZTWHdONW1Bc1VVNUpwSGFaem1pakRHbm96TmFFd0pzYnZkczhVYjdjMFJlaGRVLW5DMzIwRkREMHRRR2FkdEw2THBEN0oxMTBL?oc=5"
+        },
+        {
+          "name": "Google News: Snowflake Bets Billions on Microsoft Azure Over Five Years i",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aNGdtTXRmSTFkTWE4dGZyVHZpaVZDS1pMWUdxajEzZ3BnSGVfNTNzbmc0eUN3ZU1yUlUxRkVjYmwxR3ZIeTQ3V01ZVUwtU2wzTUZ1Ulh2dWNvV2pOVkVEWC1KbkZ3LVFWMUNqZERNREI1UFB6ZXc?oc=5"
+        }
+      ]
+    },
     {
       "id": "b6c687a2ddcf",
       "publishedAt": "2026-12-02T10:00:00Z",
