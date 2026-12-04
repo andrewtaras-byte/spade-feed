@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-03T13:22:33Z",
+  "generatedAt": "2026-12-04T08:35:44Z",
   "nasdaq": {
     "values": [
-      26702.859375,
       26008.859375,
       25955.33984375,
       26169.380859375,
@@ -31,13 +30,13 @@
       24129.5,
       24479.2109375,
       24800.05078125,
-      24689.009765625
+      24689.009765625,
+      24773.01953125
     ],
-    "caption": "The Nasdaq Composite fell 0.45%, with headlines citing an Nvidia-led technology sell-off and concerns that artificial intelligence could threaten encryption security."
+    "caption": "The Nasdaq Composite is up 0.34%, with Nvidia and awaited jobs data in focus amid concerns about AI revenue and jittery markets."
   },
   "jpm": {
     "values": [
-      335.19000244140625,
       336.5400085449219,
       331.5799865722656,
       334.0400085449219,
@@ -66,13 +65,13 @@
       322.9599914550781,
       322.30999755859375,
       324.1099853515625,
-      325.1000061035156
+      325.1000061035156,
+      320.9100036621094
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      532.9500122070312,
       521.0800170898438,
       524.510009765625,
       532.5999755859375,
@@ -101,11 +100,108 @@
       492.8500061035156,
       487.20001220703125,
       475.4599914550781,
-      476.5400085449219
+      476.5400085449219,
+      467.1099853515625
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f661eb654ded",
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Jobs",
+      "title": "AI Concerns Weigh on Stocks as Markets Await U.S. Jobs Data",
+      "body": "U.S. financial markets were unsettled as renewed concerns about artificial-intelligence revenue coincided with attention turning to the November employment report. Bloomberg reported a stock slump alongside rising bond prices, while Reuters said stocks fell as AI jitters returned. Treasury yields also declined as investors awaited employment data, according to The Wall Street Journal. A separate report said U.S. job growth likely slowed in November, but the employment figures were still pending. The combination matters because the jobs report is a key focus for investors assessing the condition of the economy, while shifts in stock and bond markets reflect changing expectations and risk appetite. Bitcoin also fell amid the market volatility, Reuters reported.",
+      "uncertainty": "The November jobs figures and whether they will change market expectations are not yet known.",
+      "sources": [
+        {
+          "name": "Google News: Stocks drop as AI jitters return, bitcoin extends fall on en",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5"
+        },
+        {
+          "name": "Google News: Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wra",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
+        },
+        {
+          "name": "Google News: U.S. Treasury Yields Decline as Stock Markets Remain Jittery",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5"
+        },
+        {
+          "name": "Google News: US job growth likely slowed in November - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sWTkzZnlfUWN3ZTRoYW1nUjF4anMwbkUzWHZmdXkyaVNNUHlRWTBQbzZUY1o0OEhjWkRwNk1BWVFvdk5WM245QjhnWVl6ZkNma0Z2UkNXTG52NG9rNHlzdEdvZU9wTzBoVGlObmp2ZnlRMFIzYlE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "84b8e90f0224",
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption and Markets",
+      "title": "AI Demand Expands Across Software, Security and Data Infrastructure",
+      "body": "Recent coverage shows AI’s commercial footprint widening beyond model makers, while spending plans and market reactions remain uneven. Snowflake reported robust AI demand alongside a quarterly earnings miss, while another report said product-revenue growth accelerated, full-year guidance increased and shares rose 7%. The mixed picture underscores that investors are assessing operating results alongside demand attributed to AI. On infrastructure, Alphabet reportedly plans a major Georgia data-center campus, reflecting investment in capacity to support compute-intensive services. Yet a report linking a delay in Microsoft AI spending to IREN’s business coincided with IREN shares falling, illustrating how markets are scrutinizing the timing and delivery of infrastructure contracts. In cybersecurity, Netskope shares surged 29% as the company positioned AI-related security risks as a growth opportunity. Together, these developments show AI spending influencing software, security and data-center businesses, while market pricing responds to reported demand, expansion plans and execution concerns—not adoption alone.",
+      "uncertainty": "It is not yet known whether the reported AI demand and infrastructure plans will translate into sustained revenue growth or whether spending delays will persist.",
+      "sources": [
+        {
+          "name": "Google News: SNOW Q3 Earnings Miss Estimates, Robust AI Demand Drives Rev",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWG9JSldsT29XTmFNNm8td1Y2emo4d09SS1JZTmpVVzcySWFKWU4wX1NoZXpoZGNkRFhtLWJqNUY0cmRzSkRzUlFSNWtVVTkwUXhVQ3RtV0tiUWwwN0xOZ3Jqcmh4RkVCdThyX1ZYNG5OU21laV9oampXVGl1dDNVeUtGbnFSRXJ2OTczS3l1RjM2TkMzZzF1NE0xcXhrTFRES3pNLV9WWmxXb3EwaG5tUkx5U3h5QU1Sa21RdQ?oc=5"
+        },
+        {
+          "name": "Google News: Snowflake Shares Rise 7% as Product Revenue Growth Accelerat",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkh6NW1HelhoWVlZZVY1VEZLa0hMZEtnM2dGb0FrRmg4V25Qa3FhNWQwWXU3YUhYZlRhekVabnhndlFPWWJicjVDTzc0OENadEE5a0paemdOMXRoUGM2VU5yblQ2aFAxcnhNaWpzWjFiQkM1cWFnbURhZE1CVTQ0VG44eHkwSktLRkRfV0NtampRMEhoaDRvTE1NNG4?oc=5"
+        },
+        {
+          "name": "Google News: Alphabet (NASDAQ:GOOGL) Plans A Major Georgia Data Center Ca",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzFjLWpyam9ndmc2cUQ4RXBhTUhuM21PLThCX0tGWllacHZvT1MxVjNXV2NlV3pZLVNqaXVFX3lSajUwaFMwSGozSlBELTZadWFiYlhmX3E5T0JsbGh4WjRwVGdzcGFUNjhSUXVCOWFyTGdZWU82MmN6aG9PNE5OOWtUaUVaYWRTV3lnUXMxdS1SUjlGNUFGTHlYOXJKQzRRa2wzQ3FrTzJOZ2NMbnNhSFZMaE1yUXBtbmRzSA?oc=5"
+        },
+        {
+          "name": "Google News: IREN Stock Drops After Report Says It’s Behind Microsoft’s A",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdzVtdy1LaG5xLTNHbU9hUlhJa2VkcjFWdW01aWhPcDRUSkp3X1FkdGtQQnAxSGRjYjRCbGpKa1cxYWdoQnBaM2J4V2NlMV94a3hoTkVqU0Q4M2xuNWp5OWtLNHZRdUhvcFkzcktvR0I1RnhoaFZ2MHBpTnNFamljYzRGVDRXNmlXVldld3JXU3pCS1VKa0c0Y3dCYnhWN0JSUFpNMWpIckRjNi1OaXB4WmVGaU9Fekd6VEU0eV9UbV9STDlMRXNlUGc0SDlUZTZXaTBtczBBdkdyRjA3MVM1RDJsdVBVLTl3TmZEUW1GamNaRGR5WTlBMzZZcWh4N1k?oc=5"
+        },
+        {
+          "name": "Google News: Netskope Stock Surges 29% as It Turns AI Security Risks Into",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMHdDUXc5a3c5aHJyNjFYQXRGZU5WYjBzdHpWRUJRVGdxRWhwVGhfc3hZUE5haHM2V1FybHc3UUNvMzJJZG5mSTN2bmIwOXFsaFBvMnA1ZU1XQ2E1Q2J5SWt6LXpLY0c3ZVoyX0lMV2ZYVTVySG42NUdkdERVWTRmQnRqN0tiMHAyMFBv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fd68002ecbc2",
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "section": "jpm",
+      "label": "Credit Markets",
+      "title": "JPMorgan Signals Qualtrics Loan Will Remain on Its Books After Low Bids",
+      "body": "JPMorgan Chase has signaled that a loan tied to Qualtrics may remain “hung” after potential buyers submitted low bids, according to a Bloomberg report. A hung loan is financing that a lender has not distributed to investors as planned, leaving the lender with exposure to the debt. The report points to a challenge in the market for leveraged loans: when investor demand is insufficient at acceptable prices, banks may have to retain financing rather than sell it. That can affect a bank’s balance-sheet capacity and its ability to arrange further deals, while also indicating that investors are demanding pricing or terms the seller has not accepted. The available report does not provide the loan’s size or detailed terms.",
+      "uncertainty": "It is not yet known whether JPMorgan will later sell the loan, or on what terms.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bid",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVVZzaUVVTU1kWFJzQzRXdGlBcGJLdTZ6S0hRRW9fbmdWU25acExJczlMTWNEUWtWZUpMV2JzZmVDNDUtbzJOd2d4b2ZvbUtBcjhjLXk4UVV2UGpfNmFNTlhZcXMxTEd5S1lXcmlLbEJ5a1h6b0ZqXzhZWjZHM3ZrZnlqdG9aMEVYX1JVNDF3Nm9NNmh1T0RzOGwzYUplTGFyYXBxTWtsSEJPamR4ZlZJ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5c9bfa850670",
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "section": "msft",
+      "label": "Product Security",
+      "title": "Microsoft 365 Copilot Flaws Reported as Patched",
+      "body": "Reports say security researchers identified three data-exposure flaws in Microsoft 365 Copilot, with reports linking one path to unread email. Separate coverage says Microsoft fixed the flaws. The reports describe them as zero-click vulnerabilities, but the supplied summaries do not set out technical conditions or confirm exploitation. The issue matters to companies using Copilot with organizational information: a risk of unintended exposure may affect security reviews, deployment controls and confidence in AI tools used with business data. For Microsoft, the incident makes product security a further consideration for enterprise customers alongside functionality and pricing. The reports establish that fixes were made, but do not quantify potential exposure or say whether customer data was accessed.",
+      "uncertainty": "It remains unclear which customers or tenants may have been affected and whether any data was accessed.",
+      "sources": [
+        {
+          "name": "Google News: Cato discloses three patched Microsoft Copilot flaws trigger",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkJPRXJwRVN0UXpzdnoteWQzbXJUT2Z2YU1YSExqQzY1NXF6d1F5TldEd0g0UkVJcGVPNUFPM0g5ZlkxcnNhdEE0Sk9DZ0lMSEd2enZIRE9xYTVoR2J3N2NZdEdPVFZTaFJIakNFbGtmeXlVQk1UR0lNZWlFeWtNVzBBc1YtWUJadWlnS3FxM1I?oc=5"
+        },
+        {
+          "name": "Google News: Cato Research Finds Three Patched Data Exposure Flaws in Mic",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vWGJUNTFLaW1rSzFSdUV6WUR5V1diV0I1RFdSOTBlS0R5Yk9fd251eUNnOVV6U1FNbUVDdkJjR0pUMElfUHU3N1dpN29ldHJhaFdIQXdLUW9aTWhNcGJyYWxtTUktbVpBcXlKMUhFeU5SdTBKcXpsTmFWUQ?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft 365 Copilot Fixes 3 Dangerous Zero-Click Flaws - S",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HLUtobU5uc1VWekdOMlFpdTRkTGZvZnVOSE9QWmMxamdXUGEwWmxsNzl4YjJDNjYtdVdlVGloVnVibnhPb2VvbHduWVN0V3JhZlhRcHpBM05ETkJsWm1uaEVsVGMxUDNmS1o1ZjF5bldVLW1IVXZz?oc=5"
+        }
+      ]
+    },
     {
       "id": "6321aaf471a5",
       "publishedAt": "2026-12-03T13:00:00Z",
