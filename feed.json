@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-04T08:35:44Z",
+  "generatedAt": "2026-12-04T17:56:12Z",
   "nasdaq": {
     "values": [
-      26008.859375,
       25955.33984375,
       26169.380859375,
       26477.810546875,
@@ -31,13 +30,13 @@
       24479.2109375,
       24800.05078125,
       24689.009765625,
-      24773.01953125
+      24773.01953125,
+      24222.142578125
     ],
-    "caption": "The Nasdaq Composite is up 0.34%, with Nvidia and awaited jobs data in focus amid concerns about AI revenue and jittery markets."
+    "caption": "The Nasdaq Composite is down 2.22%, as an AI-related technology sell-off and unexpected November job losses weigh on stocks, with the Federal Reserve’s rate outlook in focus."
   },
   "jpm": {
     "values": [
-      336.5400085449219,
       331.5799865722656,
       334.0400085449219,
       335.7900085449219,
@@ -66,13 +65,13 @@
       322.30999755859375,
       324.1099853515625,
       325.1000061035156,
-      320.9100036621094
+      320.9100036621094,
+      318.7149963378906
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      521.0800170898438,
       524.510009765625,
       532.5999755859375,
       531.3300170898438,
@@ -101,11 +100,35 @@
       487.20001220703125,
       475.4599914550781,
       476.5400085449219,
-      467.1099853515625
+      467.1099853515625,
+      450.375
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "c4fe9059bc13",
+      "publishedAt": "2026-12-04T17:00:00Z",
+      "section": "hourly",
+      "label": "Labor Market",
+      "title": "November Job Losses Put Federal Reserve Outlook in Focus",
+      "body": "U.S. employers unexpectedly shed 6,000 jobs in November, while the unemployment rate fell to 4.0%, according to reports. The figures offer a mixed signal: payrolls contracted, but the unemployment rate moved lower. The release came ahead of the Federal Reserve’s next rate decision, placing fresh attention on labor-market conditions as policymakers assess the economy. For markets and businesses, employment data matter because they can shape expectations for interest rates, which influence financing costs and investment decisions. Reports described the job loss as a miss against economists’ expectations, making the data an important input to rate discussions, though not a definitive indication of the broader economic direction.",
+      "uncertainty": "It remains unclear how policymakers will interpret the job loss alongside the lower unemployment rate or whether the figures will alter rate expectations.",
+      "sources": [
+        {
+          "name": "Google News: US economy unexpectedly loses jobs in November; unemployment",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHZWVmRwajV6Q3ZnV2ZFVTZZVkFVMGctOW9TNTduQm9ERWpBTE5kb21yWDNHbmNLOFNlTkVyaEN0d1dNUHBRY2dKakVJdlppLVFpY3JBZGwxY3VtMUZzU213QmI2NERrOU9OUVhTZWtkMEZlSGU4cFZZNUZwLW9vNV9RNmh3Nm9NY3pv?oc=5"
+        },
+        {
+          "name": "Google News: US economy loses 6,000 jobs in November ahead of Fed rate de",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkowSXFRSFNvSmQ2YjVPRzJ0cUtsQnI4RmNnal9IY3dmajVMZXJBckdxU21KaExCck5YdFF3bE41NWIzQldNNjhLclhGcklDR2xPMnRMU0xkSUVzQk9ETnhIaTRJa2ZwTklVeVJOX29PM3dRbmc2aERKRVJhOFdiZThQaWxNMlEzdWFzbGZNRml4MThBMF9xMXc4ZTUxWlAwOU1LcEtpeDVvcEUzSWhfNXkyTE10bnBHeE5jVHBhUU1NSWFpY2o3N3FB?oc=5"
+        },
+        {
+          "name": "Google News: US unexpectedly lost 6,000 jobs in November, a stark contras",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMm96QVNkZDFnWDBTdGVKZkhUX003c3RnbzdPbVBGU3dXNFBiUXpMdTI1N2JTdlpEbGVzMVpoVF84eHNuaTFKWGVuSkt4OVRBMUZCelg0blJzRzhMNmtiZWxNb1U5eV9EUUlvM01VN2NkcUswTXFZU3hncU5KaE9aSXJ1UFU?oc=5"
+        }
+      ]
+    },
     {
       "id": "f661eb654ded",
       "publishedAt": "2026-12-04T08:00:00Z",
