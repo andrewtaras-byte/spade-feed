@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:01:51Z",
+  "generatedAt": "2026-12-05T17:57:46Z",
   "nasdaq": {
     "values": [
       25955.33984375,
@@ -33,7 +33,7 @@
       24773.01953125,
       24186.779296875
     ],
-    "caption": "The Nasdaq Composite fell 2.37%, as Nvidia and OpenAI setbacks were cited among the factors behind the decline in New York stocks."
+    "caption": "The Nasdaq Composite fell 2.37%, amid sharp drops in Nvidia and other AI stocks and headlines highlighting expectations of a December Federal Reserve rate hike."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,25 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "a79582599f53",
+      "publishedAt": "2026-12-05T17:00:00Z",
+      "section": "hourly",
+      "label": "Employment Data",
+      "title": "Mixed November Jobs Signals Shift Federal Reserve Rate Expectations",
+      "body": "November employment figures are drawing attention because reports say U.S. payrolls fell by 6,000 even as unemployment declined. The mixed readings indicate opposing signals in the labor market rather than a clear shift in one direction. TheStreet reports that the jobs release has changed expectations for Federal Reserve rates in 2027, while other coverage describes weakening hiring. For financial markets and businesses, the combination matters because it complicates assessments of economic momentum and the likely path of borrowing costs. The employment figures add to uncertainty around the Federal Reserve’s policy outlook as investors assess the strength of the economy.",
+      "uncertainty": "It is not yet clear whether the reported job losses and decline in unemployment signal a lasting change in labor-market conditions or a temporary divergence in the data.",
+      "sources": [
+        {
+          "name": "Google News: US loses 6,000 jobs but unemployment falls as retirements, i",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlBZb0tQbzl6WWVVa3M1Um5vc2REellhQ3hSWjZleGlZblJRU1ZlUDdrc3BTQUdUZEwxQ21MOGZLYkpKZXpxZ0YyX0pGOW9qZVBuUy1Gd1dPb1NuOWVtLTBCdFYwcnJMSmMyNTJTcFQ4Z0ZHeDVWVXdWX1BwQzlWajNzUWM5VHRFd19MZURBREJkbkNzUUZUdVlqMkQyWnJpbzdOaWpOSVMtRXloZU1XajB2WjRiVzI4LWRTeFZ3?oc=5"
+        },
+        {
+          "name": "Google News: Jobs report shakes up 2027 Fed rate bets - TheStreet",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGxQdi1JQkpyazBfRlAzdDY3T1NJRkp3bUZtZXdZSk9SVXBrbENHSFhuY1lZd21jU1NaN1VSTmpoMzBCQ0xLR0hBOU16MDJsZXF0cXJBcGxUTVRHT2MwQVlFSjVZekVsT0J0QXFXS1BSbU5qSUx5VVd2blhKczdIVHhid0JCeXM?oc=5"
+        }
+      ]
+    },
     {
       "id": "c7374d45d785",
       "publishedAt": "2026-12-05T09:00:00Z",
