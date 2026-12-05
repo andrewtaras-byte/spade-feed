@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:56:38Z",
+  "generatedAt": "2026-12-05T09:01:51Z",
   "nasdaq": {
     "values": [
       25955.33984375,
@@ -33,7 +33,7 @@
       24773.01953125,
       24186.779296875
     ],
-    "caption": "The Nasdaq Composite fell 2.37%, with headlines citing an AI stock selloff and bad news for NVIDIA and OpenAI."
+    "caption": "The Nasdaq Composite fell 2.37%, as Nvidia and OpenAI setbacks were cited among the factors behind the decline in New York stocks."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,79 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "c7374d45d785",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "section": "ai",
+      "label": "AI Market Shift",
+      "title": "AI Spending Meets a Higher Bar for Commercial Returns",
+      "body": "Recent coverage points to a two-sided phase in artificial intelligence: companies are investing in AI infrastructure and adding AI-related services, while markets are scrutinising whether the spending will produce sufficient revenue. A report that OpenAI missed a revenue target was linked to a global AI-stock selloff, and separate coverage said concerns about OpenAI revenue pressured Oracle shares and AI spending. The market reaction shows how expectations around AI customers’ ability to generate income can affect companies supplying cloud capacity and other infrastructure, as well as technology shares more broadly. Corporate use is also appearing in specific business areas: Credit Karma is racing to catch up in AI search, while SentinelOne reported AI demand alongside a higher outlook. A separate report said AI adopters see revenue gains but also higher costs. Taken together, the headlines indicate that adoption is not being assessed on potential alone; investors and businesses are also weighing implementation costs, customer demand and monetisation. That makes evidence of sustained revenue increasingly relevant to decisions about expanding AI services and infrastructure.",
+      "uncertainty": "It is not yet known whether reported AI-related revenue gains will persist or be sufficient to offset adoption and infrastructure costs.",
+      "sources": [
+        {
+          "name": "Google News: OpenAI misses revenue target, triggering global AI stock sel",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNzlLTzlxdXVfbGJBdG56VTVfTnYxQzQtT204bkJhd2xhWUpBS0VsLXdwYWhQN1g4LTlqYlJqMTV6TG92NzR1d0p1WmphUUNYbFdGQS13MktTR3M2aHl6WUxlX3pTN296Xy0wV2hpSzJQNTlDajM4Y2lZRGJQVGtpY0RiMHFrSVFFOXF0MktaUjNTTE9femlPY1BJNGNxSVM3Z0M5bFR0RFNsUmNwSnZqZlFndExDNXBrZkJYNnc3TndjOUM5MjkwN2o0cWRuTURN0gHWAUFVX3lxTE1RRTlUbE9oZEhjYW04UDViQWlDMU84dWlXT3VrQUpVWUpITmJoODV2VjQwYm00Tk5na1hHODlIc3h3eGZfOUJlUHlTUHVyaWIxZ00ydU1pZlBhNGY0SE8tbFc3Z3psZ1FVSWhYVmRRcWhUU3I5dmRFQWJFY0YxVGVhWEs0ZW5QRS1aQTVUN0NCajFrMGlBemdISUd5c2FQZnVRYmx6MGMtRi1ZTTM4WTlZNXhYYjJMZTFIMUhaM2tDbVNaMm1seDMweWNVZzJGcHB6Umdib2c?oc=5"
+        },
+        {
+          "name": "Google News: Oracle Shares Slide as OpenAI Revenue Concerns Hit AI Spendi",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5NDNXSTZYY3FPR3lWMWpPdlZWcm1ZZDMyOHNzWFl2RTAtMXJEVUhCa2ZGelZsT25UNjF3VE50d2tBaEhfdk8yWVRfTTR4RDF2TllZdVhBWkpBeXVSMkVEcmZJY05lSmR6aXJF?oc=5"
+        },
+        {
+          "name": "Google News: SentinelOne Q3 Earnings Call Details: Higher Outlook and AI ",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNTZzTDdaTmtwSm8xbGdoZ3Q0bnNMQ0FkY3RhMnJNczQyd1UyWVlGdEZRS0RSa1hqUUM5dnphcm94VHRCVlNnV1hXa1NDSG5kS0Mtc05BV1ZsQVFYSzJLR1YybzVEeURyamllelA3cGllSi1OWnNUdkhwX01sazBYRTZkeGdZOFNhT045Z0JyZFdENm1jZkdMSlMxaHkwUXZFZUxuTUJkOWV3Q1dCZDBjY21QejF3OVVSUkV1OE9B?oc=5"
+        },
+        {
+          "name": "Google News: AI Adopters See Revenue Gains, Higher Costs - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOU84R0VacEU2Q0ItUXB3M0FPemQ4N25pYVQxZ2RfQ0RzUTlXR1hCUkdkMGdqRkU1SHFubDlMMVYyd2RaaVM1d1hZdkdPMnpGbWlCZnV4bmpadkJGU0VIQ2l5d3l2OUNtNVFtNFlRVUh5S0NWX19rQ1BYVVhxc3EwWFhRdw?oc=5"
+        },
+        {
+          "name": "Google News: Intuit Cuts Revenue Outlook as Credit Karma Races to Catch U",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2NOVGdGdmRlaXFJYlp3UjdTdTNVQXo5Ym1yWVg2RHktZmJkZlpNWVVYUTR3dVRWVzQ0VWJhTmxCek4wM0FKaTRMQWlkUGc4RTVFOUlIZTQ1NHFHd1FuTWFYNGUzS1RqSlo1bzJQeTVEcnUtWXoyRlhCcXltTzNMZkhQWi1rSEluNlhaWFRFMVh5WGROLWJfNlVHZEJhZFNRNFRXQzFzTFA1aWNyOVJMWEZvRlVDd1Boa0dIQ29BUHM1My1BeGU5bEplUmxDeUl6?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c7ee4ab39f3f",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "section": "jpm",
+      "label": "Legal Stay",
+      "title": "JPMorgan Secures Stay of $20 Million Fee Order",
+      "body": "JPMorgan Chase has obtained a stay of an order concerning $20 million in fees involving Javice and Amar, according to reports on the Delaware dispute. A separate account says the court halted JPMorgan’s obligation, allowing the bank to retain the funds for now. The development is procedural: it changes the timing of a potential payment but does not, based on the available reports, settle the underlying fee dispute. For markets and businesses, the pause is relevant because court-ordered payments can affect the timing of cash outflows and the assessment of legal exposures. The case also illustrates how motions to stay can alter near-term financial obligations while litigation continues. The reports do not establish any broader operational or financial impact on JPMorgan.",
+      "uncertainty": "It is not yet known how the underlying fee dispute will be resolved or whether JPMorgan will ultimately have to pay.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Nabs Stay Of $20M Javice, Amar Fee Order - Law360",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUxXUEtBVFNCX2VqQkctT3ZvRVQwRzA4amFYVXBCWC1kX05YbmpTQ1hCd25aazFaUzI4bGpWODdBN1dBQXp6ck1QbS1WOU44V1lBYXlJZjIxaW5id2V1ZllpaUxKY3RvaGd1bXdCVDZCaVRvWFdwSDliVTRzZlpCWTBxamRPeFF0VWk3Sy00clZVYzdwaTVzWHJiX3BoRWIydnV1OThsRXVOc0Mx0gFeQVVfeXFMT2NjTkpwN2xiNnB1bWljcVdYeGREREFPX1dud1pZSDZ3OXdXeVRmenVCcEQwUl9vVW1EaE5zSXlJcjYzTVNzVWVLTkNrdzI4dkhFR1dqV0lFNlFWdDlQZw?oc=5"
+        },
+        {
+          "name": "Google News: Court Offers Clarification on Motions to Stay, as JPMorgan O",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlhoSzhhSVo2TUtfbG5GeUhmcWR2OTluN3h6aU9VVjhqSVVLaVd3Mkt2MnpXZ1ZTdTd3RTg3NU9pa2k2ZXBuQ1U4WUlaMHdjdVlnVUR2WXBDa3ZjRDRTaS13UW1QUkJBNnJLcDNiSG95YVhTSzJDWEFMUFoySmJRN0FyTUx5cXlrck54U0FmSjltenFLQmNhTjJBLUlGbmlTV2NVdEQzMEcxZlEzbkFwVFNic1JHSVhQbTJSMw?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Chase Can Keep Its Millions For Now: Delaware Brief",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXBHMXVWVWVuckpUT2hrTDNsOEQyY2FRQVY4NkVqU1daYXRqWDFVZ2YwRWc0REVxX1U1YzhRNFJNTFZfSHNNalBjQ0hNdUUwR0pEUUF6clV0a0RWVndXd3Y5RUtUZDBGQzR2d1djdWdwS3RibDJuMVhyMTRjUE4zcHFQYlJhanBDU25STlg3bHVGeHc4cEZmeXAzSEFjTGY4RU1hNGptWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3de9588906b1",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "section": "msft",
+      "label": "Cybersecurity",
+      "title": "Reports Describe Active Exploitation of Azure API Management Vulnerability",
+      "body": "Two reports published on Dec. 4 described active exploitation of CVE-2026-139934, a vulnerability in Microsoft Azure API Management. Sophos characterized the flaw as under active exploitation, while Rescana described it as an incorrect-authorization issue and urged affected users to rotate credentials. The reports do not provide technical details or quantify the extent of exploitation. For businesses using the Azure service, the disclosure makes access controls and credential management an operational concern: an authorization weakness can undermine protections around systems or data. It also highlights that cloud-platform security incidents can create response costs and service risks for customers, even when the available reporting does not establish how many organizations are affected. The issue is relevant to Microsoft’s cloud business and enterprise users.",
+      "uncertainty": "The available reports do not establish the exploitation method, the number of affected organizations, or whether Microsoft has issued additional guidance.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Azure API Management vulnerability (CVE-2026-13993",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVd3aTNlXy01Z2wyX3dDbHBmOXc0R2dncTBJcDFCLVc4X3JPYlpmNE1ramVRTXpiWjlzTjVlak1yZW05WXpfX0Y4UTBlQ1dJNVVHUXAtTUgzUy13ZTZ2VGZDTDFXc3h0Z1BCVjdfajZhZ3U5SGp0dlVCMlZndTE4blMtRE9vWTBUQ25lWg?oc=5"
+        },
+        {
+          "name": "Google News: Azure API Management CVE-2026-139934 Incorrect Authorization",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTNzUnp5a1NTS191T2VIT2dOR2ZOMTM2UHJ6Wm5ka19xVFJnYUNuWDNaRkh6M05TTTV4ODBkSGM1UGk3a3hkTmNjSzVTRmVHbFgxSzc3VDZuRmJiMFJTU2RWT01uZXVkMzBaNVBKeVBrbHdhQzhhckxsbnpKYWVzNnNFSmdJM1BNZmhpUkc2Um42TVlLNnJGTDZpb0tLSVdIZmt3QlFXMmwxQzBiQ09ybmJRTklUWWJXeldBa2lWVQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "c4fe9059bc13",
       "publishedAt": "2026-12-04T17:00:00Z",
