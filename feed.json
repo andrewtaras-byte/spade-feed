@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:28:52Z",
+  "generatedAt": "2026-12-06T17:06:33Z",
   "nasdaq": {
     "values": [
       25955.33984375,
@@ -33,7 +33,7 @@
       24773.01953125,
       24186.779296875
     ],
-    "caption": "The Nasdaq Composite fell 2.37%, with an AI-related selloff weighing on stocks and Oracle shares sliding 9.4%, while US Fed policy remained in focus."
+    "caption": "The Nasdaq Composite fell 2.37%, with headlines pointing to concerns about a deepening AI sell-off and Federal Reserve rate-hike fears."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,37 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "d8556604f6cb",
+      "publishedAt": "2026-12-06T17:00:00Z",
+      "section": "hourly",
+      "label": "Labor and Rates",
+      "title": "Mixed Jobs Signals Complicate Fed Rate Outlook",
+      "body": "Recent reports say the United States recorded unexpected job losses, while unemployment fell to 4% and one account described the labor sector as solid. That mixed signal leaves investors weighing whether employment is weakening enough to alter monetary policy or whether inflation remains the Federal Reserve’s main concern. Several reports say markets expect the Federal Reserve to raise rates this week, even as President Trump has called for a large cut. The tension matters because the policy decision can affect borrowing costs and stock valuations, and one report says it will test Wall Street’s shaky recovery. Businesses and investors therefore face competing signals from labor data, inflation concerns and uncertainty over the Fed’s next move.",
+      "uncertainty": "It remains unclear whether the Fed will raise rates and how officials will weigh the mixed labor signals against inflation.",
+      "sources": [
+        {
+          "name": "Google News: US suffers surprise job losses, but labor sector solid - Kuw",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWI3S2w4VkFXUWQ3WlptRVV0dTRVOWVBcmd4aGZvcUFLVldXRlVySHJKUTR5OWI5N2ZGd3ZndjFGN2ZUa3VTazFnTGw2SXJ2VU9rNlkyNU53eE1hdWRsZ0hKc2lCR0ZEZjNZbTZYT1FjN0VrRjNTT1BOSzZ1M3NZTGViaTdfemphWjM0a1l5cjVjTHdoN1Z2bS1MOE1wODNQM1U40gGnAUFVX3lxTFBNMTRqMGFkZk51N2tPMC1hcHBBZkxxcG13S3RBc1RnVjhZNVVtSVhoTmhIRVBGQldsVEhqWExMd0prM29mcUFJdG1VeEhDYjdLemZ6aTZLRmdvb0V5NzBjazlucUllZ21FV0tVaDR2YjhFbkVYRUc2MWg0b2VCRE5uU083SndpZVpmUWxjUEdZQ1FFTzJCdkIxZEd2cFFmOUVaSGgzOXpB?oc=5"
+        },
+        {
+          "name": "Google News: US Economy Loses 6000 Jobs as Unemployment Falls to 4 Percen",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JSElCNGRkQmJuRG9qemx3US1CZjU3UGt4NW5lMGhQU1JYVU9QX0JoekxwUldacUJIb3ZCRGFUMW5VSHd4RHZTRk5qR084ajdrV0hFbXdmZC1udGcybmVFc291MA?oc=5"
+        },
+        {
+          "name": "Google News: Fed expected to raise rates again this week, putting Warsh a",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWU4Z0lIUTB2QzhjTmROeWVuRTRTTnctRWhkcC15XzdDTnA5SlRxbXZVTG03cUZYU3pLd0doa0xpUGhjcjdncGt3cW1nYjM3MkZQTC1OZGwyRF9zbmxLcjdsc0JodkF4clhmbnFYSWE2dWhBNjk0cDktWUdhQWdLTzVFd0pXQmFRWjRfWFF0U0lUUXpaRUY5cndOeXRuQ0RTTV9yanhDaXdxYlNRb01kUXJEVnZlWEN1NEhpdzlPdGtzcXBVQ083SWtvXzVaLVFZ?oc=5"
+        },
+        {
+          "name": "Google News: Wall St Week Ahead | Fed rate decision puts stock market’s s",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNckVJZTEwNTExZDRDRWJGNGNROTRXLWFQclVqVkVBNEpGcUN0TGRwTEhramlXaUhlVjdJVlM2aWxOZ0ViU1FwbE1wZDFRUWRvQUE4ck9ma2pxdFNhNUYxY1BtT2J5QWczcDN4WGFYRFRSS2dKaEVsc21LQ2pRaEFkY0xIak81ZmJYYUJmSEpYVncwcWlDSGpGaEdqSVlnYmNIZTUzdUVkX3ZQN2tfWkNLNE5aUmZQWjFWVmQ1LVJWRnhXUGNHVmlEaDFCckFlYmd6T2tmMnlB?oc=5"
+        },
+        {
+          "name": "Google News: Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hi",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "8fe33042e615",
       "publishedAt": "2026-12-06T07:00:00Z",
