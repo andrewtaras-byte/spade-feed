@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:01:50Z",
+  "generatedAt": "2026-12-06T07:28:52Z",
   "nasdaq": {
     "values": [
       25955.33984375,
@@ -33,7 +33,7 @@
       24773.01953125,
       24186.779296875
     ],
-    "caption": "The Nasdaq Composite fell 2.37%, amid sharp drops in Nvidia and other AI stocks and headlines highlighting expectations of a December Federal Reserve rate hike."
+    "caption": "The Nasdaq Composite fell 2.37%, with an AI-related selloff weighing on stocks and Oracle shares sliding 9.4%, while US Fed policy remained in focus."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,98 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "8fe33042e615",
+      "publishedAt": "2026-12-06T07:00:00Z",
+      "section": "hourly",
+      "label": "Labor Market",
+      "title": "U.S. Job Losses Add Uncertainty Ahead of Federal Reserve Meeting",
+      "body": "U.S. employment data showed the economy unexpectedly shed jobs in November, while the unemployment rate fell to 4%, according to reports. The mixed reading offers markets competing signals: job losses may point to softer labor demand, while the lower unemployment rate does not indicate a straightforward weakening in the labor market. The releases arrive ahead of the Federal Reserve’s meeting next week, which reports say markets are watching amid expectations of a rate increase as inflation persists. The decision matters for borrowing costs and financing conditions facing households and businesses, and can shape pricing across financial markets.",
+      "uncertainty": "It is not yet known what decision the Federal Reserve will make or how policymakers will interpret the mixed employment data.",
+      "sources": [
+        {
+          "name": "Google News: US unexpectedly sheds jobs in November - NST Online",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcTFwUEhDSmlfVGJPRmM0UW1CQjNYVnRPYS1zMjl1aHdfZ0ltV3NvdktSUjNzOW8yNVBRWEc2NWxHek9LODJ4OWNZSEtpNWVLdno3SWs2Q0pwYlRNMDJQS1d2c0RPZHZ6djZCZVVvNGtfLVRZUjJwMDZZa0ZFSElSS3dyd3AwSHNTM0s4QVBVZnVKcTU3alpfc0NIUURZd9IBngFBVV95cUxPcTFwUEhDSmlfVGJPRmM0UW1CQjNYVnRPYS1zMjl1aHdfZ0ltV3NvdktSUjNzOW8yNVBRWEc2NWxHek9LODJ4OWNZSEtpNWVLdno3SWs2Q0pwYlRNMDJQS1d2c0RPZHZ6djZCZVVvNGtfLVRZUjJwMDZZa0ZFSElSS3dyd3AwSHNTM0s4QVBVZnVKcTU3alpfc0NIUURZdw?oc=5"
+        },
+        {
+          "name": "Google News: US suffers surprise job losses in November, unemployment rat",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMG9qS3BZYWR6RlVDWXVmb0g3alFabFpJcmJScldqU2x1RDktZm9hdklUemlBek9OQkZ0bzRrWUJVTnBBbEdFcmhxQjBUNTE0REZBazNUNGpNQ3V5bUZ0YWYyWHByWDBkU0pZVTFCZndRcHRvMlNweHQwTkFONHlUXy1NQlJhUWc5cFZFQU92NElCaGxXTjRmb2tBTGlGZ0F6ZUtXanhSaWZkN0RwQ3RDS1c0RjhOV0dlU18tN1FDdW40RnNuQWtKUlNhLXh5dk1uV1HSAdcBQVVfeXFMTUQ3bFhvRVZHaWx2RnQxaEZnbWZsTGNWNEVFVzBqWVA4ZndIeXBtY0J3czlfNjhsZzBwVml3WldwR0VpV2pORXdxWjdxSmRVUFhCOUg4NnRHamRMQS1JamZ4dnRFOEd0T2xQRW9kc2w1NnNSalcwbVVSLW40azZmY2RxTkxJZndVdk1XekhONXNWbUZRMXFLNGpKNE9kNENOcHhSdjNQVzNsODItcWlyRGkyZXJiM0RvZzBmbHNqUWRUZTBNNWlpOHJjTXhFN1Rrc19VNHRTdW8?oc=5"
+        },
+        {
+          "name": "Google News: Fed rate hike expected next week, with two more projected in",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW1kQmFGRjdCY2lUcFJSNno4SlFjVnZJQlp5QkxoN1lWa1hMR3JDVnB5dVpKbl91dXRRdUVUVTI3VjR5czA0SVBlYkZKTGZhVkEwN1pyYXV6dVJMcmtpU29rZDJtY2tMWjlwbjVoMjJmUVE1MUNMcTRiQ3VkS1luM3ZjdHp1OGd1Z1lmRXNuNGx2TFJJMkJ4cnVWbHJPOEdOOEdhNVNOb0owVFJoWEIzSE4zY2VYVzJEYmpEZ0FLaGMyYUkteXVGNtIBzgFBVV95cUxPOWlKLW5HbHExM0dfVmF2OEl0OG9tVV80TVZKbkphdkNqckxySnBpbzJ3UExuQUlKQ2M4dm45Z0FRS21GN0hKazIwRzYyTjBYbnN0eV96SnhHRDBpem9nMWpza3hVZlBhOV9ZS3RTMzY4eTJtNEJuZDhCWWp3VXV4amFlcGVzVjR5Mk1xa19UenhrcjJEalZ5VTZqRGEzWXp0ZHF3eHdCLVhSVXpvcDRHb2NwR0NGNDVXX1ZFSlNjeGxfM2VDNmM5ZmloRmRWdw?oc=5"
+        },
+        {
+          "name": "Google News: US Federal Reserve expected to raise rates as inflation bite",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeklidXVhX2hxLWZBNkpOMjdGZlU5VjVzdU5xamJmalJIeWVJWTBSWmhXcGowcmhOeEZCSHBnck9GaDM3ajBfYmd1dUhVVVB2Z1doSnpUN0dNTUI1WFpibnJueFNNMW5RWURndWhoRldmajNyNmphMldEUXJTYWYwVnpFQlBydE84cDNHVl9sMW5oNXZBMzhXTkc0Y2hQU2k5TnZWNy14MGZFRnVQZnJsQnJ0RdIBxgFBVV95cUxOWUVROHBuRXhIcVFXMTZYOTV3a1c5dE9fcWdVQjBhUDNQMmVhbEF4ZGhKbGo2TG5ucVg0UWR1b1R0RV90MzJMRVlseXZHeGIxMFJnNjlaelkzdkg0X0ZmNFpsVWpFaFpSOXpuWDktbHpqUGctcTM0ZHFUMktMbVIzaDZPd0d5VkNObFNVUnVZb2pJWXU1c1FidjFad2thSGNheWlHb1dGRjdjSTZ1NGZMbUw4ckttVlFQWHE4OXAwRzZXNTcwSUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "761ff5413527",
+      "publishedAt": "2026-12-06T07:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption",
+      "title": "AI Adoption Expands as Markets Weigh Growth Against Risk",
+      "body": "Recent reports show AI adoption becoming an operating priority and a driver of corporate spending. Citizen Digital reports that PwC Africa revenue rose to Ksh.70 billion as the firm expanded AI adoption, while Small Business Trends says Salesforce reported record third-quarter revenue alongside increased adoption of its AI products. These reports indicate that companies are presenting AI as part of service delivery and commercial growth, although the supplied summaries do not quantify its contribution. Investment is also extending beyond software: coverage links AI data-centre spending with demand for related equipment, while data-centre power needs have drawn attention to First Solar and onsite power providers. The market response is not uniformly positive. Livemint reports that a crypto decline and an AI-stock sell-off have renewed scrutiny of valuations and business models. Separately, Playtika announced a second 15% workforce reduction in 2026, citing AI and revenue pressures. Taken together, the reports point to potential business growth and infrastructure demand, alongside employment concerns and questions about whether spending and valuations can be supported by results.",
+      "uncertainty": "The available reports do not establish how much AI contributed to revenue growth, cost reductions or the market movements described.",
+      "sources": [
+        {
+          "name": "Google News: PwC Africa revenue rises to Ksh.70B as firm expands AI adopt",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnNoTVM4bVZnbm1peWw5a1NTTFZ6Ym4yRWdjUW50N0F0UV90WFlMMjRvajVpR0UwYVFCcTBMdG1qYWoyTUE2eFNYd2ZYemhQMjcwM21HR2VVZV9ONjRRZjF1ME1kZWdrZXg0QlVwQmFtSnhZOHhGUl9hbkRiVS1KM2FzQnFoS3daamxUMnZPN0xVZGxEZXhPbWVjTzlCLW1fbXY1SQ?oc=5"
+        },
+        {
+          "name": "Google News: Salesforce Reports Record Q3 Revenue, Boosts AI Product Adop",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzlUZnpZTU16VUZmVEd1V1R6S2l3b3ZSOUZ0eVpjX2tRZDhrblh0d0EzQ1hFSUE1ODNXd0o1TXRBcHNlblQ0ZjVDZkRZWVNnTDZVRXB1cXl6ZlZsa3lhLXBSbUdJaVVDMWxYRHc3aDA3M1N2eWcwSzRDYUtCWkJZQjN2OVJSbWdrclBWcmpLcWIzWXFOc2c?oc=5"
+        },
+        {
+          "name": "Google News: First Solar (FSLR) Stock Rallies As AI Data Center Power Dem",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdUMyWDJwLVhGYVk1NW5KeUJBMlVkQXJxeDBWV016M014R1BLVlpNR2MzVWktRkljVEZFWHZCTDZNVmM0ckZRbER5T2Fsa080R2ZvZ095a2d2WjNWNW1UNjJnY2dRNG9Uek5FT1paTkFiRG1JZ3ZMam5Rdll3ZkF4Q0IyNTk3dTdzWGJwWXJ2SGRqSUU4RExMa3RUSFRtSGI3TGtEbzU2djdtRTVCbm54bklmSy1uVC1KdHJsckpjanQ0c2cwMTJrWFZEWlpVRThieFHSAdcBQVVfeXFMTkd0OE1zTTFmZ0lOendlOG5LRV9EVXNHVVcteGtDZjlTc0NYY0Q5U3JqZFBSM3U2QURhdVpQcS1XeV9YOW9aZi0teUFER215VF9pU3hyRHpOcHBfUFhLc21fRlZBTU1lMkphdjF1V3AzOG12ZVZrMUtSQnVydnZwdGZOSFFjX0pOeElLU0t4N0tkTVNUV0J0djBuMEJoUXRPYlQ5bWdFcXpQOWhnQmVRX3FhT1VqRFFTSTNkX0UteERBN215TFdDaVc3MHI0VmJldnFGMnhxeFU?oc=5"
+        },
+        {
+          "name": "Google News: After the crypto crash, is Wall Street heading for another t",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTE16b1hrcnVya29peGJYcFFzSG15WTNzSUNNbElKV2RaM1dKYll1aEo0VWJuNTR6UEhhYjRSRHNOeXJNdmNMSm9JSjZwc1pReWplczFDYlNlSjJGMENGMEZPQVJQdWF1QjU4TU85OThnTUFJcWdRMGFRay1OdlAyVlE2cHdGQkdNZlhRSWZMTTQ5WXdYMUZNSV8zT3F5UzYwaV9EbXZPMEV0OXhqLVYyZkdadmlzN2xKLWlxWHdBUDRXWkJmR1YzV2R3eWs4R09fU1Fob3g2LVdYY3gxblZCd2ZuSHRkTkpfRjQtUkFwS1VPeEJvZEY4dtIB_gFBVV95cUxPbDl6UEF0aS1xckhGa1gzRmlmdUQzMnFGVm1pNkdrOFUtRGN4amxUZk9WTGlvS2tqWkVNLUY3ZFVGd2o4cVVWa3ZwMXV4OFZha0hTc1pnVHJ5Z0htT29ZRzhLOU1DV0dSUEJ1YWVUWTlZS3JUNE5hNmdGZGVMaXhLLWZfdzhRcTNuTHEzOE9JZmctT25wWnlHdHJnbXFCSE8xaTN0MkZxcDgwY1ktMDFHZXhKdW9BZWZOZUJEa1plNTJQNjJURjhvYTBrQXJjSFdPbl9Iczd5QnFkbVJJNU9EeEN4cmpHSlkyRWo1bDg4MjRSQVRuZWFQNU82LUlQdw?oc=5"
+        },
+        {
+          "name": "Google News: Playtika Announces Second 15% Workforce Reduction in 2026, C",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenlNeWJRV0J5a3VXeW1lOGlMOUFXUmpocFA2WFR6clV3UXVnaEpabl9zMGhqbEdBMnZaUC15anRlbUhwQktmYWlMZHYydDlYdmhHTTgtYWxkV090UUpXcUd5LXJtWWp6cVduMlY4REJWdHN6amY4Y2tGNHRsbGVpNHQyczF5djZZN2dDb2lOYkg5cDN4VmN0MkJVNHR6ODZQWGFVdFFWckZPbmh1V3dVY0RaSkp6LVBPSkHSAb8BQVVfeXFMTlVWZW8zUnZHT2RLRmpaamNCbERzUkFwTUZLa0ZrLWFIcU1nTWo0Sm1GTnFDZmZFYTA1bnlPcUxRQm5mZnNWa2JlTERQOEhDTXJqV1p3LXlsMzd6Y0h0bm1JRzlLOVpRTWRxTXltOTFRcDBiMG9xYkVFV0hTdVo0WC1YSGtwYlczdmVhTElEd01WVFRDd3ktandHRDIxcjg5WjA2VFNwb1VpUW9wZnFWWmtVLXA2YV9kVTdDOGFaelk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "79307a3b297e",
+      "publishedAt": "2026-12-06T07:00:00Z",
+      "section": "jpm",
+      "label": "Finance succession",
+      "title": "JPMorgan Chase Names Bregje De Best as Next CFO",
+      "body": "JPMorgan Chase has named Bregje De Best as its next chief financial officer, according to reports published on Dec. 5. A separate report characterized the move as a finance succession plan intended to signal leadership continuity. The appointment is relevant because the CFO role is central to financial reporting, capital planning and communication with investors; a succession decision can therefore inform how markets and business partners assess continuity in the bank’s financial management. The source summaries provide no further details on De Best’s background or the transition, so the announcement supports only a limited account of the change. It does not establish when she will take up the role or whether other finance leadership changes are planned.",
+      "uncertainty": "The available source summaries do not specify when De Best will assume the role or provide details about the transition.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Chase (JPM) Names Bregje De Best As Next CFO - Simp",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkpVZG5zNER5cUtVRE92bEtFVW1oZVVHRTZpYnM3b0xMa3RDRlZQRFV0bWptU0hUbXNYVFRmcHRKUkxwQnlORVRGYy0yS1lzN05YWnpvVkJocFZaQVVRalRBNTIwLVVobTdpSkVUTndFVWRORHZ5WDZPVXdGVHIxLTRVWGpmUEFaZk1kNWdrbWF0LWoxWDFpcTdsdnltV2c0MGZNU0NCRTVMZy10N3gzRW9BTmt6MjRyNnfSAb8BQVVfeXFMUGNyOG9hNmI3UXR4NzZ4RlBaeC15aEZVRkpQY3pyOVdUQzFnLUlTWWlqUkl5TWhIaTRUNW5kMWQ0THhjUzdLUjBQb2tybE84MW9EVTBrNFVUdC1BdWVXZzZkSjR5TnlUaWZDZE1aN29OVnBBenNWNzRxLTlEWnBVTlZwX3E0bm1KTEdoTV9OTHNkNl9STkFjdGhLMXJpb0dJTXVGQ3I2MkFQQ09IeWtGOXBFanFzbm9GSmRXRUNBZmM?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Chase (NYSE:JPM) Signals Leadership Continuity With",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHAxaE1rM1RfNWJHWEs0RlRtblZvSDAzOFgzUjJWWXBpUkVzN2hjRkk3TGhEUnFnNG5QZlJzZWY0dzFFLXdjQ0JUeGMtWkQ2VTUtYlRlVWRyRzZublMzd3JyOTZKVXZSck5sdjN0NDV2Y2pDSW16UjhpTjdzVnV3TFI1OHZZVFFLSC1zMWJPSnNCc2VobEJqZThYSklMa0RnNDk5ZjMtcXo4UlhxNjlIU094SlV6VkU1b0g2dk9wLWMtaGZG?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d0766bd18e10",
+      "publishedAt": "2026-12-06T07:00:00Z",
+      "section": "msft",
+      "label": "Cybersecurity",
+      "title": "CISA Adds Microsoft Azure API Flaw to Known Exploited Vulnerabilities Catalog",
+      "body": "U.S. CISA has added a Microsoft Azure API flaw to its Known Exploited Vulnerabilities catalog, according to Security Affairs. The same notice includes flaws in Ping Identity’s PingIDM product. The listing makes the Azure issue relevant to organizations that use the service: inclusion in a catalog of known exploited vulnerabilities can prompt security teams to review exposure, assess remediation needs and prioritize defensive work. For businesses, this is an operational risk as well as a technology concern, since a security incident involving cloud services can affect the systems and data they rely on. The available report identifies the affected product area but does not provide technical details, so organizations cannot determine the scope of exposure from the item alone.",
+      "uncertainty": "The affected Azure API versions, technical details of the flaw and any remediation timetable are not specified in the available report.",
+      "sources": [
+        {
+          "name": "Google News: U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZ094UFVMNUZBS1J0RTc1Y25tcWY5cTJ6dEQxMXhVX1NETlpyZEFEaVIyWHM1WmpTbUNXYlh6eTVJYWcwMTRRdGdUdFBQYUFycTFCN1dtM3dBM09nS2Fhd25nRWRVZ0MwQ25uaW9uRXo1NE1rMk1GdVlBSHVicmZrV1pTYmtmS29pTUF5NF8zTmlZVkRhLUlpTnp3QWVVOW85NGwzRHFxN1JmU2MycFhYMTdTNkJhc0ZKcEluR3d4SEhWUkJweVgyNXp0aG94LUExNHVwcFBVelF2RDVfc3hPXzFnRVZybzFPa3Y0TjR1Qzg4QdIB9wFBVV95cUxQejM4ZnpZU29WN3RCQW9jY29GQ2VnblJzODQ3cXh6MkszRk50eERkSnpubzVQNDlkY2JBTU9uZnR4bHN3aWotZXJGM3BLa2JBdllLQjAwMjJuSFNXZXpDWTJpVEVzbk5LZGpNenNvTE1aNk10eE1uWklTRzFvbE16bWVZYmFGVk9ZcXdqX1RsVkY2RGFfV1lyTGFHd2kxRHlJcVNMZzQtVnVrc0xHTEJmUTBwY3JzcXY3OGhUMmZITkl3bXQtVkxIa0lDczNEUHBqWGVkSWl1ZVZJRC1rcjh6MFVPQWhOVzlqaWR1UGZRSVdwZWxFY0lN?oc=5"
+        }
+      ]
+    },
     {
       "id": "a79582599f53",
       "publishedAt": "2026-12-05T17:00:00Z",
