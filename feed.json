@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:06:33Z",
+  "generatedAt": "2026-12-06T23:20:47Z",
   "nasdaq": {
     "values": [
       25955.33984375,
@@ -33,7 +33,7 @@
       24773.01953125,
       24186.779296875
     ],
-    "caption": "The Nasdaq Composite fell 2.37%, with headlines pointing to concerns about a deepening AI sell-off and Federal Reserve rate-hike fears."
+    "caption": "The Nasdaq Composite fell 2.37%, as headlines pointed to plunging U.S. AI and chip stocks, falling U.S. stock futures, and investor focus on Nvidia and the Fed."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,33 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "47dbae81fb7d",
+      "publishedAt": "2026-12-06T23:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Fed",
+      "title": "U.S. Markets Weigh Technology Selloff and Federal Reserve Decision",
+      "body": "Reports on Sunday said U.S. AI and chip stocks had plunged, while U.S. stock futures were lower across the board, adding to concern about a fragile rebound. Investors are also focused on the Federal Reserve’s upcoming rate decision. Coverage points to competing pressures: Wall Street worries that policymakers may be relying on outdated economic data, while a separate report linked gold gains to weak jobs data and renewed debate over the rate path. The mix matters because interest-rate expectations influence financing costs and valuations, while swings in technology shares can affect broader equity sentiment. The reports do not establish whether the market weakness reflects a lasting change in outlook or short-term caution.",
+      "uncertainty": "It is not yet known how the Federal Reserve will respond to the economic data or whether the weakness in technology shares will persist.",
+      "sources": [
+        {
+          "name": "Google News: [Good Morning Market] U.S. AI and chip stocks plunge... KOSP",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wU0hIZEFuVV9UcGxNRERRRy1rNGJpcHRrSldNenBsNWlEZ25qZWl6RDJFRlZNdVJmUGRfT2xnRWc3QmtvMkx6RTYyaW1naGFpVXJnTDUwRHlSTEcwaDBSMU50eDUwSENWbjVSZ3JQMy0tSm9mOVpXdTNYdw?oc=5"
+        },
+        {
+          "name": "Google News: Global Market Outlook: Fed Rate Decision Set for Dec. 10 KST",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5peGpJQjl4aWpDSC1wT3o4YlUtWVFkY01kMHpNRFpLb0VRNG5FSXhEbWpCNWVzR0ZzNjI5cWtQRjdqNF9EYk1HY3ZYVzEzWk9UblZuQXJZQ1Yyek45QTY1NlM1aFlmMVlmZXZGaVRR0gFmQVVfeXFMTXoyYWxhQTQtck1nVzRodmt3di0wT2xhS3l0NUhLbmhIT3U1WWhyYzdMUXl4UUo0c3FrYWY5dFdJS1ZIYXhQekl2V2V6ZkVSd3lGaG0zclhMa1lrSm5rTEg0dWFXTmZn?oc=5"
+        },
+        {
+          "name": "Google News: Wall Street is worried the Fed is about to wreck the economy",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdYbmdoRDAydFFkc2ZncXU0R3Z2MlVhM1QyNERrMXJuSzh2SVlJaGhaYXAyaWVXSU1BYnNMeXE2NUVVSkJ2N2tEcmZCdE5ablNlLTFlc3pZTUdPZDJMV0pnT2k0X0czcDN1cGUwb04wQW9VU1hOaDRKYi1Ib3pCdkF6VW5rYVM4bTRmMFNaMThEV25zR0hjQjVUMDVrMzlLZ0E?oc=5"
+        },
+        {
+          "name": "Google News: Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Dat",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjlScVQyUFpwQTl0SHU5VEFUN0JkLVZ0WWFzNUNGOVlLVTZDSnFncUtZQmZ5Y1NqZ2RrRTJjMEtFTGFNbGdFcEpqOG1jNkpaMXFuSlF2OWtQdVg3SnEzSnhoT1NqNjZ5UW9qVEV3eFVxcGRiSmY3NmwtWHVyem9mQ2VpdnFpTEttOE9Yb3ZNR2FnT05HM1VEQnlieHpESXlRODFVOXFIZFc2bDV2TmZ4ZTBUTdIBuAFBVV95cUxNVzBHYlo0aTloTFlfVVAwdURRWWt1cFNKMHRicUFuMEZEZDZMM1JKaHRWWG1Qb2tOVE8zTG5lMXFvZFZWbFVTU2tsZWc0RnFHNzZMZGdKbVE3TERSUXNyb2RNMUstd2xxSVlIZHFHVFU0c2VnRnlFbnpwc05OU1YzeUo3aUlVMkgtYWw5Ul94d2hVemxLNVFfR2NzS3BoYmloMVE4VGhseDNwd2VDeFJQa08yTTdGbGZS?oc=5"
+        }
+      ]
+    },
     {
       "id": "d8556604f6cb",
       "publishedAt": "2026-12-06T17:00:00Z",
