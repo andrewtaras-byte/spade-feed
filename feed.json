@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-07T08:05:49Z",
+  "generatedAt": "2026-12-07T21:51:23Z",
   "nasdaq": {
     "values": [
-      25955.33984375,
       26169.380859375,
       26477.810546875,
       26549.849609375,
@@ -31,13 +30,13 @@
       24800.05078125,
       24689.009765625,
       24773.01953125,
-      24186.779296875
+      24186.779296875,
+      23826.03515625
     ],
-    "caption": "The Nasdaq Composite fell 2.37%, amid focus on the Fed decision and interest-rate outlook, alongside volatility in AI-related stocks and risks involving Nvidia."
+    "caption": "The Nasdaq Composite fell 1.49% as technology stocks slid, with headlines citing declines in Tesla and Nvidia."
   },
   "jpm": {
     "values": [
-      331.5799865722656,
       334.0400085449219,
       335.7900085449219,
       339.29998779296875,
@@ -66,13 +65,13 @@
       324.1099853515625,
       325.1000061035156,
       320.9100036621094,
-      317.8500061035156
+      317.8500061035156,
+      314.7799987792969
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      524.510009765625,
       532.5999755859375,
       531.3300170898438,
       531.010009765625,
@@ -101,7 +100,8 @@
       475.4599914550781,
       476.5400085449219,
       467.1099853515625,
-      450.0
+      450.0,
+      458.57000732421875
     ],
     "caption": ""
   },
