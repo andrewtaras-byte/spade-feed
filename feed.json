@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:20:47Z",
+  "generatedAt": "2026-12-07T08:05:49Z",
   "nasdaq": {
     "values": [
       25955.33984375,
@@ -33,7 +33,7 @@
       24773.01953125,
       24186.779296875
     ],
-    "caption": "The Nasdaq Composite fell 2.37%, as headlines pointed to plunging U.S. AI and chip stocks, falling U.S. stock futures, and investor focus on Nvidia and the Fed."
+    "caption": "The Nasdaq Composite fell 2.37%, amid focus on the Fed decision and interest-rate outlook, alongside volatility in AI-related stocks and risks involving Nvidia."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,90 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "1762637ff9bf",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "section": "hourly",
+      "label": "Monetary Policy",
+      "title": "Markets Focus on Fed Decision and U.S. Inflation Data",
+      "body": "Near-term attention in U.S. markets is centered on the Federal Reserve’s pending interest-rate decision and upcoming inflation data, with market coverage describing investors as jittery ahead of both. The decision matters because interest rates influence financing costs for businesses and the returns investors demand from stocks and other assets. Inflation data may also shape expectations for the Fed’s policy path. Broadcom’s earnings report is another item on this week’s market agenda, adding a company-specific focus for technology shares. Together, these developments leave investors weighing monetary-policy signals, price pressures and corporate results rather than responding to a confirmed new policy outcome.",
+      "uncertainty": "The Fed’s decision, the inflation data and Broadcom’s earnings results are not yet known.",
+      "sources": [
+        {
+          "name": "Google News: Markets Jittery over Fed’s Interest Rate Decision, CPI Repor",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNy1fY3lPdUlKQUV6NWRSdTV0WU5EYUtfZnluMXptbTFEVXF1VXMtd19vZXVxUHlHUXZ1RGdocktKTGNmUWQ5Z1VFaVM5el9Fdjd0cktqdkVKS1JqWjhZM3BHSVpWV055SEMzMU51WkRlRGxOakVwN3dmTlhWUmNYc1ZHbUh1eXF2Z29FLXZxRUVUMWs?oc=5"
+        },
+        {
+          "name": "Google News: Fed Rates, U.S. Inflation, and Broadcom's Earnings Report: W",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSUQxT3ExbjIyRFJDN1dUcHV4YTY0U1U0MHlJM0tEM1o4enNJTE0wdGJZRWpkWHlaVWlONmhmUmJpMjNHdVVUTEdUb29pazRfak55ektzWWdWejRZUlNTZ0JJUDBnODhtLWJOU2stRVhhZjZaVFFUUUEwM2RzbmtXT1hWMmNQeFp3aWtFUHpIaFJNU1ZCbzRmQkQyc1BvSEYwUjlEU3hDZDhyN2VHc3pBbS1WaUFZOXJ4bm1SaUlDTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4aab88d65071",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "section": "ai",
+      "label": "AI Commercialization",
+      "title": "AI Investment Shifts Toward Commercial Use as Infrastructure Forecasts Ease",
+      "body": "Recent reports point to a tension in the artificial-intelligence market: companies are seeking commercial uses for AI, while expectations for some of the infrastructure supporting it are being revised. A forecast for neocloud data-centre spending has been cut to $754.8 billion, signalling a reassessment of expected investment in capacity. At the same time, Indian agentic AI firms are reported to be attracting users and pursuing revenue, and SentinelOne’s AI security business is described as gaining momentum as its Prompt Security acquisition comes into focus. OpenAI is also reportedly asking workers to focus on revenue growth ahead of a potential IPO. Together, these developments suggest that market attention is extending beyond the development of AI models to adoption, sales and the cost of operating the systems behind them. For businesses, demonstrating that AI products can attract users and generate revenue may become increasingly important alongside infrastructure spending. For markets, the combination of commercial momentum and a lower spending forecast underscores that expectations can differ across AI-related business segments.",
+      "uncertainty": "The available reports do not establish whether companies’ AI products will generate durable revenue or how the revised data-centre spending forecast will affect investment plans.",
+      "sources": [
+        {
+          "name": "Google News: Neocloud Data Centre Spending Forecast Cut to $754.8 Billion",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVkxibHpzRHdqc1kxd243bVl0OVRuWDFjc1AxLWNJTHoyRTVmRFBOMENpanR5ZGpXV09qeURvX2NqNWhUTW5PaUpUcGtPYk13QnMwc0V4UDV5bTlXRlZLSDdUcFc0R3U4S213R2hseWJrTllUcVVqaXBRT2FmaFFZS2ZvYk56aGFB?oc=5"
+        },
+        {
+          "name": "Google News: SentinelOne’s AI Security Business Gains Momentum as Prompt ",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVEZXWE80bnhIbkE4RVpJbGEydkhvNHpUdWJHY2JocHlMWmNsS2tfWFljNkpDblQ4VWhUVEkzWjViUzBxRjNsMW9sam8xS3hWMXF4b0JON1FVNkZfNTJpU0lRU1lCdUpmaXU2cHZzTFpUVXIyNFJUNm1ZMnJKRjdMMG95ZmFjWXd1V3Jjcm5xNmFUVVV3WUtpckpndFVodFBkYWRSeS11MkMtVjJFbTFQOUdPMmtkblp1NzdMSV9nNmNOTXFKQzZ6eg?oc=5"
+        },
+        {
+          "name": "Google News: India’s AI funding moves from models to markets - The Financ",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUt3S1c1VWZwZ1lfMnUtN2VDeHl0d0pRaEZzX0lfVTczOE1PbHVVMDlWa3ctM25nVUhCc2Vld3YyalBIWWY4OXktRlRXQ2VKTElSTnNhTTMyVm9jeWFwc0x6MXp6Mm9sM1NXUkhYeXhKOExtdHl5dENVcV83alZzV2pRQmdOaVZjdGQzVGo2M0cyY3FEUXMwbE9ad2RNUEZLbGxrc1JWa20tUdIBsAFBVV95cUxOS1l1V1JDckIteXctLV94RmdBRXY1dHJ1RHBUUm9yWFp3dHdlT01OOTNPSjIybEF5UUtxSVVOQ1lmN1lXNTBTbjlobGZVVHNKbDk4VlFsM2Z0UGVPMDE5clVyVFUtRjU0ZEpHSzFoS2t3dzFXZ09fS2p4NXN3aTdvY1BpUUstb3ZObnJVUDFDOXZldUlvY216dkZJOHdQX0d0alZ6MGIwbFB3UG9TYTd0SA?oc=5"
+        },
+        {
+          "name": "Google News: OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO ",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa21CWmVScDdRbXB1OUl4clg0VklIelQzZ2p4d2pZZHdDWlN6VnBkNXlyMUs4d0VieVdYWUh3MmhsdGMyM3BnSUxOa2tZY0hOd3o2SGp6RzJkamRHa3ptSkhqY2pkR0tlTmY5c3ViVjVRdDV6WVRMVU5PTzVBZExLOFdFM29Fd3J3SDFHMk5vRVlzY0JZc3hpTjYtVGVIVlhMV0hhVG5hOWctUzBiVTNiV3hDeU9GeTVUYVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a2a476ce7db0",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "section": "jpm",
+      "label": "Business Research",
+      "title": "JPMorganChase Institute Links Small-Business AI Use to Higher Revenue",
+      "body": "JPMorganChase Institute research, as described in two reports, links regular artificial-intelligence use by small businesses to about $47,000 more in annual revenue. The coverage also says older firms did not record a comparable gain. The finding puts a measurable business outcome alongside broader questions about how smaller companies adopt AI, and may be relevant to companies considering technology use. The reported relationship is an association, not evidence in these summaries that AI use itself caused the higher revenue. The reports do not provide enough detail here to assess the sample, the definition of regular use, or how revenue differences were calculated. The amount should therefore be read as a reported research finding, not as a result established for all small businesses.",
+      "uncertainty": "The available summaries do not specify the study’s sample, methods, or whether the reported revenue difference reflects a causal effect.",
+      "sources": [
+        {
+          "name": "Google News: JPMorganChase Institute finds regular AI use tied to $47,000",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrZWRxZC1WR1pibHNka1JMaVFiSlA0NkM3V0R3SjhZaTZSdEkwbHYxdnB4T2d3MGhwZ1U3SEV1MHBHUjVNTHVSWTVCaWVSWE9uaGJScVRNRXI5NC1RcVFaMEhTXzFpX19WOG5VX2Q1bmhrU1p1MUxyS1lUWGM?oc=5"
+        },
+        {
+          "name": "Google News: Small businesses using AI made $47,000 more in a year, JPMor",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGV5eE5zZTdyMmxvRTlfbm1ROTFZRlkxTmJYQm00Ym5fRUR5bWYyRWx6cU51VHZzaURsMGhZU0luWXktN2JldDRIRWhuMVJaUE1vWGZFN2E2b0VjSUdvR1BIR2NtclUwbFNWRU1oam5Sb19DQ1lUNW1KWTNiVmNaZm81dHpFMkxpTXpLaXhfUDAydzVKdGJn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1485dec9b1fa",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "section": "msft",
+      "label": "Copilot Usage Limits",
+      "title": "Microsoft Clarifies Weekly Copilot Usage Limits for Subscribers",
+      "body": "Microsoft has clarified that Copilot access for Microsoft 365 Premium and Pro subscribers is subject to weekly usage limits, according to reports published on December 7. The coverage follows earlier messaging described as promising “extensive usage,” prompting the company to explain the limits. The reports do not provide a complete account of how the caps are calculated, but the change is relevant to customers assessing whether a paid AI assistant can support regular work without interruption. For businesses, usage ceilings can affect internal deployment plans, user expectations and the value they assign to subscription features; for Microsoft, clear limits and communication may shape customer perceptions of Copilot’s paid offering. The reports indicate a clarification, not a broader change to Microsoft 365 pricing.",
+      "uncertainty": "The reports do not specify the precise weekly allowances or how Microsoft calculates and enforces the limits.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Copilot users face new weekly limits despite 'exte",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSTFmQ3N1UGJSN053MWdESTFvTFdHUWVzcFlla0FJaThEcEp1NmFTRnRFUXZuVTlVOUZ5V0ZiVV8ydEpNQWQ3cUxEU2stZ3JaWHgwTG5EelpYUFR0ajZ5Q2U4d1BSX1lBUjNNcGhhWFE4R191R1pvZ3B3NVlaM0xVUWZsVXVkUVVPQ0lyTC1oSHZPUlRNTnFMMnVKMF9OdzhIUGJXcU1FRGhJMVVCMWxHTjVodlF1VF9Hd0ZhLW9BdEsyVmw0ZzhzdzZfcFFRNkdGcXhseUg3TDZsRHJ5WjJwQXdTeFE3blRFcld6OUVmN3VLMWhUS3pMU3lRQnlXS3A2LV9Z0gGIAkFVX3lxTE9vWmIydnRoSnhCV1RnLTFLeTlVWFU1TktMQkU4a3ZIVlVUeVl1UDgtUDVGNWFkeE1KeDZLZEd2TWlNeWNTNldsS2lkTUdJR1ZPU0VoalNweXlvSkZUNkkxdHNqSU5mVURhd1FEMzdCbjlPaHBLRjRfUDctbTluTE9EMnBpWG1XcnVRVzlRcU9LZzVkQURwZmhpUnpxaFgwSzQweXNvUHdsa2I0TDN0eTFkR3kzR0RVeV9aQVozclJ2RndVMXZDQV9HZnVYSmRQb19CY3dpVUI3cnB3VldkQkVEcGRxXzI3UWpzV3pUdkxIeENEZEdtNllpaXVhUGpuLUJiS0Z2OURWNQ?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft clarifies Copilot weekly usage limit for Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNcG9GUE56LWJsZXFKZDVNdkRfaHJUUmNXNkNxTmFhekVXc0Z3WHY5SUJYMDJfcXdXa0RfdW5MVWE3MEtjcWp2aEp5RHlrOVF5SEJPMTJpWFpkNUdDUUhmRllSQ0xmaGtOQy1YREprVmhyUTFJLWtNVlRSR0FFWjFEUVQ1WlhkankzMUlKVUNMZkZZNjRNVGlqd3ctSkR0Rlc1MFFaUzFtU3hiQ0NSNGQ3RllUUng0VWxJS2JIOW11YmFtaUFvbTVVMzdyRjBaX0FNYWV2anVCdXkwLWpZS2lXR3VtNDFJa1lYUUpIaDJyOHRKVmNBekxtc01qTXlpVDF4dTNRMExMWl9SS2ljY3JJaGlPd3ZzeGFYUVNCYWY1c20yLU95SFBHckMxb1FmZ0lGZlZIeU1PWVRndkJ1UnNMMENrZS1hRFVIaEF2LTJoR05ZbzZydEh5ZktxdkpjeHozWVJPdzhTTWgxVElMMVo2R0JKckV1d9IB-wJBVV95cUxPOU51Y0JpcUo4VGtFTEVHeEY3T2tyVEtBLWRfN1Ryc3BUeTNvZzdiWDg1OGZ0YWxwMDNDQ1RCTF8zVElVODA3TWwxRklwNUxET1oteWlqd2daVldVWG91NkJBNHB2V3laZ0Rfb3IxZEstMGJWcXhlenlpeWxFN1hWTUhXTjlXeEhFY29CVk1nT2dYZ3VYOHpkN3AxQVQ2aG5tb2E3UlNHX1VpMmVpRjMxWmMwN0pQRnVrN002OTh0TkxTWlR6a1QxbmVFaUR0S0FBM3Mza3VMeW83dTgtM0RkTVJ3T1RrdDBOSURoLTRHMzc0enJIVG9PM0ttVWRnSDZsQjhmMzBnNmgxZlFqRmxaSGhabHYtOE5VMks0RVNLRkVuWElqX0NCT0k5NnlESl93QlY0LW5FQTBuNnlRX3p4SkxnLUhCd3BtX1lNR2VuOEsyVVU5QTY2WDRzNG9JUXZkS28xR3R1cng0bU9JRlFMcDJEd0RlWTQ3UDM4?oc=5"
+        }
+      ]
+    },
     {
       "id": "47dbae81fb7d",
       "publishedAt": "2026-12-06T23:00:00Z",
