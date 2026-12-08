@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-08T07:41:30Z",
+  "generatedAt": "2026-12-08T20:24:31Z",
   "nasdaq": {
     "values": [
-      26169.380859375,
       26477.810546875,
       26549.849609375,
       26184.720703125,
@@ -31,13 +30,13 @@
       24689.009765625,
       24773.01953125,
       24186.779296875,
-      23826.0390625
+      23826.0390625,
+      24029.376953125
     ],
-    "caption": "The Nasdaq Composite fell 1.49% as technology stocks slid, with headlines citing declines in Tesla and Nvidia."
+    "caption": "The Nasdaq Composite rose 0.85% as technology stocks rebounded and investors awaited the Federal Reserve’s rate decision."
   },
   "jpm": {
     "values": [
-      334.0400085449219,
       335.7900085449219,
       339.29998779296875,
       343.5799865722656,
@@ -66,13 +65,13 @@
       325.1000061035156,
       320.9100036621094,
       317.8500061035156,
-      314.7799987792969
+      314.7799987792969,
+      311.19000244140625
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      532.5999755859375,
       531.3300170898438,
       531.010009765625,
       530.1400146484375,
@@ -101,11 +100,31 @@
       476.5400085449219,
       467.1099853515625,
       450.0,
-      458.57000732421875
+      458.57000732421875,
+      476.8299865722656
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "641de4de237a",
+      "publishedAt": "2026-12-08T20:00:00Z",
+      "section": "hourly",
+      "label": "U.S. Markets",
+      "title": "Technology Rebound Lifts U.S. Stocks Ahead of Fed Decision",
+      "body": "U.S. stocks advanced as technology shares rebounded, while investors awaited the Federal Reserve’s rate decision. Reuters reported gains across Wall Street indexes as technology shares recovered; Bloomberg said U.S. stock futures rose as Nvidia advanced after a four-day decline. The movement puts technology stocks and the Fed’s policy decision at the center of market attention. Swings in major technology shares can affect broad equity indexes, while the Fed’s decision matters to financial conditions and business financing. The gains therefore came alongside, rather than resolving, uncertainty over the policy outlook. The headlines point to markets weighing a recovery in technology shares against the approaching central-bank decision.",
+      "uncertainty": "It is not yet known what decision the Fed will make or whether the technology-led rebound will continue.",
+      "sources": [
+        {
+          "name": "Google News: Wall Street indexes gain as tech rebounds, investors await F",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Futures Rise as Nvidia Gains After Four-Day Rout - ",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5"
+        }
+      ]
+    },
     {
       "id": "491b11d7f544",
       "publishedAt": "2026-12-08T07:00:00Z",
