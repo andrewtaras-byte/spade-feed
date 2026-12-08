@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:51:23Z",
+  "generatedAt": "2026-12-08T07:41:30Z",
   "nasdaq": {
     "values": [
       26169.380859375,
@@ -31,7 +31,7 @@
       24689.009765625,
       24773.01953125,
       24186.779296875,
-      23826.03515625
+      23826.0390625
     ],
     "caption": "The Nasdaq Composite fell 1.49% as technology stocks slid, with headlines citing declines in Tesla and Nvidia."
   },
@@ -106,6 +106,79 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "491b11d7f544",
+      "publishedAt": "2026-12-08T07:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption",
+      "title": "Markets Weigh AI Adoption Against Infrastructure Spending",
+      "body": "Recent coverage points to a widening split in the AI trade: attention is moving from companies that build AI infrastructure toward businesses seeking to use AI and generate revenue from it. MarketBeat reports that BlackRock upgraded U.S. stocks as its AI focus shifted toward adopters, while Yahoo Finance reports that Salesforce is pursuing AI-agent revenue and that its top 10 deals reached $1.6 billion. These signals matter because the commercial case for AI increasingly depends not only on infrastructure investment, but also on whether firms can turn adoption into paid services and business value. At the same time, the investment outlook remains unsettled. Crypto Briefing reports a $515 billion reduction in the forecast for AI data-center spending over 2027–2030, while separate coverage highlights financing costs for AI infrastructure and demand for data-center equipment. The combination may leave markets weighing the prospects of software and other adopters against the scale and funding of infrastructure build-outs. The reports show strong corporate interest alongside uncertainty about the pace and returns of spending.",
+      "uncertainty": "It is not yet known how consistently companies will convert AI adoption into revenue or whether infrastructure spending will meet current forecasts.",
+      "sources": [
+        {
+          "name": "Google News: BlackRock Upgrades U.S. Stocks as AI Focus Shifts From Build",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2hmZl9vS24wWjJ2MzBjZXFvRVlNVnlhb2E3YTZyUGRxdTNPY1JBNmJYczhlcVhxRFUyaXpibjRURWFzSlB0WjJZb1VnOWdDcXJYT0JpMmN4ZzRRSVV4OWpYNzR5OGgwOGJkMEY0aUlMVXdIT2YtTHp3cms5azUwa3A5dDVIT1VDLXZ4Q0dhV1pHakt5WkptczBSOEJlY0c5OEpFM3lnbWY2SGFTanVQWURCbmhMWHFvSjN2XzdfTzVSekx6TnVkbV9kbTVaZw?oc=5"
+        },
+        {
+          "name": "Google News: Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Bi",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGVZZ2NwNm5MdTdXbVI3TDRFNEl4WlFpRGNRZ2xMY1l6emVHXy1fM1MxTE9Hb3lpcFhrN0FfYVlNb1R3QmpFZUlVTkh4YkZRY3ZDYU5FcWJwT2s1Y01tY0U2NVQzcUJFNXhXcldPMUpaUlU3emJ4OG5DRVdVTVZQT2hzbm9IdzZUNU53VFBVMURvbGItY1d5NHhpRXA?oc=5"
+        },
+        {
+          "name": "Google News: AI data center spending forecast slashed by $515B for 2027-2",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT0xjRDdzUDVxMFl5MVI0dzJ0cGw3SDlXdHl0elBPSkFha2VNZ0pfWVJwdm5lbW0xaW90VTY2VnFReXZzWTZLaXJNUVVETXFkSzk0MTBOMGtOVXlWVGNzZUN4SFhWZEJ4M25RNmN6LU8zX2NvRTZDV3NXN3F5TTNrZ3FJaXpWOEpPNjUteUxWNkdTZFpX?oc=5"
+        },
+        {
+          "name": "Google News: Oracle Stock Hits Three-Year Low as AI Infrastructure Financ",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0xhY1BtRjZxVW5Ha1hzQkdxUWtEMEtyTF9ITlN5d09kVkJFR01Pb0ZKYVkzcEhWaVI5MC1MbEFDbDBUU1FiUHYzRTFEbkg1V3ZUeWR2RGxYVVVuU1p3WGhyX2syRkF5c09OZC1ZRUtmeGdnWFhfQnpCdS1DUGRaR1hLY25lSXhLY0ZMUW9Ddk96R25pVE1VWFgySEx0bFdRcW0zWnJn?oc=5"
+        },
+        {
+          "name": "Google News: Vertiv Stock Draws Interest As AI Data Center Demand Support",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnNYNWhibnV3Y2JmdjMtdVV2VDVJZUdSZkM3UjMtZFdSNUFUVGlsbnV6aVJHbWxjcTRJbkdfTm5GSTFtT1pTY25ZXy13dXk0S2VCdjd4TlhocFhWbWRONHZ1T29CQXVoSEpralBKd3dNRXBUQ0R1TkxDd2xfOHRveUJNWGtTcGcxT21EQWFlSVF2ZHlwLWVoWVI4M0MzLUNXS3dFekZkb2E4TU9uWHE1VGlIdlFsdFFrWGNDT2t3ZUN5Z3c1WlE5cU1wMXNyR0NVRXItZktB0gHbAUFVX3lxTFAwaTBHNTdjZVlSSW15QXBUMzZQRWowX09BRHRSZmRrQTVtUjM4RVhoS2hBM29YX2ZSVFhnMlNoVEhiVHZHcms1MHFuemk5OTRBTnBlS0x1TVdvaFhXZWdXLTQwSmcweEpMWWhJTkNsUVlESi1rT2h0NTdUOEk0WjRfQlJ4ZFVoT0xVZzNvcHhqSTFpWUx6VHRyamN4YXNNcEFlb3lIaTlYVWhBaGo3X0Y5QVpiTTF1V2dPZ1VtMExmTzR0MzFfWmVVU0pONUZ5SlI4TlpjN2ZiYU9HZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a38383da2289",
+      "publishedAt": "2026-12-08T07:00:00Z",
+      "section": "jpm",
+      "label": "Board Appointment",
+      "title": "JPMorgan Chase Elects Paul Ryan to Board and Risk Committee",
+      "body": "JPMorgan Chase has elected former U.S. House Speaker Paul Ryan to its board of directors and appointed him to the board’s Risk Committee, according to reports. The appointments add a former senior government official to the bank’s governance structure. His Risk Committee seat puts him within the board’s risk oversight framework. For markets and businesses, board composition can matter because directors oversee management and controls, and risk governance is relevant to confidence in a bank’s operations. The supplied reports confirm the appointments but provide no detail on Ryan’s individual responsibilities, how the committee divides its work, or whether the changes will affect JPMorgan’s policies or oversight.",
+      "uncertainty": "It is not yet known what specific responsibilities Ryan will hold on the Risk Committee or whether his appointment will lead to changes in its oversight approach.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Names Former House Speaker Ryan to Bank’s Board - B",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDNiSnpIMGwxX3RaYlZkVGtvZ2ExRmZ2ZTZxOTUyRVdPTDhZZFRmUU1zSGlUN1U2eE96WGE3MXhpdjNFUEV5Zy1mek9xakJza2hDdXhhQWQ4SzFVRTU5OUZLS0JZT05DQjlUQ1FOeXlrclprQi12ckp6YnBheE9lc19qVXBueVZDeHplcnBobEFLRU9fY1lTT2RMSDAzcUhHQk5lSzdnSi1RVGtDM25DbWZn?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Chase elects Paul Ryan to its board and Risk Commit",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYVA3NDR2U09zRnFuaTlXS2NqSmZ0RENtWjdNNklHell2ams2T2g1ZXh2Yjh6Z0c5VDBOMExvbXZSWm01a3RVb1pjem13V3NKVHNwQldkOV9sT29PazQwbDNYU3RpaldlaW11ZTB0OGdXWTdDSTZGTE14MzlwUGVZblFsRzZkQUtjdWZNQmtBVDVXQUUtcmltY2xTcmV3QkwtYWJZX3U0MmQwZ211QUx6UE1hY25WdXJPTHVGN1VKOWhZaUk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e7bdab650339",
+      "publishedAt": "2026-12-08T07:00:00Z",
+      "section": "msft",
+      "label": "AI Software",
+      "title": "Microsoft Previews Copilot Code for Windows Insiders",
+      "body": "Microsoft has opened a preview of Copilot Code, an AI feature that generates applications from natural-language prompts, to a limited group of Windows Insiders. Reports describe access as beginning with Insiders in the United States and Canada, while another report says access carries subscription requirements. The release is a test rather than a general Windows feature rollout. For businesses, the development brings conversational AI app creation into a product trial, potentially giving users a way to prototype tools with less reliance on conventional development workflows; however, the available reports do not establish the quality of outputs or whether they meet enterprise requirements. The preview also extends Microsoft’s Copilot into software-building, a category relevant to organizations evaluating productivity software and developer tools. Its commercial significance will depend on eventual availability and capabilities.",
+      "uncertainty": "It remains unclear which subscriptions qualify, when the feature will become broadly available, and what kinds of applications it can reliably produce.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Launches 'Copilot Code' Preview for Natural-Langua",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMYUI1WUVsVjNxUHBBNmNka2E1LTN5c0RsSTZEbkpMQ1E1NmZ3YnZ5YmNhZW1uajFJT3Nqa3RBLXJSZ3B0NjNhNFBVTmVFM3NTamp1UjBBZXRYM2N5MGpoS2hyRmJrWTdmYTY0SmlUSUFkNExUVmc?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft releases Copilot Code preview to Windows Insiders ",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWdZQ3NaWjJraVhnc0JEbTBuN3RvWll4MV9ZeFI0UzlVRmZVWVBQYzE0TF9yX3E2QXB3RkFhLWhNc1cwYW9fTHcwWHlodlhnY2VEaE1RcG9nX2p5OE8wUXRzLWpvU2xJVW1CZURyX015UjBmemEzZlNBeXA0Rk12eWlOa3Z4Zlpm?oc=5"
+        },
+        {
+          "name": "Google News: Copilot Code lets some Windows Insiders build apps with AI -",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa0pYN1hQMnBnSGxuRVZNYmdRbHVZVnVnNVJrRXFNMER1UmdBdE5nMW5oajc2RU1OR3FQSE82WUNSTWpFMW40b2ZGVWd4cTZQT2FiWjZKRFZhMWNvbk5BV3RVYmxHejc4cmJLQkp3bmZIOFhIU19DX3N3Z3EwQ24tcXBn?oc=5"
+        }
+      ]
+    },
     {
       "id": "1762637ff9bf",
       "publishedAt": "2026-12-07T08:00:00Z",
