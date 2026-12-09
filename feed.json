@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:24:31Z",
+  "generatedAt": "2026-12-09T05:42:48Z",
   "nasdaq": {
     "values": [
       26477.810546875,
@@ -31,9 +31,9 @@
       24773.01953125,
       24186.779296875,
       23826.0390625,
-      24029.376953125
+      24026.109375
     ],
-    "caption": "The Nasdaq Composite rose 0.85% as technology stocks rebounded and investors awaited the Federal Reserve’s rate decision."
+    "caption": "The Nasdaq Composite rose 0.84%, while Nasdaq 100 futures fell more than 1% ahead of the Federal Reserve decision, following a 237-point gain in the prior session."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       320.9100036621094,
       317.8500061035156,
       314.7799987792969,
-      311.19000244140625
+      311.5299987792969
     ],
     "caption": ""
   },
@@ -101,11 +101,111 @@
       467.1099853515625,
       450.0,
       458.57000732421875,
-      476.8299865722656
+      476.8800048828125
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "fd1f47c37b18",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "section": "hourly",
+      "label": "Monetary Policy",
+      "title": "Markets Weigh Fed Decision as U.S. Futures Slip",
+      "body": "U.S. stock futures edged lower ahead of the Federal Reserve’s rate decision, with Nasdaq 100 futures down more than 1% after the index gained in the previous session. Reports pointed to concerns about another rate increase, while investors also awaited signals on the Fed’s outlook for 2027. Gold moved higher as investors remained cautious, according to Reuters. The rate decision matters because the expected path of interest rates can affect borrowing costs, bond yields and the value investors assign to stocks and other assets. The mixed moves show markets responding to uncertainty over policy rather than a settled view of the Fed’s next steps.",
+      "uncertainty": "The Fed’s decision and any guidance on the 2027 rate outlook were not yet known.",
+      "sources": [
+        {
+          "name": "Google News: Nasdaq 100 Futures Fall Over 1% After Index Gains 237 Points",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOTNlZFZsemFRNHNtZUdZOGJTMmw3cmxLUzVJSHk1UGdFZEdwUXU3bmVVeVA5LUJ5eGx5cUVLZmFlWE84aG9PX3lyZ2szVU5aQVZkNTRPWnc1eGxKOTRfMmNITXIwLW1oalZpS1VibE5MdmoyWmtsaTR0MkdQenJWbnVWTEhTZnJ1Y0RaYlpuc2xIN3dmeXQxSmI2dEZnb3FMWE9pOXA3b0kycENhMW9janR0UWctUTlXVVp1R1pEeDFoTkpic3VEeXRwUnRfeXdSNFRSSlpETFBoYUdCTXNvei1TT2VIMUpNTndiNEJPbw?oc=5"
+        },
+        {
+          "name": "Google News: Gold ticks up with Fed rate decision on tap - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
+        },
+        {
+          "name": "Google News: Fed poised to hike rates again as markets await signals on 2",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRTdYMkxPNTJJWUQ4bmI0cVI2aU9MNWNaR2NVaXVxSXNnY1ZCZi1qdC01aUtlbThWMFg1ZHZnY0UzLWVXMEZaSEN3TW14Q3JmdmZzcVNucE4wM1ZSYlRwbm9yX0RfWDlXSXFQSmt3WG5RZlprX09HYjFTTDZJYTNyUFh4SlpsWlVlSGkxQ18yWTN3amVlUFZUcTJHdy1vRmg3b0Fnd1lHa25ITDM1LWtrZC14LW1pWFltRUlGUFBZSjl4YmstdXFlQnF0WEh3MU01UXfSAdcBQVVfeXFMTUJneW9rVl9JUTZ3Y0I5NU1qWHhSTGQ4d1NhbTNTT0hEaTFwMEpBaHhZM3ZZSF85ZEstU2RLN1BHRGZmTEpBdE81MElhc1BTMC1VX0RMa1dwckF4dVRKbWNCNUNXZENkeW9aYTlickZzMjFGSnloRXJ4RlRxOU9VT25pNmo4NmFYWGlhV00xYnlxeUttZzNlR2YwSE5lYmp6RkNXQmZMR1oyaVVCdXRqNzQ4OVZ5Y05VVmxKV25kQmJRRWhUbEJ0dkMwVUtFZXl5QnpNT0NQUXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f5e4d3adde21",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "section": "ai",
+      "label": "Enterprise AI",
+      "title": "Companies Expand AI Use as Markets Weigh Spending and Returns",
+      "body": "Recent reports point to AI adoption spreading across business functions, while the scale of spending and its financial return remain under scrutiny. HSBC estimates that firms spend about $16 per worker per month on AI, suggesting that current outlays are still modest. Companies are applying the technology in distinct ways: MercadoLibre is developing AI advertising tools intended to encourage greater seller spending, and JPMorgan is exploring AI-enabled shopping with the aim of supporting card revenue. SailPoint reported that AI security revenue exceeded its $120 million target, alongside a rise in its stock. NetApp was reported to have posted record revenue as demand for AI storage increased, while Salesforce’s expanding quarterly margins have prompted questions about whether AI could improve profitability further. These developments matter to businesses because they connect AI adoption to potential sales, security revenue, data infrastructure demand and operating margins. For markets, the picture is mixed: company-specific demand and revenue reports sit alongside concerns that slower AI spending could weigh on semiconductor stocks. The evidence describes activity and expectations, but does not establish a broad, realized productivity payoff.",
+      "uncertainty": "It is not yet known whether AI spending will rise substantially or translate into sustained productivity gains and higher profits across companies.",
+      "sources": [
+        {
+          "name": "Google News: HSBC: firms spend just $16 a worker a month on AI, so the re",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYlNJc1JOLVFja3M0Z3huZ0tOR2xXR3JTaXhfVUJDSkVkQi1FR0tjWlRBd1BQRlpuazkzOGRJRks2MENnaFBuLWNqQnUwT1dReTNuT0RUY2xaX0ZGMGtXZ3VUTy1LSUNUMmlDNEptT1lMc05xS0JVNFRfNFh2ckt6OGQxcEdiQTZwdjZadEFyWnl3OERHN2lUa3BxaWFnZ2p4b3d0anJ6ZU8ya2YyQlA3UVdITUYxS0EtMk1WTV85OFpGcERfZURpenVn?oc=5"
+        },
+        {
+          "name": "Google News: SailPoint stock rises as AI security revenue surpasses $120 ",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUE9BbzZmRnhxanhoRjFWUUFOUFlxLWNoVWRENWtlaTZyekV5SlhmamwxTDdWZkNueWJ6Z0dHNnhMVUtYUDhaVzBWc3dHWW9ldHJtWFo1ckRiNWZ1OERCbmpvdUExaU9QX0NvUnpSRHJieEtxcVNSeVJ0RTZyOUZvTWdXVWExb3B0bVhWM2xDMkZtMFZYc3pCWVBDQUFYb2tmekJDNXNPci12T0dnX2lyOHFpV3AwYzd2bDJ0T3ROWDByYzVUM3ptUTlR?oc=5"
+        },
+        {
+          "name": "Google News: MercadoLibre's AI Ad Tools Aim to Unlock Higher Seller Spend",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVZGejFGUlZQVW5tTVlla2wwTEc2WnFCQUluTTVwbVV6TWdnYlVWRTB4Y3NPYkFGcWttNFNTNjl1eWM1MGVnaWhFdmw3RnhqNW4zei1zRnYwV3hZUmdvY1k2UGM1UG5Mbm5aWGtiTlNIRWEyRGppbG1iTEtkMEt3dk1UTlI?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Re",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEI2WWtjU2F5VWtoNmwxYU9wLXhYSlpxLVdPR1djREpPZ1lvMk5Hd3ZLNGV1UHpmZEZFNnJFZWJtVXZyQzB3aHNObkxBZkJ3V0pWYXNyMW9yRnhsMEI0TzQ0OXBicHZSNUR3Y3JpNnNsdFZ3Rk1CNl9qSXhWMWJuRGQxNVlwYUUzSGtteVotc3RSZGdGUlFyYjFkOXhUQUVsVXFwSFl1WnJqS3ZBeGRpMnkxdWZReEhYeW1FR0VB?oc=5"
+        },
+        {
+          "name": "Google News: NetApp (NASDAQ:NTAP) Posts Record Revenue As AI Storage Dema",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSFZDQXlxWkU2VVZ3WUF4X3JUbFJsVDFBU1lSWDRCcWtrZF9MTUp0RC1QU2FydTFkOEJObXp0am14UWVKdGMtRDBHWmU0N0Q5MHM5TTJDSG9tMElVWHAyMkI4MDZXOUtiOFViS1I3bm1pdk01emVXdEtGeWFuY2Nwd3EwUGwzVkFHRkxUUHVDRVU0V3MyWUpTOElSMXRBbmJoRXZVVy1NMkNRNkp6b1piSk9vT0JUcWtkek5kb08tXzNzSGMxTWs3Z1R1SQ?oc=5"
+        },
+        {
+          "name": "Google News: Salesforce's Margins Expand in Q3: Can AI Lift Profitability",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVktiZTMyTkEzNF96YTh6bE1rM1V5MXptMXFBZHpSQ2xzZVVzMTNCeGJha0lfOFFJY212QXU2ek05amdxbmNfSmxMaG1NQTY1Z2NTTXp6S0pmeGF6N0RaSXpsbllwLU9kaGlrdkQ2MUxRUVFSS3B3UzdxVm5OWHRvZUMxMlpXeGtjLUVxUHFERWtFbVN4YzRHSTRNQUVSeXVuOHpnSVBhSWlsdTV3aURTX0NLSlNvblBTdy02RWhEbnY?oc=5"
+        },
+        {
+          "name": "Google News: Hawkish Fed outlook and slower AI spending threaten further ",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZWHhCUnpyMzVIdnBCQ3Z1eFBHUVRXRmEwMG5fVENfdHI2Z0FISjdKTU9LOXRya1VVVkNrNXpCM3plZVU4VWZoN1RkVFlsbWJrNHFlMXNvd3RUZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "431ed36394cd",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "section": "jpm",
+      "label": "Cybersecurity",
+      "title": "JPMorgan Investigates Data-Leak Claims as Shares Fall",
+      "body": "JPMorgan Chase is investigating online claims of a large dark-web data leak, but has found no evidence that client information was exposed, according to Reuters. The claims have drawn attention to cybersecurity risk at a major bank and to the reliability of alleged stolen-data postings. Reports on Tuesday said JPMorgan shares fell quickly to a session low, with other banks also moving lower. The timing places the claims alongside market attention to a possible operational and reputational risk, although the available reports do not establish that the allegations caused the share move. JPMorgan's investigation and its reported lack of evidence of a leak leave a distinction between an unverified online claim and a confirmed incident.",
+      "uncertainty": "It remains unknown whether any client data was accessed or what evidence supports the online claims.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan investigating alleged data breach, finds no evidenc",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Shares Quickly Fall to Session Low Leading Banks Lo",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUI2VHRreGpuUFE5bUdlbVVWZVdfbk40QU9uY3dvNi1iWmNxblBQWmtxbzEtb05LQkE3RlZMak9CR3NMLUJ4YzJVTkI1TmZGOGgyVUpfWEwtR3ktYnNiTmVQQzdZQ2J3WkdkcXJPdzJsRzZLekx2dHE2Si02LTM3VHB6ZzdSc3JJV0FQbmgyaUQwUUFNdkdISHkxU2p0NjR1dWNJZVlOYjdEaDhyakRxTmFnelI?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c8541319a200",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "section": "msft",
+      "label": "Cloud Regulation",
+      "title": "EU Designates AWS and Azure as Digital Markets Act Gatekeepers",
+      "body": "The European Commission has designated Amazon Web Services and Microsoft Azure as gatekeepers under the EU’s Digital Markets Act, according to reports. The move extends the bloc’s digital-market oversight to cloud services, and reports say the companies must comply with the relevant rules; some describe a six-month compliance timeline. The designation matters because cloud services are used by businesses, and regulatory obligations could affect how the providers operate in the EU. It also signals that the DMA’s reach extends to cloud markets. For markets, the immediate development is regulatory rather than a reported change to either company’s products or financial performance. The reports provided do not detail specific operational changes resulting from the designation.",
+      "uncertainty": "The specific obligations and implementation measures for Microsoft Azure, and their practical effects, are not yet clear from the available reports.",
+      "sources": [
+        {
+          "name": "Google News: Amazon, Microsoft ordered to comply with EU’s Big Tech gatek",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa25VNVRiQ25vMXkzUjBYMVZXZTBXZ3RVdzlUMVJJWU41anljSExhSlpvWlk2bEstcjFHNWM2STFqVV81Y1hnUzRJVnpTWDlDcDVCNmpma1dGLW81MjhIbmVXYUxaTUJmRzV0clpWQW5QQUVGX0Frem16WXg3Y0ZrbG1NcGRqYThIMXNpRmJCN0xrbUxhakdNZE1IZHpwLURCUHBwSDhYN0Q2a1JT?oc=5"
+        },
+        {
+          "name": "Google News: EU names AWS and Azure as DMA cloud gatekeepers in six-month",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTA1ZEtkeTBxMlNJazh3SU4zZ1RxT19ZN3hfZEtpNFdqSF9EMG9mNXEwWXp4X1pWMVMzUVVUOTh2bUtsUnNuMlRkakNvbk4yeElTdkotdVI1eXE2WnA2RklvZVdidUh5b0ZQRWdudkpzVElLXzRUU2RJRFh4LUxFQmxVdHVsbVA0bWdjSHdVSWJZYUNhQUtzcjhGVjVpemZzbkd1eHBGb2Iycld1RmZfRQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "641de4de237a",
       "publishedAt": "2026-12-08T20:00:00Z",
