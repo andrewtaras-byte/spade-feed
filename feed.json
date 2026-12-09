@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-09T05:42:48Z",
+  "generatedAt": "2026-12-09T20:54:36Z",
   "nasdaq": {
     "values": [
-      26477.810546875,
       26549.849609375,
       26184.720703125,
       25437.0,
@@ -31,13 +30,13 @@
       24773.01953125,
       24186.779296875,
       23826.0390625,
-      24026.109375
+      24026.109375,
+      23969.16796875
     ],
-    "caption": "The Nasdaq Composite rose 0.84%, while Nasdaq 100 futures fell more than 1% ahead of the Federal Reserve decision, following a 237-point gain in the prior session."
+    "caption": "The Nasdaq Composite fell 0.24% as markets reacted to the Federal Reserve’s rate increase and signal that further hikes are coming."
   },
   "jpm": {
     "values": [
-      335.7900085449219,
       339.29998779296875,
       343.5799865722656,
       337.0400085449219,
@@ -66,13 +65,13 @@
       320.9100036621094,
       317.8500061035156,
       314.7799987792969,
-      311.5299987792969
+      311.5299987792969,
+      313.2850036621094
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      531.3300170898438,
       531.010009765625,
       530.1400146484375,
       521.9099731445312,
@@ -101,7 +100,8 @@
       467.1099853515625,
       450.0,
       458.57000732421875,
-      476.8800048828125
+      476.8800048828125,
+      457.2200012207031
     ],
     "caption": ""
   },
