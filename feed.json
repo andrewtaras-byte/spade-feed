@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:54:36Z",
+  "generatedAt": "2026-12-10T09:34:21Z",
   "nasdaq": {
     "values": [
       26549.849609375,
@@ -31,9 +31,9 @@
       24186.779296875,
       23826.0390625,
       24026.109375,
-      23969.16796875
+      24063.380859375
     ],
-    "caption": "The Nasdaq Composite fell 0.24% as markets reacted to the Federal Reserve’s rate increase and signal that further hikes are coming."
+    "caption": "The Nasdaq Composite rose 0.16%, while headlines cited Wall Street uncertainty and upcoming US inflation data and Federal Reserve decisions as market concerns."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       317.8500061035156,
       314.7799987792969,
       311.5299987792969,
-      313.2850036621094
+      312.69000244140625
     ],
     "caption": ""
   },
@@ -101,11 +101,107 @@
       450.0,
       458.57000732421875,
       476.8800048828125,
-      457.2200012207031
+      457.8900146484375
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "8a6baa202732",
+      "publishedAt": "2026-12-10T09:00:00Z",
+      "section": "hourly",
+      "label": "Federal Reserve",
+      "title": "Rate Hike and Inflation Report Put Markets on Alert",
+      "body": "Reports say the Federal Reserve raised interest rates, with one account putting the rate at 4.25%, and signalled further tightening in 2027. Investors are weighing how forceful that outlook is: the key policy question is whether the hike is hawkish or dovish. U.S. stock futures moved lower, with a report citing a 1.2% decline in Nasdaq 100 futures, while Dow futures also dipped ahead of the U.S. consumer price report. The combination matters because interest-rate expectations can influence borrowing costs, business financing and the valuation of growth-oriented shares. The coming inflation data may therefore affect how markets assess the Fed’s next steps.",
+      "uncertainty": "It is not yet known how the consumer price report will affect expectations for the Fed’s future rate decisions.",
+      "sources": [
+        {
+          "name": "Google News: Key Question for Fed Policy Meeting Is Will It Be a Dovish o",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcnpuMUwzVkwxZGZVT3I5NHBockVPWm1QQTZlWWlFWEpuQnlKb093Z0pqUndUWVJCMXF6NlZEVWJKcWo3UHBJVDFSb0pPWmUtQXlnamoweEZpUm01eWIzMGpjUnd4MTRIOHZmRWYzcTRBZFRXNmx0N2V4dGlPdmcxR1huWmI3YnJHQm1tTEVodHdBTnBJTEl3ZVhQcFBHSzduODdxMzNmZzBBVEMtWVpLYzNFbEs2MFpzN2RpZUJJMVdBNXhFX0xN?oc=5"
+        },
+        {
+          "name": "Google News: US Federal Reserve Raises Interest Rates to 4.25%, Signals F",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMzN0cTFSclVxUWhGU0NFNlN6Nm9NMkRURzlaSXdPbHFRSmtKUUs0QU9MeDFqMDhZZGZaM0FaazVCRmx1ZjBkOFVRNG1qTGVqbWVwempqVGhXWGFGTjFnVXhVcUg3S1VFcGlSVU43U05GVjZwOVFZWEZXX0QzX0xTejJXbjdGMzdYcEVPbVhPZXgwdnM2X0NnR2QwN2g1dGxMeDZidmo0U3llRS1JWmNJS0Jsd0xVSDRvR1czSXhn0gHDAUFVX3lxTE1GcXMxd2gweXd0ZndlblBQSy1wZVNMeFUxVjFYOVRlM0ZJZXF0N29mM0l6SGZjSzNfdkZLSGg4UGtzTmZyQUpCTWp4VFBUOVVtX1QwS094N1JZNmpoYm9BckRGRkwySV9BN0RISU1wVkRCb0ZDUFNQMHJMTzQyVUs1NGJicUJXcUxrVUE0bWVCVWlPWmZCdFY4WUdwUlY3QUtLZS00cGtDZGJUOGo2b0syeHJYQzhKQnZOUjAwNXlORUxpUQ?oc=5"
+        },
+        {
+          "name": "Google News: US stock futures slide as Nasdaq 100 drops 1.2% amid fresh W",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1ZtYnI5aHBJVV9hSDRlWmhNeEtnUk53V1RJTllTRmVvSFVhTkxaSFZBQURuSExWMnFmMGZYNWp1ZU9SZmtpcnFDRUM1OUptZ3pfLVNpVTZRd0xfQ1FNbHBIWDc2VnE5ckg0SEdYQVFGSVFLSjJiM21YdVpoZ0I1T0xqVWtHb1VDMWc3ZDRSVFhscFJPOC1QYXpoMWw1NDJiX3JVT1ZTRHhYdWFkUlhmNFVHZUoyQ3ZIZDJibC1zZGFnOVJveU5RTkwzX2p4TzQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "056b219844a5",
+      "publishedAt": "2026-12-10T09:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption and Markets",
+      "title": "AI Adoption Expands as Spending and Supplier Demand Draw Market Attention",
+      "body": "Recent reports show AI activity spanning operational use, corporate spending and market expectations. A report from Busan says nine in ten local content companies use AI regularly, alongside reported revenue improvement, although it does not specify the size or cause of that improvement. A Datarails study says CFOs discuss AI agents more often but rarely connect adoption to hiring reductions, indicating that businesses are considering the tools without commonly reporting workforce cuts. On the supplier side, coverage of Synopsys’s fourth-quarter earnings call highlights AI sales and a record backlog. Another report estimates that hyperscalers will spend $2.4 trillion on AI compute in 2027 and 2028, while Samsung Electronics is reported to be spending $14.5 billion on AI data-center cooling. These developments matter because business use, supplier sales and infrastructure commitments can support demand across the AI supply chain. They also make market attention increasingly dependent on whether planned spending translates into durable business results. The reports point to interest extending beyond AI developers to chip, software and data-center suppliers, but do not establish that all announced plans will be completed.",
+      "uncertainty": "It remains unclear whether the reported adoption and planned infrastructure spending will produce sustained productivity gains or earnings growth.",
+      "sources": [
+        {
+          "name": "Google News: 9 out of 10 Busan content firms use AI regularly... Revenue ",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1STXZqMXBpc190SHI5M0tvNGdrUE9xWUxvQ1QzYmtyT05hQlppSFFwTmVheTF5S2JIMHRfTm53clNlaTdFTjNhRUp0ZDBxQmx0djdJdDUtVGNha0JxaG9MSUpB?oc=5"
+        },
+        {
+          "name": "Google News: CFOs Discuss AI Agents More Frequently but Rarely Link Adopt",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS2U5R0wyVjdfZEdTSndISS0zUklnWTJqYWp4eFFMeS02Y2VuZ0NCSGx1ZmpfbWtobTA2dTFvZi1ycmg1bjg3VlBaMFNjZUt4SUhlZnFMNk9ZZEotYmZ5SzUzNGNkdVhCNGExT2xXTUlJNUJjYXdqamczX09KMzJCM2lNcEs2bmxueDhWU0I0UzZybVBjSzg3NXN0NTJCT1ppSDNrckU1TjdjODFPQldNb1YxbG5VTE9SNWVGNDNXNlJzbEE5NC1URkVOR0trbkVZam5rbjRB?oc=5"
+        },
+        {
+          "name": "Google News: Synopsys Q4 Earnings Call Highlights AI Sales and Record Bac",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTZoRDhIa2xQVHdJa1NHTUx4MEp5dVM3Q2VfdjlsRXpHdlYwNWI1TVMwT3VBaEVIeUJld0pMVUFFQWtObXBhR0NLOVdacXd6NDVOUWhtbnd5cWN0UURvMWtXYnNlSnNfczhIcUFsdXhvWkdwVU9ERjhEdXlXSW5qM18tNUlVWVB6RVhDelhJb1R0OFl0T1VGUDVGeVE5blFka2VKaWNHYk0xN0tsMENTSklQczhITkx0eDA2eQ?oc=5"
+        },
+        {
+          "name": "Google News: Hyperscalers Will Spend $2.4 Trillion on AI Compute in 2027 ",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPejF1cW1ocy1SZDV0MTdQZGRiNXF4bXE3NVpDVDVyM1RTWVVmeFBKN2M5MGVBNWtNTTZvQUgyeW1SNFVUM3oybk1ORmVNMTB0WDZDcjhmRG9zNFZjYjBZT21Qa0dHSmJZU0ZJSjBISW1SSmFuNTJUcFNIMHNSdDhPSlpRdW45bURkNjE4aVpOWXk4ZllIOXFuYkMtaE9EZ1VsMGRxa01kazZWZmktYVhtWGVLZVlHN3hVeTh3X0kyTHNOV0FSNEFPZEh2R1p4M1ZvYkxhVDd3Zy16X2ZOWlpTUHdlbUxBMDhVUE1nSmluNU9SaWlOaGZONFN3QnlqYlJzd0UwdkVBaTl6MS1rZVpN?oc=5"
+        },
+        {
+          "name": "Google News: Samsung Electronics (KOSE:A005930) Is Spending $14.5 Billion",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSUVyd2JENE5FMHk4OGZhd1RDNHhYZm45dkRjSVF3dHRFNUl4eXpvWV90QmxHOGQ2Nk1ka0VMSElzNHZreUJvUDNJYVNxUzAxWDgyZlMwU2V0VFVnUlVMd251Mlh2Zk9qanZEM3o5cElMTXhKTjdfWlRUVWhTRjE2NWhHdllhOU5zWWl5TVRqbUY4V3NpbGQ5YnZXT09JNHhzcVdLRjFTeGV3eFF2VTVSNW9rQVdpNkFUaG1CSm9ZbTVubVRZdlNZcURLdHY3cHJpZUVnT1J0MENiUdIB3wFBVV95cUxQelVKZjk3YUxDbWxpMWk1V3JSeE9XS18yS0FVeEV4d0RLemRPMXhPd2tWQzRfZnllaG8xUkxVeUVxbUZOUEFkb1VlWGhqVVlnMVR6cGZwbDJsV2dvS0Y2X2ZjNEp4R1ZXRVJLalF4VklYNnRza2J6MGRubFVDcU5oaldBcWdYQlJZTXBYaWd6S3Vva2k4UHk0cFdGRFlBN1h5TFRDR1oyUHF2TjVCdEkwWV9acncycjFheDJYOWt5ckp2c0lHUVNYZkZfSW9KejdqSV84NlI2QWlBNEpycmdV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "421c418e30a0",
+      "publishedAt": "2026-12-10T09:00:00Z",
+      "section": "jpm",
+      "label": "Artificial Intelligence",
+      "title": "JPMorgan Establishes AI Lab for Financial-Market Models",
+      "body": "JPMorgan Chase is establishing an AI lab to develop foundation models for financial markets, according to Finextra Research; a separate Yahoo Finance report describes the effort as building in-house models to forecast market moves. The reports indicate that the bank is developing proprietary AI tools for market analysis. The initiative matters to markets and businesses because financial institutions’ use of models to interpret or forecast market activity could shape how they assess conditions and support decision-making. The announcements, however, do not demonstrate that the models are accurate or already in use, and they do not describe any effect on trading or other business processes. The development marks a move to build internal AI capability, rather than evidence of a change in market outcomes.",
+      "uncertainty": "It is not yet clear when the lab’s models will be deployed, how they will be used, or how well they will perform.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan creates AI lab to develop foundation models for fin",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbU5nNjNrWTVlNHBzZHVCYXpZX0h4WHNId3NCNzRZXzJUOTVTS3AxU0dFaGktWXB5MC1NTU1ucWJ1MUFQTkZXN2JMaGhQY0RZZ0VmM3hoZWkxbnFYNDBaSG5OX3VIWm9xX3ZoQ19nV19EaktOSEo1V2pTRDlad1UyRkdBOG55Ujd1aUwxc1JIOWlSaVlGN0VMN3BCN3kzZVVVdmZ5YWl1WHJwbGxKSEpwa29jYmJPNE84?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Builds AI Lab to Train Its Own Market-Forecasting M",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT09BbjlocEhmMXFRSGFXYVB4dkc0UUp4NFIyQ0c3dGFpNEVVZTA5aHdQb2JzRnh1aS1EZkFNbENDenNiTkFuenNLbE1sZGk2QmZKZllwX1RBakM0dlUxdVpwZTg1RktrZFkwdUdKXzYzZzIxaVpOakVnRVljUjVHN0tSNHRLY01vdzBsV1BYSUk3eEZnOTdF?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d495d3590307",
+      "publishedAt": "2026-12-10T09:00:00Z",
+      "section": "msft",
+      "label": "Cloud Regulation",
+      "title": "EU Designates Microsoft Azure as a Cloud Gatekeeper",
+      "body": "The European Commission has designated Microsoft Azure and Amazon Web Services as gatekeepers, according to reports published on December 9. The designation places the cloud platforms under stricter European Union rules. For Microsoft, this adds a regulatory consideration to its cloud business in the region. For enterprise customers, the change could matter when assessing cloud-provider terms and alternatives. Reports describe the rules as a test of customers’ negotiating position, suggesting potential commercial significance for both providers and their clients beyond compliance. The available coverage does not detail the specific obligations or their implementation. The designation marks a policy change, but its practical effect on Microsoft’s cloud operations and business remains unclear.",
+      "uncertainty": "The specific obligations, implementation timetable and financial effect on Microsoft have not been established in the available reports.",
+      "sources": [
+        {
+          "name": "Google News: European Commission Designates Amazon and Microsoft as Gatek",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTE53WU9LTnJQRS1NQUQzajNuTTRzT19PR2Zwc0djVFo1R1FPNWdQVEFEVzY2SXBwTXdJZVNsbkhESzUtNlVqNHIxbnp1Q0YydjU3RFFOc1BNalZZR3B4bW43ZVBNenVuaW5XcmtYVTY4NXA3RHF3enFKUVQxMzUyRG84NF93WEd2dzNwRkYya3ZETlREVktuc1pyTV9tTkROWXlEZmRHUmlOTE8yOGFQZW5LQ3QzV3FpTWtpb1RUYVJPZUVGOEJac3FxU2tSM0E?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft shares slip as EU designates Azure a gatekeeper - ",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTnZRem5oalcyU0hyRU9zOUlrMHNmWjhSdzBSMU9NY25XVGYzRGl1QVRfdndqaVNoc2pBQ2F2dG8wellDSFIwSWZVTXp3UGdBdmZOd0pwN0RmYTZ3d3p4N3VMSGZ5RnA3NTlhOUZqdEIzNGtnYTE3Y0FnQTAybFRMdnNqbWFiT2otZGlTUUxTc3pKUG52VmFSMF9sY0VFQlB0dTRXWXFsLWROaVZxd3N5Zg?oc=5"
+        },
+        {
+          "name": "Google News: New EU cloud rules put CIOs’ negotiating power to the test -",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzRxRUM0Q3F5V3htcXI2ZFppRENpeUwyY3E0bmNxdDRqdUg4a09NUG5oOVU1Q2RUNkJnSG01NTNiMHhHN1NtMGs5Z3VNV3ZyODZZMWp5aDBJNzYzdnI0UUVIaEZGTWJnbGRVdnkxU3VhdGtZR1JpTDE0RjhQZ0VlVzZEMlV3SjZHRVhkcFFmODYtM01SQU9tWlpUWEl6dw?oc=5"
+        }
+      ]
+    },
     {
       "id": "fd1f47c37b18",
       "publishedAt": "2026-12-09T05:00:00Z",
