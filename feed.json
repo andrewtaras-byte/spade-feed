@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-11T03:25:13Z",
+  "generatedAt": "2026-12-11T20:50:12Z",
   "nasdaq": {
     "values": [
-      26184.720703125,
       25437.0,
       25164.310546875,
       25372.009765625,
@@ -31,13 +30,13 @@
       23826.0390625,
       24026.109375,
       24063.380859375,
-      23334.33984375
+      23334.33984375,
+      23599.103515625
     ],
-    "caption": "The Nasdaq Composite fell 3.03%, amid headlines citing Fed-tightening concerns, AI funding risks and a deepening technology sell-off."
+    "caption": "The Nasdaq Composite rose 1.13% as Wall Street rebounded amid a pause in AI-related selling and a decline in oil prices."
   },
   "jpm": {
     "values": [
-      343.5799865722656,
       337.0400085449219,
       340.5799865722656,
       337.9800109863281,
@@ -66,13 +65,13 @@
       314.7799987792969,
       311.5299987792969,
       312.69000244140625,
-      303.17999267578125
+      303.17999267578125,
+      303.7300109863281
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      530.1400146484375,
       521.9099731445312,
       507.1199951171875,
       520.989990234375,
@@ -101,11 +100,58 @@
       458.57000732421875,
       476.8800048828125,
       457.8900146484375,
-      441.6000061035156
+      441.6000061035156,
+      440.81500244140625
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "799fa1a06e61",
+      "publishedAt": "2026-12-11T20:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption and Markets",
+      "title": "AI Adoption Expands as Infrastructure Concerns Weigh on Markets",
+      "body": "Recent reports point to continued AI adoption alongside rising scrutiny of its costs and commercial returns. Atlassian’s chief financial officer said heavy AI users grow revenue twice as fast, without pressure on seat counts, while a report said law firms expect to increase AI spending significantly through 2028. These examples indicate that businesses are adopting AI in both software and professional services, though the reports do not detail the specific applications or measure realized savings. Market coverage, meanwhile, has focused on the infrastructure required to support AI. Reports cited data-center delays, power-grid concerns and financing costs as factors weighing on technology and AI-linked stocks. Applied Digital shares were reported down 32% in a week despite a new $1 billion data-center lease, with debt worries cited as a concern; another report linked a paused data-center project to an 8% fall in Caterpillar shares. The contrast matters to businesses and markets: adoption plans and reported user growth coexist with questions over whether infrastructure investment can be financed and converted into sustainable returns.",
+      "uncertainty": "It remains unclear whether reported growth among heavy AI users and planned spending will translate into durable returns, and how quickly data-center constraints and financing concerns will be resolved.",
+      "sources": [
+        {
+          "name": "Google News: Atlassian CFO: Heavy AI Users Grow Revenue Twice as Fast, Wi",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2dnZ2J4VG5OZzZPZ0dBOXdHVDBUd3J0Rkh0aGlwOVZXNmJRbVhaa0RzMlFTQ2YySzZqNG1DTjByTWNSTUxwLTU4QUFHeFZwZnJzOXVrdUx5Y3lNOXp2OGRIclI4T0ZfQW5xeENjNXdabVhacmhMOVBQVTA4QXlMbjRuTW9scDc5dVRFbU9BeUFmMWFtdTgw?oc=5"
+        },
+        {
+          "name": "Google News: Law firms expect to significantly up spending on AI through ",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWFB4dE81cHVDMElleHVlWDhwUkFadWNsY183VHhackxrQk4zV1JBRjNXR2NWRlRYbkxMNlQ0V0RBTjhTUTZHTThjbVdodU1Kb3pCN0wyVkpEQXJOOEZVeEFlRkIxMFVDNHVYUGVOOHpWXy1VandKcGdXT3JxQmE0MjhYcU54ZEpKLXVTTnlhdEY2MXg0YWdGcnBSZnVodlAwbVhCaWtZcHBCR2tUT0VKNUFGTnR3NHBacnk5ZzNn?oc=5"
+        },
+        {
+          "name": "Google News: AI stocks are getting hammered. Data center delays and power",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMkwzSVY4bXBzSjNlcVY5VFc1VDR0bXBDamt2SWM2MDBWSlJIbWQxZmdHdDAyR2ZNMXVLY3JZeXZhRW9PVGhNSVpmbEFnRHVzeDdFajcwbzJlYnZCaTdFbjRSUWNBZUd5UlhHWEJseW5tYmt2c1FxUEFER2UzM3FFZmNvbGtfMzZHNkRVdEJjYk9HX3Z0dWhNUUNiQ3FmMG1iNm1RN2xaMjFva0Ric2FpWkZEMGlaQXRZSUpxeWNxYVhhNkpKa3NyZl91eFVab19ZWjZLSQ?oc=5"
+        },
+        {
+          "name": "Google News: Applied Digital Slides 6% and Is Down 32% in a Week Despite ",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNckNLMmNPeThVeWgzVUpkdGlCalhEVEtuUmhxb2JhRGdETWNHbDI0YlVsYTk1S0V5TktyLURRUUh3MDBuUW9YZF9kZ3d3S1ZRVEo1aDdtOHRxZFJVZlBWbF9XZkhDSXo5STN5YkJXWnJKcEdzemcwZHR3eHNtTmhLRWxubG5XaFNGNEtHLVdqenZ5MElpci1iQW9ncklXdE5wdnk3UDV6ZlRZMElEdWRUbjRMblI2M1ZnNDdJWm56SUppRGh0aUxNbHhJTXp3eHRPMUkzdUxwaDJFYjJiNTQ2WjR6eDJxTHZOeklPeEdBZmlna2xlQXVKZ21aQ3lFTXdGaVZr?oc=5"
+        },
+        {
+          "name": "Google News: Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWE95QVpjMTE4MmVGd3BhQy1rOVVsaUh6X3Y3dHgycWFTX1JPN2hlRlhZOUpGR3FvZ0k1Q1FHQ0FlWWpEeDVKdEdIV21nNkdBUV80NXZCeGo2WkZla2ZzMFhqZjlqR1ZJOXB3ZjZQS2d6MGhIenNvb2tVMWN1Z25NMkUxamNSUUhZU3BZb0wyTy1tLVJMUGpGNHcwbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "156a8d9faca5",
+      "publishedAt": "2026-12-11T20:00:00Z",
+      "section": "msft",
+      "label": "Enterprise AI",
+      "title": "Microsoft Updates Copilot Chat for Dynamics 365 ERP Applications",
+      "body": "Microsoft launched a new version of its in-app Copilot chat for Dynamics 365 enterprise resource planning (ERP) applications, according to MSDynamicsWorld.com. The announcement places Microsoft’s AI assistant within its business software for operational and administrative workflows. For companies, bringing chat into ERP applications may make AI support more accessible in the context of existing work, while giving Microsoft another way to embed Copilot in products used by businesses. The update is relevant to competition in enterprise software, where suppliers are incorporating AI into established platforms. It may also matter to business customers evaluating how AI tools fit into existing software workflows. The report identifies the product update but provides little detail on its commercial scope or potential impact.",
+      "uncertainty": "The report does not specify the update’s capabilities, availability, pricing or customer uptake.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft launches a new version of in-app Copilot chat for ",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1NDNVdyc1NIdmU4ejIzLTQ3RFpraHdPT2YyTkRKUWViZXA2WGtEWTMtMC1qay1BcmtnRVl4bnRuaUVtWEFhX2ZXUEJqSUdyN3hLd2w4cmtqaDFWQ3JUUEFSVVpnNXI0cktzd1Q4aWM2ZW1qNXdqREozZ0tETGZrQk93bGtpTE5MSFM5dy1yZnZlVG9wb3QzUDNnM3V3akx1LXhjY1ZB?oc=5"
+        }
+      ]
+    },
     {
       "id": "f3c1a3e179d6",
       "publishedAt": "2026-12-11T03:00:00Z",
