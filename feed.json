@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-10T09:34:21Z",
+  "generatedAt": "2026-12-11T03:25:13Z",
   "nasdaq": {
     "values": [
-      26549.849609375,
       26184.720703125,
       25437.0,
       25164.310546875,
@@ -31,13 +30,13 @@
       24186.779296875,
       23826.0390625,
       24026.109375,
-      24063.380859375
+      24063.380859375,
+      23334.33984375
     ],
-    "caption": "The Nasdaq Composite rose 0.16%, while headlines cited Wall Street uncertainty and upcoming US inflation data and Federal Reserve decisions as market concerns."
+    "caption": "The Nasdaq Composite fell 3.03%, amid headlines citing Fed-tightening concerns, AI funding risks and a deepening technology sell-off."
   },
   "jpm": {
     "values": [
-      339.29998779296875,
       343.5799865722656,
       337.0400085449219,
       340.5799865722656,
@@ -66,13 +65,13 @@
       317.8500061035156,
       314.7799987792969,
       311.5299987792969,
-      312.69000244140625
+      312.69000244140625,
+      303.17999267578125
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      531.010009765625,
       530.1400146484375,
       521.9099731445312,
       507.1199951171875,
@@ -101,11 +100,31 @@
       450.0,
       458.57000732421875,
       476.8800048828125,
-      457.8900146484375
+      457.8900146484375,
+      441.6000061035156
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f3c1a3e179d6",
+      "publishedAt": "2026-12-11T03:00:00Z",
+      "section": "hourly",
+      "label": "Market Sell-Off",
+      "title": "Rate and AI Financing Concerns Weigh on U.S. Equities",
+      "body": "U.S. equities and futures are under pressure as investors weigh the Federal Reserve’s policy path alongside concerns about artificial-intelligence financing and spending. Reports describe the technology-led decline extending beyond U.S. markets into Asia, while one account says the sell-off continued despite cooler inflation data. The market move matters because expectations for interest rates influence borrowing costs and the value investors assign to future corporate earnings, while doubts about AI funding can affect technology companies and their suppliers. Continued weakness across markets may also make businesses and investors more cautious about financing and spending decisions. The reports point to overlapping concerns, rather than a single confirmed cause, for the decline.",
+      "uncertainty": "It is not yet clear whether the sell-off will continue or how much reflects rate expectations versus concerns about AI financing and spending.",
+      "sources": [
+        {
+          "name": "Google News: Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler I",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNTNtMjlqZEdLUlZuTUxnd29UR2NicmcyTTVMMjQ3YnpUZ0U3aTNYNGlsRTROVHZTQU90S182MnljVE1hNjVvNzhmaW1pbEdydUEybzY0Z1htUmVVbExfX2xWMXd2NmFQY0RqcU1WZmgydUUtZFhUUk1hNUJpX3hvVExqTldrODJWeW9KbHdiTWtIXzlpTEFZVHh0ZWFnS2VpbWQ2cTZXem9MS2I0V3hIRzJQWFZLNVVKLXRPaFB1dThjb0tZbkQ5dWVyRDFNVHJCRldKOExtSFZRLVlqY3lUOGoxMzl3d19NaEV5MjJSbHFqaHV2dWNtMDEteTZvbFpaSEpHbUtGckZxUm9qOGdTNEo5Ym9VTmV6ZFV6d05R?oc=5"
+        },
+        {
+          "name": "Google News: Indian shares set to open lower as US rate worries weigh; AI",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3?oc=5"
+        }
+      ]
+    },
     {
       "id": "8a6baa202732",
       "publishedAt": "2026-12-10T09:00:00Z",
