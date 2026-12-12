@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:50:12Z",
+  "generatedAt": "2026-12-12T11:03:58Z",
   "nasdaq": {
     "values": [
       25437.0,
@@ -31,9 +31,9 @@
       24026.109375,
       24063.380859375,
       23334.33984375,
-      23599.103515625
+      23587.9609375
     ],
-    "caption": "The Nasdaq Composite rose 1.13% as Wall Street rebounded amid a pause in AI-related selling and a decline in oil prices."
+    "caption": "The Nasdaq Composite rose 1.09%, amid headlines highlighting concerns over AI infrastructure debt and inflation and Federal Reserve rate fears."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       311.5299987792969,
       312.69000244140625,
       303.17999267578125,
-      303.7300109863281
+      302.8999938964844
     ],
     "caption": ""
   },
@@ -101,11 +101,103 @@
       476.8800048828125,
       457.8900146484375,
       441.6000061035156,
-      440.81500244140625
+      439.9100036621094
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "00194a2dff29",
+      "publishedAt": "2026-12-12T11:00:00Z",
+      "section": "hourly",
+      "label": "Monetary Policy",
+      "title": "Fed Signals Further Rate Increases as Inflation Remains in Focus",
+      "body": "U.S. markets are confronting the possibility that interest rates may stay higher for longer. Bloomberg reports that the Federal Reserve has signaled more rate increases in 2027, while ABC News says the Fed’s preferred inflation gauge climbed ahead of a possible hike. Inflation and retail sales are also in focus this week, according to The Independent. The reports keep price pressures and consumer demand central to the economic outlook. For businesses and households, a more restrictive rate path can mean costlier borrowing; for markets, changes in expected rates can affect financing conditions and asset valuations. The available reports do not establish how investors have priced these developments or whether the data will change the Fed’s plans.",
+      "uncertainty": "It is not yet known whether upcoming inflation and retail-sales readings will shift the Fed’s rate outlook.",
+      "sources": [
+        {
+          "name": "Google News: Charting the Global Economy: Fed Signals More Rate Hikes in ",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5"
+        },
+        {
+          "name": "Google News: Fed's preferred gauge of inflation climbs ahead of possible ",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5"
+        },
+        {
+          "name": "Google News: Inflation and retail sales in focus this week as the holiday",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakpKYVRUY3V4WnItdmZDRE9nOUFjMGJsN3VfWm1qOUVubU9vOVJqR21uTk9mbnNGVk9YYmkxUkEtR2lNQ2s2QXpYbF9IZXRqNkVXcG5sWnFwVmtXbHhkaTNaVDJBaFBwYzhQSkotQXFvekJUd1p1QmFZXy1GZ1RNQ1dhV2xuUkI0Q2dMZ1Y2WWVxaE9Edng4ZlFma0FMWU5ONm9QWVpteWJ1Mkd0TEFpSWRFTGNXZndlMFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "97e4466d5de7",
+      "publishedAt": "2026-12-12T11:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption",
+      "title": "Corporate AI Use Grows as Infrastructure Constraints Draw Market Attention",
+      "body": "Recent company reports suggest AI adoption is becoming visible in both software use and spending plans. ServiceNow’s reported AI use has risen thirteenfold, while its CFO supports a $30-billion revenue goal. Atlassian’s CFO says customers that use AI heavily grow revenue twice as fast, without pressure on seat counts. Appian forecasts 20% revenue growth as AI demand supports its cloud business. Taken together, the reports point to companies seeking to turn AI use into growth in software businesses and customer spending. At the same time, market coverage highlights constraints around the infrastructure behind the expansion: data center stocks face power and financing concerns, and reported data center delays have pressured Nvidia and technology shares. The contrast matters because software demand can support revenue expectations, while infrastructure bottlenecks and funding needs complicate the investment supporting AI growth. A broader sell-off paused as oil prices fell and AI stocks stabilized, but coverage described that relief as provisional.",
+      "uncertainty": "It remains unclear whether reported increases in AI use and spending will translate into sustained, measurable profits, or how quickly infrastructure constraints can be resolved.",
+      "sources": [
+        {
+          "name": "Google News: ServiceNow AI Use Surges 13-Fold as CFO Backs $30 Billion Re",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUDViVE5PUHdETHQwT1ROS0pRQkF5YWJCV0RHQU1RM3V3UFFyay1kTXJkRFJDWmNZRGRFSndtb3NOejVrelp4ZVpYMk8zWmkxUVRXQVo0MDdWcDNxak5mdUFNWVloS3RabVB1aWZ2ZHE2WGZaNkF5Z2lZRnZmdWRHS0tDMjJmNEFGdHhkSmcxR2RkUmhVX0xR?oc=5"
+        },
+        {
+          "name": "Google News: Atlassian CFO: Heavy AI Users Grow Revenue Twice as Fast, Wi",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVmFtaHhCb1ZvcGhxcC02dUZxcmc0V1VyTmhEaG9BdWtXSmViZ2FNaktZM2pLZEFaS3p5NTVLVldIOWVvVDNpR1dreXFyQ3psamNjYTFhNjY0NUdRaENxbkNBU2F6V1Nmc3FuQlRMRnBNSW4xNzZtUG8tY3lNYlk5bFY4Q09mT3NXRjI5dWJYcWwzR2R1ZVV3d0ZJU19zei1HTERpX0NWUlZCSnpILUlWQV9WSko0bG5hdzZWbHJkUk40dVdtTjh6WnhxRVFKaG9iamk5MlNsTjZJUQ?oc=5"
+        },
+        {
+          "name": "Google News: Appian Forecasts 20% Revenue Growth as AI Demand Accelerates",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1hYYk1EMmdScXZoUnh4ZWRNWmlKczdpLTNlNUdfanA5VFVNSUFwcjEwUTgyZ2Jxc29hb1ZjOGtIYnB0WU5vX25odXdNaER1R0l1bDNVZG1vR0hVbS1XSlozYlNKMk44Rmo4SkxIYWZUOS1VT2llWnllWU1OdEhLTERDSUdQaWw5cE43ZlBlUkNxMGJsMWVsM2tZTkNpb2g1bzhRZ2JQV1FlT0F4VWxrTjlHeFkxVy1GRjNGLXBDcnI5YjlQY2lDT0o1Tll2N0M1?oc=5"
+        },
+        {
+          "name": "Google News: Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hit",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2lacWVrM2xKVVRkMVZOb0QwZkJ6RkRNMG9hR0Z4VmJITWZtWTdqRnhjSnk3bzhQbHVqeERwOGZISFc5R0JzVmdUYWM2em5ybFFYeUNTcG03Z29EY0ZVb3dZcHFxNDBQTmNnNDRwUzR1dmF6WFZET3hhQllIWGRkemt2bGkxUEpqZGpNVkxQR3Y3MEc3NXhz?oc=5"
+        },
+        {
+          "name": "Google News: AI Data Center Delays Pressure Nvidia and Technology Stocks ",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aREdpTkY1Vml4LW5fQ1k3dkMwei0xc3l6Q2VXYW9yYnBJdzFwX3VJdENvcHNwWjJHS05ZbXZuQ1lDbkkwMW0zSzd1eWNQX3FrSDRCS2JJN2hSMHdyYVpvU0ZtR0FIQQ?oc=5"
+        },
+        {
+          "name": "Google News: Wall Street halts a global sell-off after oil prices drop an",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hcVFIWWNmbjd4UUl4M01CY2JwOXFENTFQVGRLN3JnWlhpUHJsVEt3QldPX2xQUmxlQldUZHJDandra0tManY0V0lHMmsxZWNOYVBGTy1SWHd0dzAwZ3RxN2ZiY1pTcE1TQnBwYjR3NzVDX1Q1cUdoTWFoZnA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "42d723e70c6d",
+      "publishedAt": "2026-12-12T11:00:00Z",
+      "section": "jpm",
+      "label": "Project Finance",
+      "title": "JPMorgan Reportedly Provides $335 Million for Grand Cayman Hotel Project",
+      "body": "JPMorgan Chase is reported to be providing $335 million to fund a Mandarin Oriental project in Grand Cayman, placing the bank in a substantial financing role for a hospitality development. The headline does not identify the borrowing entity, loan structure, project timetable or whether JPMorgan is acting alone or alongside other lenders. The transaction is relevant to businesses because large development projects depend on access to capital, while financing of this scale can illustrate how major banks support real-estate and hotel investment. It also puts a figure on a financing relationship that may matter to project execution and the distribution of funding risk among lenders. The available report provides no further terms or description of the project.",
+      "uncertainty": "The financing structure, other lenders involved, project details and timetable have not been disclosed in the available report.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Fronts $335M to Fund Mandarin Oriental Project in G",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1psS251TmVBZUhyVUJ2czFoRjFCNFcwZ3BwRVZXMENNY0N6N3E1RFFHa0ZTY2FBa0ROMGdOR21RZDF4TlhNUmRzcnA4OS1taFA3azZ3OXZLRkZGWXBTNlF1Z01rMzBCekZYVmZ3ZU5xTzZMUmVWQVBqNERQYTF2X1puS3JKT3V2NUxQQ2VkTnVGQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4eabe05fc22a",
+      "publishedAt": "2026-12-12T11:00:00Z",
+      "section": "msft",
+      "label": "EU Regulation",
+      "title": "Azure Faces EU Gatekeeper Rules on Customer Data",
+      "body": "Reports say Microsoft’s Azure has been designated an EU gatekeeper under the Digital Markets Act, while separate coverage says AWS and Azure must apply EU gatekeeper rules on customer data by June 2027. The development places Microsoft’s cloud business within a regulatory timetable concerning customer data. For businesses using Azure, the rules may require changes to how customer data is handled; for Microsoft, they signal compliance work ahead. These obligations could also become relevant to companies assessing cloud services and related operational requirements. The reports do not specify which data practices must change or how the requirements will be implemented. The item is therefore relevant to cloud providers and their customers, although its practical impact cannot be determined from the details provided.",
+      "uncertainty": "The specific customer-data requirements and their practical effects on Azure and its customers are not yet clear.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft (MSFT) Azure Was Named An EU Gatekeeper Under The ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXlJSlFqTXRoVzU1eWdFb1lBdWZjdlRJejBZNGd1TG1WMlp5dEtPdDJoUk42eW1lUlBLWFhWbUpvZWZaNEN2bWFmTzRFTk5JOGtNRWxLNk1lamVnRVl6eHRremRfOW9nbm5oVVU0MTBzdzFPMm1JTHJaUWFUbkFQVHpsMFBWUkdYRTZrUDQxVkZTR0t0R1B4Ng?oc=5"
+        },
+        {
+          "name": "Google News: AWS and Azure must apply EU gatekeeper rules on customer dat",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMS1wVFQ4NWwzLW54Vk5OVGViWmtUODNOSGlwSVlrLTJsZVlxeGlKT3U4QjBoUEVhOGJKMVFpX21xc25Kc05ldkwyQkxlVWdPTThLdlNjSzl2NVlsZ3RjeHFyTzQ1ZlJKb09HblpqT0hwa1NpbHZUakc3Rzd2X0cwZkIwcHhKM1VOTk9jMTQ3YmM5TTNQT3JiNTlaUDNmYU8tNTlDLTZ0d2k1dw?oc=5"
+        }
+      ]
+    },
     {
       "id": "799fa1a06e61",
       "publishedAt": "2026-12-11T20:00:00Z",
