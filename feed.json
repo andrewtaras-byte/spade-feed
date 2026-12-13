@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:52:10Z",
+  "generatedAt": "2026-12-13T17:38:01Z",
   "nasdaq": {
     "values": [
       25437.0,
@@ -33,7 +33,7 @@
       23334.33984375,
       23587.9609375
     ],
-    "caption": "The Nasdaq Composite rose 1.09%, as headlines cited AI-stock retreats, Fed rate hikes, credit fears and concerns about a weakening economy."
+    "caption": "The Nasdaq Composite rose 1.09%, with headlines highlighting tech earnings, interest-rate uncertainty, crowded stock positions and Fed President Neel Kashkari’s view that he sees no signs of an AI-industry bubble."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,75 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "5564d9aff201",
+      "publishedAt": "2026-12-13T17:00:00Z",
+      "section": "hourly",
+      "label": "Technology Markets",
+      "title": "AI Stock Volatility Puts Focus on Earnings and Fed Policy",
+      "body": "U.S. equity investors are entering a week of market uncertainty after a bruising period for stocks, with AI-linked shares under pressure and investors looking to upcoming results from Oracle and Micron for evidence about technology demand. Reports also point to hedge funds reducing crowded stock positions, a move that could add to volatility. Minneapolis Fed President Neel Kashkari said he sees no signs that the AI industry is a bubble, offering a contrasting assessment as investors reassess the sector. The combination of unsettled technology valuations, monetary-policy questions and forthcoming economic reports matters because it may shape expectations for company earnings, borrowing costs and growth.",
+      "uncertainty": "It is not yet known whether upcoming company results and economic reports will ease concerns about AI stocks or monetary policy.",
+      "sources": [
+        {
+          "name": "Google News: Fed's Kashkari says he is not seeing signs AI industry is a ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2tKaVV2R1VoUERqVXg4QW1HX2JPbjhhalVoTm1TSHl3eFp4amVjQWxZRTIzdlpEUjc2TUUwLXM5OWYzQzRjbzlidkFoUmc5R3NDdUFjNkhTTWhBc010NHBLRUxUa1p5Zlp6SUE3LUQtVGNXQXB0bmRQek5STVF0dkNXMjdZMG4tUFpTYmFnSDRYRTItQXFRUQ?oc=5"
+        },
+        {
+          "name": "Google News: Wall St Week Ahead-Investors Seek Balm in Tech Earnings afte",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Ba1VVNm5ENXNSX2pQWnRwVUdsQUhfc0lXa1A1WV9fVXRWcmhrTm5jMlZKQjFhRXNZbWZTazhIdElUMWN4NWtUVnI4cklteGdCa0FtcnloSl9kZGg1eXpMd3pwaEU0dlhXUEpIQmVJVlJVMFhYOXFQRUlkdkhkUQ?oc=5"
+        },
+        {
+          "name": "Google News: Dow Jones, S&P 500, Nasdaq face volatility as hedge funds cu",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYm9taU4yUFNlOVk2TmFodUxwOEN3QlRnVEdISHAxM3dRTlBrVUVkSVVNc2cxaTBzOGF1VDRrZ2tWd0VMVGtTZG9XTkFPNVRKenNlQ1RjSGRNOTV3a0docWl0aEczRHU4Wjdua3NLNzFsOXY4VE1MVTlBZzFGdDJlNU81SG9kZ2NScV8xbU1jWklnUlZqZ1h5aXdQREhwM2xrdEZIVEdzdmpmQXVJVHpwcVd3OVlCWGxwNjAxUEx4TkZ3RngyOGlTNXBnMm5QbHIzVjA1bGtRUU0wYm54Tk9laERob9IB6AFBVV95cUxOcDVYVm5WUlJtMVlqOFY1b0xSbWR2anlCZDh2b2NfOUFPRklVbjN2ZnZ1TXliUk1tb1NvbFNXUldfY0FtRWpYS2YzTEJOLTFSRGlxSWUtZWVoTDFCTFpkWnFnQm5QRHZ4bjZ0cXJGWUNXcUtmSFc1YTBrQzZCNnhhY2lwMlg3Wm1KdTE3cEhvZ2JrLVlrYnNTOWpjY2RZVVotRXVrUXVMbktXMS03Y1RCbGdPQzd0dzBUVEhrSW9ITGg3eVFfZTV3UGNBZGFHUWZvenZPeHlJNjdNSk9rODZTQllWYTk1R09N?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Market This Week: Can Oracle and Micron Earnings St",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DUFJDSy0taGtfRGdPV0tWd054bTFLLVZzazZKUENXWVRoVDQ5dUR1eGpYMjJ1azlWRERLZUJNSE9WNnVZb25jTnZ6c0JmOGMzYUsyMVM3NkJUSW01a1JRWl9aZjN5ajE5MUdqU2cyV0ZnQTROSlQw?oc=5"
+        },
+        {
+          "name": "Google News: 4 big things we're watching in the stock market this week - ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVkxKemFjemZ5MUdnMUNlLVh3ZDRrdXgxWFl3eUZuYzM1bEx3NkFXRU95MkVOa05RUXpwZV9mMjg4TkpKT3FJeUNqQ2R4ZXhCMU1WVWxDR1NxWWt3V3dCNUM2X0VLdWpmbVkzY0c0aTY5NHg3RlgyMDc0NTN3VllHRTAteWJ0R21HajVnbGo0TFZaN2MwN1FoR0RuQnNkTmE1ZG5lOVp2eXpSbDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "de0b6119245c",
+      "publishedAt": "2026-12-13T17:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption",
+      "title": "AI Strategies Expand as Companies Weigh Infrastructure Commitments",
+      "body": "Recent reports point to AI adoption emerging across both operating strategies and infrastructure spending. Equinix is targeting AI networking growth with its Fabric One launch, while Samsung plans to discuss an AI-led profit strategy at global meetings. JPMorgan CEO Jamie Dimon reportedly said the bank had walked away from many data center deals, indicating that financing is not automatic even as demand for AI facilities attracts attention. A reported survey puts adult AI use at 70%, but daily workplace use at only 6%, a gap between broad familiarity and routine business deployment. Together, these reports show companies pursuing AI through network capacity and profit strategies while weighing infrastructure commitments and practical adoption. That mix matters for markets because AI-related business plans can support demand for data-center and networking suppliers, while financing caution and limited workplace use raise questions about the timing and returns from investment. Recent stock-market coverage has likewise focused on AI infrastructure companies, but the supplied reports do not establish a consistent market response.",
+      "uncertainty": "It is not yet clear whether companies’ AI investments will translate into widespread daily workplace use or sustained returns on infrastructure spending.",
+      "sources": [
+        {
+          "name": "Google News: Equinix Targets AI Networking Growth With Fabric One Launch ",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3ZaY1A5SW5aYW1RYUlDNTY2NVRKV25vX1d0MVdQbmxSRW9HZW9WTmY5T1BwRVZqMUdCNW8zSDBRV2JCQV80UWZ2d3JjU0VZWUlzOGYwc09nQlBPVlhUbFhpT0JkdXpQNDVqamNJLWs4T2Foc2lXaEluUV9YWWxHOWRqSHJXcV9NcnRYVU0ybW4wVXhiNHFGdU80YUpBSWhIZ1NlaUR5Rlgwd1FIWUhpdXhZRDJ2cDBNekh0Sg?oc=5"
+        },
+        {
+          "name": "Google News: Samsung to discuss AI-led profit strategy at global meetings",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkWG5YVE44NkRkTUV3aTF3ZUQwa3RrTi1sMXd6NzJ2N1Q3ZDNlRmI3NnJRR1ExbFA3UzZnUnI4QWdzWXRGaEZEUGNydnNYdzNaYi0tcjZxY3NSc0FQUU1leVJMdWVsMlpVdlBUSmp5SFowMUlXUWR2ZV9R0gGOAUFVX3lxTFBLR2RqY2FmVkRiVDdPNkI3cVhVZmZxdDNFUmU1XzVzMmtOZWpJQzhXSUhUV0M5ZUZkLW5jNWVwenhYYmNoNnJKNVBCVkxDdmI4bmI1TkVFTENxanRwVXJNOXA1bUNzWm0xQS02WlZQdVpDSm1MeDYtdnNENGg0REJ5MlBxUnlod2gxWUtONXc?oc=5"
+        },
+        {
+          "name": "Google News: AI Use Among Adults Hits 70%, but Only 6% Use It Daily at Wo",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkZnMlNyU1FQaHdFQ2pzdGs3dDRSUVlCcEFfXzFiX0lldlpmdnhidDZ3anFDWEhPam1sSl8tWVlPWWYwNnpGMDk1aHdxOGtoNjFxdVowXzN2TVpNTVB1Um9mYVVfRzk0WXQyYzZtWElHcnF4YUU0eWtTb0cyYXduTGJCSTRlcW10?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c481ce771cdc",
+      "publishedAt": "2026-12-13T17:00:00Z",
+      "section": "msft",
+      "label": "AI Adoption",
+      "title": "Kuwait Bank Wins Approval for Microsoft AI Solutions",
+      "body": "Kuwait International Bank (KIB) has received approval from the Central Bank of Kuwait to implement three advanced artificial-intelligence solutions from Microsoft, according to Zawya. The report does not identify the tools or describe their functions, but the approval marks a step toward deployment at a regulated financial institution. For Microsoft, the announcement shows a business customer moving toward use of its AI offerings in a sector where regulatory authorization matters. For banks and technology suppliers, it highlights that AI adoption in finance can involve both vendor selection and supervisory approval. The development may also be relevant to competition among providers seeking enterprise AI contracts, although the report does not disclose the contract value or scope of deployment.",
+      "uncertainty": "It is not yet known which Microsoft solutions KIB will implement, when deployment will begin, or what the contract is worth.",
+      "sources": [
+        {
+          "name": "Google News: KIB receives Central Bank of Kuwait approval to implement th",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdy1hTDNKTlF1dkotRlJreUFlaWdCR0FlS2pvODE3MHdjbnVMVHdoZVR2bF9qbEJvUUNzZlc2SHJxUnRCNGdKX0dGb0RMYkdPQVBtdXlXMW51NUxhM2dmcWh4bmpMUTVOYlNRa0pCcmdDYjVHQjZwQndIWU9qR21McGtOQXJhR1BzUk1kSU16UEZxaVQ1M3lleVpfUFd4RW5TX3laTVdsYkVoMzBPSE5hN2c0MnhrVUU2Z0ZETjNzNUVUVjR4cVhpZ0JybjBfUGQwckdrSzVMeGo2eVFLbHBjeW4xd2JicHpWSGt5azNNaXEtUjNf?oc=5"
+        }
+      ]
+    },
     {
       "id": "a8746441c85b",
       "publishedAt": "2026-12-13T02:00:00Z",
