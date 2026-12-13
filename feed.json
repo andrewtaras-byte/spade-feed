@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:03:58Z",
+  "generatedAt": "2026-12-13T02:52:10Z",
   "nasdaq": {
     "values": [
       25437.0,
@@ -33,7 +33,7 @@
       23334.33984375,
       23587.9609375
     ],
-    "caption": "The Nasdaq Composite rose 1.09%, amid headlines highlighting concerns over AI infrastructure debt and inflation and Federal Reserve rate fears."
+    "caption": "The Nasdaq Composite rose 1.09%, as headlines cited AI-stock retreats, Fed rate hikes, credit fears and concerns about a weakening economy."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "a8746441c85b",
+      "publishedAt": "2026-12-13T02:00:00Z",
+      "section": "hourly",
+      "label": "Rates and Equities",
+      "title": "Rate Uncertainty and Equity Rotation Shape U.S. Markets",
+      "body": "U.S. markets are contending with a Federal Reserve rate increase, with Treasury yields described as choppy afterward, while a separate market report says a retreat in AI shares has driven capital outflows and left value stocks with their largest full-year lead over growth since 2000. These developments put interest rates and the rotation between market segments at the center of trading. Unsettled yields matter because they shape financing conditions for businesses and the valuations investors assign to future earnings; shifts away from AI-linked growth shares can also change how capital is allocated across equities. Another report describes U.S. bank stocks as entering a bear market amid rate hikes and credit concerns, adding to attention on lending risk.",
+      "uncertainty": "It is not yet clear whether yield volatility, the shift from growth to value stocks, or concerns about bank credit will persist.",
+      "sources": [
+        {
+          "name": "Google News: AI Stock Retreat Drives Capital Outflow; US Value Stocks' Fu",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4aTlMZzBxenV1Yl9iUmNQcDJDajRjXzQ0aGNWYWw0d1BSb0w3YVRhaVlYa0lJNDl2T185ZzY0V2lmX1Q1QlNLX2hBRHhNYVhFbjNCYlpKYnNLbHFUVXJhS3UtNmQzYmJOZFlSUHR1TS1pYWFkTWc?oc=5"
+        },
+        {
+          "name": "Google News: US Bank Stocks Plunge Into Bear Market Amid Fed Rate Hikes a",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qdWpTXzFMam5sOUJCMEM1ZDNxMjBqWU9IZFpqRFdGbDNQZ2FQamNGSU9vWEJuaUthMlB0MVhmRWo5MVdRdHJURDRCVW10R0trc0c0eFpVR2R2X003dTN1WnhMaXZkQnBNQjdDZV9RMmF6eWdKZlBF?oc=5"
+        },
+        {
+          "name": "Google News: U.S. Treasury Yields Choppy After Fed Rate Hike - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5"
+        }
+      ]
+    },
     {
       "id": "00194a2dff29",
       "publishedAt": "2026-12-12T11:00:00Z",
