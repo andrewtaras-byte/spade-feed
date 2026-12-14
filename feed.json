@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:38:01Z",
+  "generatedAt": "2026-12-14T07:51:36Z",
   "nasdaq": {
     "values": [
       25437.0,
@@ -33,7 +33,7 @@
       23334.33984375,
       23587.9609375
     ],
-    "caption": "The Nasdaq Composite rose 1.09%, with headlines highlighting tech earnings, interest-rate uncertainty, crowded stock positions and Fed President Neel Kashkari’s view that he sees no signs of an AI-industry bubble."
+    "caption": "The Nasdaq Composite rose 1.09%, amid a recovery in U.S. stock futures after last week’s AI-led losses and a rebound in U.S. technology stocks."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,102 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "fb0d90e38b19",
+      "publishedAt": "2026-12-14T07:00:00Z",
+      "section": "hourly",
+      "label": "Market Rebound",
+      "title": "U.S. Futures Recover as AI Concerns and Policy Decisions Keep Markets on Alert",
+      "body": "U.S. stock futures were reported higher after last week’s AI-led losses, while another market report said Wall Street’s rebound halted a global sell-off and Asian shares mostly advanced. The move suggests recent pressure on technology-related shares eased, but it does not establish that investor concerns have passed: a separate report said AI fears continued to weigh on Asian trading. The dollar also advanced as traders awaited a series of central-bank decisions, adding a currency-policy focus to the week’s trading. These developments matter because equity risk appetite and interest-rate expectations can shift pricing across asset classes and affect companies’ financing and currency exposure. The immediate picture is a tentative recovery alongside unresolved uncertainty.",
+      "uncertainty": "It remains unclear whether the futures rebound will persist and how forthcoming central-bank decisions will affect markets.",
+      "sources": [
+        {
+          "name": "Google News: U.S. Stock Futures Recover After Last Week’s AI-Led Losses -",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkdwcFduRkw4RThDU3hnakh3YnRlaks1blNTRHMxSEMzQzVTRDhXbU9VRVZSck10bDJWMkFxcG5LUTdkRzk2VXpzYy1VdEg5bFFCcDNjWVk2aEp1d1BJZ19UUW42Y0tyTlBwa0lUVTM3M3l5ZkxfdXFIbTlBS2hOWWNrdmJoSnFXbnFHUnRjcw?oc=5"
+        },
+        {
+          "name": "Google News: Asian shares mostly gain after Wall Street halts a global se",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGhLZ1ZvUzZLSC1faUhuRUduRGFOVkFrSTNZOXhIdkk0LWVVTTNwWnZqN1BzcmJWYXpHRUdlWWh5NDFjU2tBNVl1em9fQWpadF9TU0dKbjBTOGRRZlQxQzB6V0NHSm43Qkd5NmlIclFSS282Q2pRcGtCaXVvTHktdTFURTZxUEM2LXV4LXFNR1ozQnJrM0xDa3VoaS1LY0podUpjYktUR3lJQzUt?oc=5"
+        },
+        {
+          "name": "Google News: Asia Stocks Set for Tight Range as AI Fears Linger: Markets ",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5"
+        },
+        {
+          "name": "Google News: Dollar advances as traders await slew of key central bank de",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNG83a2NzcHZhZEtsUGE3cnJwN0xHU2l4OGQySHFQVjVEWlF4N05ramUySXpMNUQ5QzI0V1o4R3dkWVh3N01xamhsb2FoeVFpaXpjbnBqYTlqYUJka0VvQmtuUUxDMVZxeGNjVk9Vb050aERiMy15NVhzRDZPRHpqbWpGUXMyY0pua2o3RDlfNjVjZFh5ZUU0RXhRS1NXTDhWQWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e402f51552a6",
+      "publishedAt": "2026-12-14T07:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption",
+      "title": "AI Adoption Expands as Enterprise Demand and Capital Spending Face Scrutiny",
+      "body": "Recent reports describe AI activity across both physical products and enterprise software. Japan’s DNP has partnered with startup Atom on domestically made humanoid robots, with the work focused on exterior components and physical-AI data. The available report does not specify deployment plans or commercial customers, but the partnership points to business efforts around embodied AI as well as software. On enterprise demand, a separate report says OpenAI missed its November enterprise-sales target by 42%, while another says its revenue goals are lagging after a cool reaction to an older model. These claims add to questions about how quickly large AI providers can convert adoption into sales. Market coverage has also put AI capital spending and Asian chipmakers in focus, with one report describing the market as potentially too pessimistic and another citing concern about spending downgrades. Together, the items show markets weighing new industrial uses against uncertainty over monetization and infrastructure demand. For companies, the distinction matters because spending plans and supplier expectations depend on whether AI use produces durable customer revenue.",
+      "uncertainty": "It is not yet clear whether the reported robot partnership will lead to commercial deployments or whether enterprise AI demand and capital spending will meet expectations.",
+      "sources": [
+        {
+          "name": "Google News: Japan's DNP Partners with Startup Atom on Domestically Made ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNEllME5GZHUzVU1wSTJQV2VyR1paRkNNNExMLTJKYnZZM3RRdjFXZTZyZlBqdGJSSE1qTzdjYzNlU2hwdFJ5RTAxUTVDcEVtME1Icml2TDBtOWlMRDVQeU12OHowcEI3a2JYMFZPY19XeTJuV1E?oc=5"
+        },
+        {
+          "name": "Google News: OpenAI missed its enterprise sales target by 42% in November",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb2hRcnN4T0pMekd6R2ZFZzNLdFI2a3d4TF9PLXhnNzY4N0V6OHVaSGdPUzd2eTFPaGdlNjRIYkUxeVQxRjYyZWhjRTd4SE5IblV2UTdfcGpMZWFWS2RvaHYyaUhfZWI5cGVUZXFqTndjX3RuSS1sd1RpZGtHWHFhLWw3STI2Sk1QdHpWa2FpSWxiSW56RWdSZHNRWVI0b1ZLVlE0dUFxejdXUkN5VDd5MXZTaGtWTDE2NUVYbVYzMA?oc=5"
+        },
+        {
+          "name": "Google News: AI Capex and Asian Chipmakers: Why the Market May Be Too Pes",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEJLOExSbFVfd0ZfWlNWcFlFU1BWZ3dzUjRhbXdHMGVLYk9DR3NPbXFGVjFvUnhKSWZ0Q0duSExRb2pRLWlNWFZoT2xkVkRSWjVfanZkVkJvdWF6aHBGNWszcUtFdEdreHh4NmdOeHZFcTB3c2d3QjVtUUZnMnY3RHd3eGZ4c190VnhNTg?oc=5"
+        },
+        {
+          "name": "Google News: The Market Says AI Capex Is “Being Downgraded for Next Year,",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU09sTUxIWktNQ0l2OVhvcTYzc2ktVV9PZGRfRU9xbWFMVjRvNkV0ekRxTDBVdTRWdXJsb2E1SUhfeWhiRkUyLWxSdXJmYnpsQy01YU15M2JvQjFZdFBRbUZWV1gxeGQxb0hyVE5IMVBQcEtELUpNYldodlB6UTkyclhKVFk1cEU0c04yUkZRN2ViQUluSGlyMkZiUjFBaFNxeF96b2R1bF9hWllwdm8wSHNHSmdVR0QxU1ltUUlrRGZYWkxVbnBaUWh2b0M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6c48c69cbcee",
+      "publishedAt": "2026-12-14T07:00:00Z",
+      "section": "jpm",
+      "label": "Board Governance",
+      "title": "JPMorgan Chase Adds Paul Ryan to Board and Risk Committee",
+      "body": "JPMorgan Chase has added Paul Ryan to its board and its risk committee, according to a Simply Wall St report. The reported appointment places Ryan in both the bank’s broader board oversight and a committee focused on risk. Board and committee membership is relevant to markets and businesses because it indicates who participates in oversight of a financial institution and its risk governance. The available report identifies the change in roles but does not describe any accompanying change to JPMorgan’s policies or risk position. On the information provided, the development is a governance update, rather than evidence of an operational shift at the bank. Its significance will depend on the responsibilities and contribution associated with the appointments.",
+      "uncertainty": "The available item does not explain Ryan’s specific responsibilities, the rationale for his selection or whether the appointments will lead to any changes in oversight or policy.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Chase (JPM) Adds Paul Ryan To Board And Risk Commit",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZk5fLVE0b1Q4bjUyeXNkMFFEay1Ga0JZNy14eHc1WVR1Mk9mcjJlU3hEOWhhOVFSd1Y3d3FUVzBEdUpveEJMblpDa1gydmZObmg1S0QweWpDZmVKWVpGbmR4V0pHb2YwcC1MRnY1dDl6WXVsakRRSlNwT1MzdWw4YkRMZDFQeHJSeFFMaTZicE54Ym9MSU9KWVdhbVU1SDhiTUVKV3ZmX3ppemJCdElaam5aY2tWeUEtQ19IVHdDdUt5MFZhZ2fSAcsBQVVfeXFMTXhmMzJpbnB5UXV1X1ZqV1EyMWNxeGxMQ3ltY0FDRk50N3hXZlJ0eElycTJ4Y2l6eUZrOE5MLTNSQUVhMTZGbE45V1oyTVpoVWVrNTROLUE5NnhWY0llcVBrTGlvaGprRWY0QlNxSkNTVVJrOHVMM2tsdWNHOWJsZE1LSWMxR0hUcmxVamJ1akdYUUc3NVdBN2F0YXZ3SzYtRjAxejIxV1N4MVBfdVN6SE9Db0VMMTFyLXpsaV9WWjBTN2Z6bVlQWktya1U?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "07502e87e76a",
+      "publishedAt": "2026-12-14T07:00:00Z",
+      "section": "msft",
+      "label": "Cloud Outage",
+      "title": "Azure Disruption Interrupts Services and IndiGo Operations",
+      "body": "Microsoft’s Azure cloud platform experienced a disruption across multiple regions, affecting services that included virtual machines, databases and storage, according to reports. Microsoft said the outage was broadly mitigated, while another report said Azure storage had been restored. The incident had operational effects beyond cloud users: IndiGo cancelled more than 230 flights and delayed 870 because of the Microsoft service outage, Reuters reported. Other coverage said the disruption affected business applications and school software. The event highlights organisations’ dependence on shared cloud infrastructure: an interruption can impede routine operations and customer-facing services across different sectors. For businesses, the incident demonstrates how a technical problem at a cloud provider can spread beyond its direct customers. Reports said Microsoft found no evidence of a cyberattack.",
+      "uncertainty": "The available reports do not establish the technical cause or whether all affected Azure services and regions have fully recovered.",
+      "sources": [
+        {
+          "name": "Google News: India's IndiGo cancels over 230 flights, delays 870 due to M",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft says Azure outage broadly mitigated after disrupti",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUG8wM21lWjFhdWlESEhDWWJ0R3UtSGN3SXREX1c3WDE5MDV5NGN2MjFZTi1oYk92NkI5UER1YWFxLS1HQWNPVzh4NkJvcDRsdWdTQUhsUVpNNjdzN0hEb1dZZUpGczh2NXF0cEk3Qzd3bVN3VGE0VWd0ZXdiSWlPLUZNZXhuWGQybjBmYVFaczh0SnV2X29tRFNCSWJYSVRYUlFmRFJtTHQ2TWVOZHhma0tqWU9YbzdZNFB5RTVVYmlJWXM?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft cloud services disrupted across regions; company c",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxORGVzMkx2bWN0cHZDQmdqXzdOOTJGNFZIZDRpMnE2WVl3Mmh0bV9MQjlZaVdETmdQdFRBOGdsbjc1SVlXZ0Y0bGtvOUNyX1JobUpBX0Y2Smd6NDFubThjYWZCVkJ2a0x4SHB2cTVrYk5ySTYybTJXY1lyaXAzeWRWZHJUUlZ2QVRWaEd0NnpubGpjZmh1RlpLeC1VN3U2Q0UtTkJWTFlVdmEyeVhuRW9pdjZCUklnd2JuZlRYQmZKZEJDSlgzS0J6VGRTTjFnOWhObUpEdEdDWVhNWUgxenVldGJmcXJKN29OUVJhc1FoV2RfVnJWTmt6eGF2Zzl0SkpQd3RIV3NlNUtLS2FhMHBrUlpaYjlWS3ByQ0t4d0l6TEZTek5TVUpiYkMwZHlfMWlKZmJNMVoxRzhUOUV6clNCNGRFd9IByAJBVV95cUxQX1BOdjNJczlSOVpnZmJQUi1Vc3hZZ252cGdTRURqd2QxYmZWdHhPTVp0SFM1QmlFWlo2ejYtYWljNFh1MFJjX2F1VENHSmtDN0N4ajRvTmlEMnlfU1h3SG0xM2FYMi00dlNUcXdTVVY2QmxhcE4yR0FKdHlfeG9FSy1BR2ZhTS1jZldEdFpWWmVTR3BubU85WUlwNV9YbElmOGI0aktITnVqU1R1SFNqWHN4RFBmcFY5X09aN2VVS3piSVJaMG90bDdEQXMwVFFQWjhSYWhrUjFYb0NnN2w5UnZoT0Vtd1F1Q3NfRHlIdkhYMTdwczdReUdobk1Gb045dWdaaGRPLXIySEZpemFDeTlPVDR6N1pibDc0SnJ4b0N2dUVDTk9ScFNhb1h5SHF6b1p2QkdraUM1V1M4dThoWkVZdmNGYUZx?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft restores Azure storage after outage disrupts fligh",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3pBTjJ1djlablFVLWhaYWhvb2xMLXFNcEp3Q1ZBV1R1RWhsbUVTQWhiSUtzNHlMSFJQWEpXNkVDUTRNVFRZUDFQNDlBODNyZFh2ZlMxNGFjdWZPVEN4SUtsV1BGYU90cVU0bGRLZEw2SXR2ekZybzFjX3pGVlQ1QzZPcE5ZSmRfMGlXNE14UklHdGNreG9Ka2h4SDh0SVNjR2lETTB1Y1c2NmZNZC11Q1RPbGJaal9hZC03NzZ5Qzhfb0JBRFE?oc=5"
+        }
+      ]
+    },
     {
       "id": "5564d9aff201",
       "publishedAt": "2026-12-13T17:00:00Z",
