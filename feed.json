@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-14T07:51:36Z",
+  "generatedAt": "2026-12-15T05:04:28Z",
   "nasdaq": {
     "values": [
-      25437.0,
       25164.310546875,
       25372.009765625,
       25736.509765625,
@@ -31,13 +30,13 @@
       24026.109375,
       24063.380859375,
       23334.33984375,
-      23587.9609375
+      23587.9609375,
+      23308.75
     ],
-    "caption": "The Nasdaq Composite rose 1.09%, amid a recovery in U.S. stock futures after last week’s AI-led losses and a rebound in U.S. technology stocks."
+    "caption": "The Nasdaq Composite fell 1.18%, amid renewed AI-related selling and bets on Federal Reserve rate hikes."
   },
   "jpm": {
     "values": [
-      337.0400085449219,
       340.5799865722656,
       337.9800109863281,
       352.1099853515625,
@@ -66,13 +65,13 @@
       311.5299987792969,
       312.69000244140625,
       303.17999267578125,
-      302.8999938964844
+      302.8999938964844,
+      294.0899963378906
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      521.9099731445312,
       507.1199951171875,
       520.989990234375,
       555.7999877929688,
@@ -101,11 +100,124 @@
       476.8800048828125,
       457.8900146484375,
       441.6000061035156,
-      439.9100036621094
+      439.9100036621094,
+      428.19000244140625
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "121912080892",
+      "publishedAt": "2026-12-15T05:00:00Z",
+      "section": "hourly",
+      "label": "Equity Markets",
+      "title": "AI-Related Selling Weighs on U.S. Stocks and Spreads Across Asia",
+      "body": "U.S. equities finished lower in a volatile session as renewed selling in technology shares tied to artificial intelligence weighed on Wall Street, and Asian markets followed lower. Reports also pointed to increased expectations of Federal Reserve rate hikes as a pressure on regional stocks; a separate report said Goldman Sachs lowered its U.S. growth forecast amid questions about the durability of the AI investment boom. The move matters because AI-related investment has been a prominent market theme, while weaker growth expectations and higher-rate pricing can affect valuations, financing costs and business investment. Market attention was also turning to U.S. producer-price data, leaving investors with another inflation signal to assess.",
+      "uncertainty": "It remains unclear whether AI-related selling will persist or how the forthcoming producer-price data may affect expectations for Federal Reserve policy.",
+      "sources": [
+        {
+          "name": "Google News: Goldman Sachs Cuts US Growth Forecast as the AI Investment B",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQellkR0E2MEY1SEpxUVVIZGJJZC03bUl6UzNTTFZHMlRfVm5kM29wZHptVGtyNDZGUGk5MmN2bTVmT2RXV3R2cnVROERRemhsMDFscUJjWVJUWlJfdmlMZlFUdHFwSWVDeXQ2R2pyZU90dUxNX1hCZFdkc3pFQldLTjdRMGxpRldm?oc=5"
+        },
+        {
+          "name": "Google News: Asian stocks fall as Wall Street retreats amid renewed AI-re",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmJydU5OU1dadWI0QmVfM1pkWTY0SUVBQTF5N1RkMFZRRFBiNXhCazVDc1VxcnhWaXZxMEtRaEF4dXQzNkhZR0l5LTY4ZXJqNUs2OHd1ZEZHNHV5bTlwMkVESnZLRHB1UW5obnExZ1JWYnlISEU4eUhqODgxTXFFeFZvLTNJQ3NoZE11aWRHbVdjaWV1VHlxU2F0cVZ0dG12RGViRFpLams3Sjd1cmtMNUEwZEg1Mzkx?oc=5"
+        },
+        {
+          "name": "Google News: Asian stocks slide on AI concerns and Fed rate hike bets, KO",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX0FwRkN5NFF1Y3RlNS1VN1lEbF9lTkRKbmhSTXF6ZnpscllWcVJoQUpScHRYQlN6UGdRdWwyekVHMm56ajA0cDk5Nl9RZkRCdVhQUWFkTW1rYXItZVZUR2I3Tm56QldQOGtCMDFaR2ltV1lwU1ktWG9xNHJQX0g5Wk5WanJtSzBWc1JLUzF5R2J6R1NvVWxHUGttempBLWxZaXh2LVA0VHF2WU9JeGZQUmtFdE9ydkh6ZERqX1N6NE8zTm9tTksxVWVrR3JGVFJLMnZ2MjNqZUVJU2w4?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Market Ahead Of PPI Data: Dow, Nasdaq, S&P 500 Futu",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTEEyT0Fyajd6S2hqZ3gtdVdZR0lQczRYVThScHhZbXV5NWlnZGZPbVlIZ2xQZmhQWk14VWxIQ0c1NHZsdHNhY0lmQ0NvUXZqQVJPUjhlbkpOajNPLUo5RVZjcmcwZ2k3eXRuczBOeC04azFLbkdiZllJZ0Y1X01wN3JiRlJHM0JJRTN4SG9TbTJYWlllM3d4TXVDaXM2UlFUOXpvN3cyRFpyZzA4YlJ3S2J3ZjJIa1lPRzVlcHRDa3VsbV9saHZiZ0pneGNxaFItUU85T1VoeU5WY3FaVXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4009ecb91a5f",
+      "publishedAt": "2026-12-15T05:00:00Z",
+      "section": "ai",
+      "label": "AI Investment",
+      "title": "AI Expansion Brings Growth and Market Concerns",
+      "body": "Recent reports describe AI moving from experimentation toward large-scale infrastructure and business deployment. Oracle Cloud Infrastructure revenue reportedly rose 146%, while a Texas AI data centre was completed ahead of schedule; Oracle shares rose after hours, according to one report. Tencent’s earnings-call coverage highlighted AI growth alongside profit pressure, illustrating that adoption can bring new opportunities and costs. A report on Indian enterprises focused on moving beyond experimentation to measurable business outcomes, a central business question as companies commit resources to AI systems. These investments are also affecting markets: Hong Kong stocks were reported near a three-week low amid concern about AI buildout and China data, while other coverage flagged data-centre demand as a test of hardware suppliers’ pricing power. A separate warning described a possible funding constraint for the data-centre boom. Taken together, the reports show investors weighing growth potential against capital requirements, profitability and whether AI spending produces commercial returns.",
+      "uncertainty": "It remains unclear how much of the reported AI investment will translate into sustained business returns, and how financing and infrastructure costs will affect companies and suppliers.",
+      "sources": [
+        {
+          "name": "Google News: Oracle Cloud Infrastructure Revenue Surges 146% as Texas AI ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDRU10bDBBRERTVHFRTmVpaVZaYWRrZC13N3g2OXkwQnVsTmtOdXB6NFo1R3BkRFlHTjVrWWJNb2lSVFBUSzdGSTZoeVJGWTJsOHBFTlkyRlBya044VXpfdmN2a0RLeHNSTHRtVXZBdEYzVWF4U3c?oc=5"
+        },
+        {
+          "name": "Google News: Tencent Earnings Call Highlights AI Growth and Profit Pressu",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSm8wcDVUUkxrR2ZaWDFodGtJRktEWExmNm5OUHNKcExIai02eHN0OFlNb0xyZ0pMdFFCeHFqN3BGR2NLa09KQU1JMmV5SlVvMG9QN0JOVWZkY25TUlExZ2hac2pWZzh4cW9TVWE0WU5QWlZCN3dPdnNxcWJQeVZ4Nlp1RV9ieDZZUnJLS1ZETl9ENGlZWHlMYUlKdVNWbGxJWXRsRGhVSDhlX3prd29qWFhEMV90b3dqM0FNWVlZeHo5R0dKWkMxODFBNEpEU05HTWlHcXl5YUZ6M0wyQWlBcUtJTVZ3M1JSMG80Rw?oc=5"
+        },
+        {
+          "name": "Google News: Beyond AI experimentation: How Indian enterprises can turn a",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRFkzUkxVQkxPckJySldFUXE5dkZ5MC1DeW41dEZWY0hHdnF3TWV5eEw4MWJYVkNDWUZXZE1yOXBCbkZWMXlBYXJmT3pHTDJfRmlvdENXNkhHUEJZUnFpTXltUEk0MV8xVlRhU0wxTTBYMVVueW5Qazk2ZjlZWkgwb0F1Zmxkc1NEeWZrUHdZYkVHelNUQnpPbllNN3BXdDc0R2hJbklYTTdwbHN3VmxXeGdVV3JyME51N0xhRnJDRUkyMElQNzVPM04zT2JEeTVxRGZIUzJaTTBpM25vZk1hY1p4RWdvMFZIS0dSTnNyZ1RXS1d4NUVR0gH8AUFVX3lxTE1ZX2N4Rml4WktMY0RSZ3dUanBrRHFhZU5XbUdCMlhNR2J4SHR6d1dlbUliVW1ldGFxQWhBZDgxdlg0X25MRGhoWUhQMlRQYmt2OTluLXZVeENYcTZhU3JYZHBVVEFpbFVvNzdxcnl3UWwzVHVqX1RXVEVmdnNxYWJyZTBMWk53STRNZVh1azYwd0hPRmN6dndfaFZpUGhKN0lmN045U0pjcW9xblBnWEJxM1JsU3IybzVnVVZZOER5eTNYMnhKNDVnM1lBcURreXJ0TkNmM3FDaWs5enlJelNZVUJOWWYwWFZ5Snkyc1JmMkxyNEMwOGN3QWtINg?oc=5"
+        },
+        {
+          "name": "Google News: Hong Kong stocks near 3-week low on angst over AI buildout, ",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYW1ZejRlRF9lN042WEpnWV9UT0F3NHN5c2V4c1JBWTgtTUNTNTE5MW04cHRkNTFYSnF6VFRNZWpHLXBBeGc1QjluU0FmZjhmUW1HNkUwcEUwNlNwN254aTBwTDl5OHUwLUw0RW5LdTRCamFibWc0cTItZmIxenFkVkdfZFVZdXVCVkJITTlUWWh3a2RkOG1fTUkzSkJSZkF6LVQ4NnBwTldSMWdVdzZ3V2dSYktRZXhXVUdDdDV2S0ZmYzZnRDlxNklNYWEySlgzTkE?oc=5"
+        },
+        {
+          "name": "Google News: Chamath Palihapitiya Warns the AI Data Center Boom Is Hittin",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHc3MjloY0MzWWFtQWVablREWjUwcThNcWEyLVNLRW42d2pLc1FJemZmSW1aX2txc1hiekY1QmZnRGR5RmFQbXVrRWV4RGZYRUFYcjVLWWNDMHdIYzFaaFRiOWh4OFNMTGtnWWZzd0g5RzZUT1RXRE9fZU83ajFnMXE3Rl9vVm1vVlR1OVJvTXdfZ3RlMDJvOFR4VXhBS2ViVl83UkpKRzVWVUpvVmlfNWJXYi1xTXdNRlAxVQ?oc=5"
+        },
+        {
+          "name": "Google News: AI Hardware Stocks To Watch As Data Center Demand Tests Pric",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmg0Zk9yWWhVdlZGWlJIdF9ndEtUVm1Bb3lYeHZQMFpnSlF0OHowUk04dFFpNFdjak5PTWxVWS0tMGJpUURCTUJ0clJVbTkyMUgwNUtrSUx1ajZoT2V0UVBGUFNLcDJzamUxOWE2VGozdUJxa094YVB2Q19xbmFkOHg3bjFHc3hlSEpQb1NtSTN0TmF5akVUcA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b9629b937672",
+      "publishedAt": "2026-12-15T05:00:00Z",
+      "section": "jpm",
+      "label": "Legal proceedings",
+      "title": "Trump Removes Dimon From JPMorgan Lawsuit, but Bank Remains a Defendant",
+      "body": "Reports say President Donald Trump has removed JPMorgan Chase chief executive Jamie Dimon as a defendant in a lawsuit concerning alleged account closures, while the bank remains named in the dispute. A separate report says Trump accuses JPMorgan of defamation. The change narrows the case’s focus from the chief executive personally to the company, but does not end the bank’s legal exposure. For markets and business customers, the distinction matters because litigation involving a major bank can draw attention to legal, reputational and governance risks as the case continues. The available reports do not establish the merits of the allegations or describe any financial impact on JPMorgan. They indicate a change in the parties to the case and continuing claims against the bank.",
+      "uncertainty": "The outcome of the case and the merits of the allegations against JPMorgan remain unknown.",
+      "sources": [
+        {
+          "name": "Google News: Trump drops Dimon suit, but JPMorgan is still under the gun ",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOblVJSTJZSU9Wd0tldGNHWERpbjg2d3g2T0EzXzlWWGJ5SGdBbUZFWWpIbWlzYjlDMHlOUlYtd1BNQUpvZk9iXzVzQkM5dFBKb2kzSUpEeDhxbDViTTBjejhJY2MzQ3YyX3lTVmlpRU5kZGttb2g4VXBIaG9TWlczektwTVM5SVRUalpSU3h5YUk2NloyU0V4aVh3?oc=5"
+        },
+        {
+          "name": "Google News: Trump drops Jamie Dimon from JPMorgan suit, accuses bank of ",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFd5Zzdhalp1WTNnaUtJQWlyc2s5dlkwOVhlUUl1UnM5UXdfbnVGM3B6YW92dV8xVHJ1aFgzWlVEd1VNeENNLWowYmJCSzVpZHBEWFpKLWoyUDQzajVPb2FuT1lYT2NucmEyX0Z0Y0FBVWlXTHEwYnFlc0pUN29IY2luVXBDay1IUlBSVnRIYUhXMEpKY3ZmXzJ3ekFkd0ZjZmtpRFJucFoxbTVOZ1hlZ3BTMzVSdXhseHc?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan’s Jamie Dimon Dropped From Trump ‘Debanking’ Lawsui",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWktsYnhtY3pYMGRMNHU4YlRUeDNmZTdleTBJenV2MExGbVRxbG5od0RLMFpOdV9UVjVKQzZxdXc1LTVsbmN1aklvMFBGaUl0QzdCbmNsVHJsSG4tMnAxVFV4SHRjbklOWWkzbHlsYjk0dU9HVjFaOTIwZXZLT2ExWWNZeDYzRmhIYjNrb3hmYzB0RzFJaHlIRngzei1XTnhka3dyOGdfMzFyMnFyZmg0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a81fe6e9064b",
+      "publishedAt": "2026-12-15T05:00:00Z",
+      "section": "msft",
+      "label": "Cloud Outage",
+      "title": "Azure Storage Outage Disrupts Airline Operations and Microsoft 365 Services",
+      "body": "Microsoft Azure suffered a storage outage affecting multiple regions, followed hours later by a network disruption affecting Microsoft 365 services, including Teams. Reports said the Azure failure disrupted IndiGo check-in operations, and IndiGo canceled more than 280 flights. The episode shows how faults at a major cloud provider can reach beyond technology customers, interrupting business applications and airline operations. Microsoft was reported to have attributed the storage outage to an internal glitch; the company was also reported to be investigating the root cause of the later Microsoft 365 disruption. For businesses, the incidents highlight operational exposure when essential services depend on cloud infrastructure, and the need to assess continuity arrangements and potential effects across services and regions.",
+      "uncertainty": "Available reports do not establish the precise cause or duration of the later Microsoft 365 disruption, or whether further customer impacts will emerge.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft (MSFT) Said An Internal Glitch Caused Its Azure St",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXBIXzZUMlhpQkZTVHFmVFdrMGZEM2o5eUxiN0hmS2hxM2VUQkI5enRCTHpRUTU4aVdVb19OYkZUZXV1S2ltR1EwS01USDdrUXc5aU9iNWpVaU9yNnpENUw3dlBOWm1DNUFCdDB3UUJ3d0VCSXhVM0xNUjZhYlBxcVJPM0t1R3dfTmtaRldiaHZ6bHVaRVNrY3I3UDQ?oc=5"
+        },
+        {
+          "name": "Google News: IndiGo cancels over 280 flights after Microsoft Azure outage",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUVR5TFNFbjZiV2xqZzRVT0xtMlhaTTYxVGtqRkFCN0ZxQmFaalIwVHByUHY5eFRyS1RFb3FlWEtqLTJxTVNNVXZSb0FoaUV0endseU16eHRVTWJlUFVxcUI0OEJZc0N2c0lmWUxUV2J0akNzTWVMX1d4REtaYTdfR0ZfcVhOTnZaLXBR?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft Azure Outage Disrupts Storage, Databases and IndiG",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbUZHTEFBVXdTYTBydWt4QlduMnY1Yi0xV0IwSWxBTHlDQk1RLVlxeU0tcXY4MWdzd01GV1prYjZFRUYtaTlrcW1LcF9UTFktOEo2OVJLV3hzb2gzbFBxU29waEdNS2F0LTlUR1FHVHNHLUlFU3JockNEalpXQkNpT0VGNzVyamc?oc=5"
+        },
+        {
+          "name": "Google News: Hours after Azure outage, Microsoft 365 services disrupted: ",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ2FVT1hFVkhwNXpGeFdRbzJFczdleG1BSmRfeUpSeWRwSXNfQ1diQy1JVUdBbHNOd3ZzTFE3S3dKRUtDWUNNNk9LSXNIdy02LUZhTlloNE9RZkkyWE5VSnhybkk4aXdwV0Jha2QtaU9hdVd3eVJqZG1mOHpiRjh2NnJ2Uk9kNEIzenBwc1Y1WXlRSWY5dXpwVGZsS0hYM2Fyc09lelVtTTdONXlYX0w1eGtOekVXa01YU2gtWDAyR0VndWJXMDh0OWVrRmVUXzQzQ0x6cGp5MEVidWJ3VkdOMWt6M3hJcGstVnJFWllpaDJscDRlRFJPbG9YRWFTZHFVOTg5VEZ2LXpKd9IBjwJBVV95cUxPWWRXTjJ6OVNuRmNUTTdINXFESUdoa3JuLTlxTW5Ic25MRVBkS2w4b3lUQVNuT3FyMDYyZ3U1WFJ4aTl4eTUwRmx4ZG9nSnVZUGdHUGxhTVY1a1IwNko4YlRicTFBMzRKMmdqOTMwOEsyMTVHOVZ2WUl3dHpnV3FERHZRTGVHM2xtLUU3YXllNXRSbzNORXNuNzJiSC1lNGpPVzNHbzZxU0dZeHM4ZlRxZERLa0h2MDdfUFdQTmFjbGFrZktZWkxBbG4yUWJQaFBCSTlVMXVyVDJRdzE1UmlLbnNGWVBJOXAwdzM4OUxPdXRYRjJJcXpwTlBMeF81M1dZdWFMTjJSMnN5UjhDUFVj?oc=5"
+        }
+      ]
+    },
     {
       "id": "fb0d90e38b19",
       "publishedAt": "2026-12-14T07:00:00Z",
