@@ -1,9 +1,7 @@
 {
-  "generatedAt": "2026-12-16T12:22:20Z",
+  "generatedAt": "2026-12-16T21:42:43Z",
   "nasdaq": {
     "values": [
-      25164.310546875,
-      25372.009765625,
       25736.509765625,
       24315.0,
       24579.4296875,
@@ -31,14 +29,14 @@
       24063.380859375,
       23334.33984375,
       23587.9609375,
-      23308.75
+      23308.75,
+      23106.4296875,
+      23448.498046875
     ],
-    "caption": "The Nasdaq Composite is down 1.18%, while chip and memory stocks broadly rebound ahead of November retail sales data and Nvidia leads Wall Street’s most active stocks."
+    "caption": "The Nasdaq Composite rose 1.48%, supported by a rebound in chip shares, chip-export hopes and AI investment that lifted technology stocks."
   },
   "jpm": {
     "values": [
-      340.5799865722656,
-      337.9800109863281,
       352.1099853515625,
       337.3399963378906,
       334.489990234375,
@@ -66,14 +64,14 @@
       312.69000244140625,
       303.17999267578125,
       302.8999938964844,
-      294.0899963378906
+      294.0899963378906,
+      290.4100036621094,
+      292.010009765625
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      507.1199951171875,
-      520.989990234375,
       555.7999877929688,
       535.9299926757812,
       530.6099853515625,
@@ -101,11 +99,40 @@
       457.8900146484375,
       441.6000061035156,
       439.9100036621094,
-      428.19000244140625
+      428.19000244140625,
+      422.2799987792969,
+      422.2900085449219
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f3b4cf81b481",
+      "publishedAt": "2026-12-16T21:00:00Z",
+      "section": "hourly",
+      "label": "Market Drivers",
+      "title": "Technology Shares Lead U.S. Market Rebound as Consumer Spending Holds Up",
+      "body": "U.S. stocks rebounded, with the Nasdaq closing 1.4% higher as technology and chip shares led gains. Reports pointed to investor hopes for chip exports and continued artificial-intelligence investment, alongside a reported $8.5 billion Apple-Micron deal. The move matters because expectations around technology spending and semiconductor demand are helping shape share prices and business prospects in the sector. In the broader economy, lower gasoline prices held back retail sales, but consumer spending remained resilient, according to Reuters. That contrast suggests the market rebound is occurring alongside mixed signals about household demand, a key consideration for businesses assessing sales and investment.",
+      "uncertainty": "It remains unclear whether optimism about chip exports and AI investment will persist, or how consumer spending will develop.",
+      "sources": [
+        {
+          "name": "Google News: Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps ",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclRyVEJZcjY1dzZVRldfSnlHaTRNS3FQcFl0N1E0U2NPWDFDUFFaTkVfNFdOUjZCTERmaDdmSnVBYVZ2UWd5eHR2UmVfejdWYjBLdkpRYzBUOXpyRW9uUzZXalB5Nm41N0pSRXZaX0ZCa2Z1QVp3RmowVmZWd1drVU1walFDTEVETG9vU0RiZUhYR1VXel9SN1ZxejVmQ3JmWjBNNHhhLURMbkdFV2tucE4xcW1Ybzg?oc=5"
+        },
+        {
+          "name": "Google News: US stocks rebound as chip export hopes and AI investment lif",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQW5BVmoxcFhDTDRKRkt3eU1EV2RJNTBYbXo0c3prU0ZJV2JLUTNhZlcyaXlhdGlRcjVMNFNRVngtbWp1TVYyX1dNbjROazF4S0JocWVxYXhST2JwY1pMNmFFeFdMekF3NEFVSm5TNVF0TWNpV2J1YTUyaVNoUmkwTXZpeUJIRWZy0gGcAUFVX3lxTE92djFRaDgxSFBRQ2dvdHZnZGc4NG5EN05PSUExVmhzTTBXdEd1ZDdIVWhJWVVzdnhLbGZqUzJDckRhakp2NlFwbVF6RFBaaVVIUUNrODVXU3hobWlHWThDblFRWGE3MUVWSHVlY2NHWlZ0S0tQanFBcHN1SkhvZkFKRDdLc2xlMmNIOENVTGdqMVB3ZnRaczctVEhDVQ?oc=5"
+        },
+        {
+          "name": "Google News: Evening digest: Apple sign $8.5B deal with Micron, US states",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGtxVFR3TklYWnFNcUItdURILWJiSjBKMF9ZelY1bFZiTklfX1l3ajlZWUE3Smo1MzYxX0dpSFpXT2c2dWJRZDh3TEtnRG0tX0U0Ri1mbDNza1I3QUZaQ2Y2SFJZUDR0dUo2enFfM2pHWFpQSXl0SU1EVjdjYmlTMWROQlA2MFYyUFJlZlZBYU1neFFMNklFdmJzeWFyNDFsUWRzTmJWM0xTWUdIY0d1amxjOGVJLVV6akE?oc=5"
+        },
+        {
+          "name": "Google News: Lower gasoline prices curb US retail sales, but consumer spe",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5"
+        }
+      ]
+    },
     {
       "id": "7841f8031c58",
       "publishedAt": "2026-12-16T12:00:00Z",
