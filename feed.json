@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-16T01:09:27Z",
+  "generatedAt": "2026-12-16T12:22:20Z",
   "nasdaq": {
     "values": [
+      25164.310546875,
       25372.009765625,
       25736.509765625,
       24315.0,
@@ -30,10 +31,9 @@
       24063.380859375,
       23334.33984375,
       23587.9609375,
-      23308.75,
-      23106.427734375
+      23308.75
     ],
-    "caption": "The Nasdaq Composite fell 0.87%, amid headlines citing Federal Reserve rate concerns and unease over AI-related trades."
+    "caption": "The Nasdaq Composite is down 1.18%, while chip and memory stocks broadly rebound ahead of November retail sales data and Nvidia leads Wall Street’s most active stocks."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,82 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "7841f8031c58",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "section": "hourly",
+      "label": "Equities",
+      "title": "U.S. Stock Futures Rise as Technology Shares Recover Ahead of Retail-Sales Data",
+      "body": "U.S. stock futures rose as technology shares found footing and the artificial-intelligence trade recovered after recent losses, with chip stocks among the areas rebounding. Investors were also awaiting November retail-sales data, which could provide a fresh indication of consumer demand. The session puts attention on whether the technology-led recovery can persist alongside new evidence about household spending, a key input into assessments of business revenues and broader economic momentum. The reports describe a market move ahead of data, rather than a confirmed shift in the economic outlook. For companies and markets, the release may help shape how investors weigh growth against interest-rate concerns.",
+      "uncertainty": "It remains unclear whether the rebound will hold after the retail-sales release and what the data will show.",
+      "sources": [
+        {
+          "name": "Google News: US stock futures rise as AI trade recovers; data on tap - Re",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5"
+        },
+        {
+          "name": "Google News: Stock Market Today, Dec. 16: Futures Rise as Chip Stocks Ral",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0FydjlXbDRaNjBjUnA2Ml9ydlg1Tzk4Zk5sM3FnNmJKWWVqRVpOWUZUOTJ0amRZeDdmS0N3QlRFTHpLcXU5YS1aNnRMWjJWTXVLdmdFQUxISXdiZGt0a19JbUNkdHppQ3VVNUxHaFRPbUxmbjlCRjZfaDlDYUFwdUxHUTMzTTdxcEZWN3l4WUwxZ052VTZjR2lBUHp6RjVpN3RjeXJPUE03SWFLVHRBLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "95d55eb24586",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "section": "ai",
+      "label": "AI and Markets",
+      "title": "AI Productivity Claims Meet Data-Center Delays",
+      "body": "Recent AI coverage points to two distinct business and market effects: productivity claims and infrastructure execution risk. Anthropic says AI is boosting productivity while having little effect on jobs or wages, a finding that frames the technology’s potential near-term business benefit as improved output rather than a broad change in employment or pay. Separately, a report says Nvidia warned of delays at AI data-center builders; Vertiv fell 8% and Nebius also declined. The market response highlights the dependence of AI-related businesses on the timing of large infrastructure projects, as well as the potential for supplier shares to react when build-outs slip. Taken together, the reports show that AI’s commercial case is being assessed on more than model capability: companies and markets are also watching whether productivity gains materialize and whether data-center capacity arrives on schedule. The available reporting does not provide details on the scale of Anthropic’s productivity finding or the extent and expected duration of the construction delays, so the implications for company-wide adoption and earnings remain difficult to assess.",
+      "uncertainty": "It is not yet clear how broadly the reported productivity gains apply or how long the data-center delays may last.",
+      "sources": [
+        {
+          "name": "Google News: Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXJudUxyN3d1SEVMcmZJRW44YzdYZDB1YXhGTE1ublRHNVFCakQxY2lCZEVMMk5hZ0oyeXQ1VGQtNVV4REFTN0JuTWY3R21hVGVMVVRIZGIycjVfNWgyQkdCeHY2aXJrU1NvVnlKeFBvemRGa01TQks5NG1lV3p6RTFOQ0ZMcXE1YTR3eWhveXBnY2lvTE1Jd1RDV3E3azZWVWlpQVlMekg?oc=5"
+        },
+        {
+          "name": "Google News: AI boosts productivity with little effect on jobs or wages, ",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TS1Zic3E0dUFHbDI1VG1uQk85a2luVXdZMlJCMDlUenNpdVk4OHo4SHJqR2JkcW1RdGhmaUNwLUFua1JybU9wNUFXd2ltM2V0TnRleV8xOEdicmlFemFnZXp1QXdDeU5ELXdtazNfWnplWVBBeDJ3TUtn0gGOAUFVX3lxTE1RNVRmQ3Vxd05abWhpSU5qd1BlY0szODdDVmgwVkRSRkN5XzNUWWNEZ29QR0tGREZCVi1sQ2s5clBDZ25UcXZGZkZSN0tkTEhHQWVOc0dnZGtNTFhmcE55Tk14TjhIZ3lfeE4tX2h3UncwR2dtNVdoQjJ5elVLajA4YXdRMENIYk02VzdSWVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "395bb0307167",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "section": "jpm",
+      "label": "Debt Offering",
+      "title": "JPMorgan Chase Completes $3 Billion Subordinated Notes Offering",
+      "body": "JPMorgan Chase & Co. closed a public offering of $3 billion in aggregate principal amount of fixed-to-floating-rate subordinated notes due 2037. The completed transaction gives the bank a long-dated financing instrument and adds subordinated debt to its funding obligations. For markets, the deal is a concrete measure of JPMorgan’s access to debt capital and offers investors exposure to the bank through a security with a stated maturity and a rate structure that changes from fixed to floating. For businesses and financial institutions, large bank debt offerings can matter because they show how major lenders use capital markets to obtain funding, while adding securities for investors to assess alongside other bank credit.",
+      "uncertainty": "The available reports do not specify the notes’ pricing, coupon terms or intended use of the proceeds.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Chase & Co. closed a public offering of $3,000,000,",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDhsTlJyeVVCVE13WEFPQnNad25JenZaUms0WUZ5cml2Vmh5c3dJRDdxS1FEUmdkajg5dFJOTUxtU0k3VERFTEM0ZUZrNkxManF4ek8tUFpRN0J5cWlzNXI0bmUwYmdDRmFyVUNKMFdzbi0zR3ZhampLV1lORlFxaU1BLUd6bUFpQWdTRzVnYVdZa1pSamxCZXJlWEMyVnJqeWl5a0JnVGJHclFvSzF3YUFranVaRjQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "08b264880d36",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "section": "msft",
+      "label": "AI Adoption",
+      "title": "Microsoft Reports 80 Million Weekly Copilot Users",
+      "body": "Microsoft’s Copilot has reached 80 million weekly active users, with reports describing the figure as more than double a year earlier and attributing the growth to commercial use and enterprise adoption. The milestone gives businesses and markets a scale indicator for Microsoft’s effort to embed generative AI in its products, though a user count alone does not show how often the tool is used, whether deployments are paid, or whether they generate measurable productivity gains. For corporate customers, the figures suggest expanding uptake of AI assistants across organizations; for Microsoft, broader usage indicates its presence in the enterprise AI market.",
+      "uncertainty": "The reports do not establish how weekly active use is defined, how many users are paying customers, or whether usage is producing measurable business gains.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft’s Copilot sees weekly users double to 80 million a",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbktoWmowZGJqSXl4T3VXNlV2RlIxSmhrTXFuQ0pjaFd1ZG4wS2pWNXVvYndGZkhsa1ZwUDJURnFnV3k1dXp4MlZOdVRHV0xPY2tOemtxakN6dDhhME93Zk1STmlyS0YxRmQ5WXlwTVpRS3o3Y1BrY2tjTURQdWRlb3doemVsZW5QaGxUSEFfT3luZHp0Rms0YUNUYXpmLUN5cnV1YVVyallPMno4ZGNLTFBVckEtNnV0bkJFcThOcmtyeHFtclE?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft’s AI Copilot Passes 80 Million Active Weekly Users",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft's Copilot Doubles to 80M Weekly Commercial Users -",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSEFFRU9RbTFxc0V1dU9JSkFVTlRQbGRGWUNqNU51VXlSYWZjNGVVbFZUbEFqR2JReHRHWUJtZVN2NHFqOTVWVUd2MEhBM0JzWHhEZWNPVFlxWF9NYWYxTE56ZXM4ZWhhcWpwdnlJWTJnX294cGp1a3hxT3RSblpnMXREQ2h3bTVLWE5CQQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "63047cd84dda",
       "publishedAt": "2026-12-16T01:00:00Z",
