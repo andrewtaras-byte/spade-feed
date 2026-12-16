@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-15T05:04:28Z",
+  "generatedAt": "2026-12-16T01:09:27Z",
   "nasdaq": {
     "values": [
-      25164.310546875,
       25372.009765625,
       25736.509765625,
       24315.0,
@@ -31,9 +30,10 @@
       24063.380859375,
       23334.33984375,
       23587.9609375,
-      23308.75
+      23308.75,
+      23106.427734375
     ],
-    "caption": "The Nasdaq Composite fell 1.18%, amid renewed AI-related selling and bets on Federal Reserve rate hikes."
+    "caption": "The Nasdaq Composite fell 0.87%, amid headlines citing Federal Reserve rate concerns and unease over AI-related trades."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,25 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "63047cd84dda",
+      "publishedAt": "2026-12-16T01:00:00Z",
+      "section": "hourly",
+      "label": "Market Close",
+      "title": "U.S. Stocks Decline as Energy Shares Weigh",
+      "body": "U.S. stocks ended lower as energy shares weighed on the market, despite a rise in Oracle, according to Reuters. A separate Reuters report said stocks fell alongside energy shares while U.S. Treasury yields dipped. The session therefore combined weaker equity prices with lower Treasury yields, although the reports do not establish a direct cause for the yield decline. The move matters to businesses and markets because equity prices and Treasury yields are important measures of financial conditions and financing benchmarks. The reports also show that gains in an individual company did not prevent an overall decline. They provide a snapshot of trading rather than evidence of a broader economic trend.",
+      "uncertainty": "The reports do not establish what drove the decline in Treasury yields or whether the market moves will persist.",
+      "sources": [
+        {
+          "name": "Google News: Oracle jumps but US stocks close down as energy shares weigh",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5"
+        },
+        {
+          "name": "Google News: Stocks fall with energy shares, US Treasury yields dip - Reu",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "121912080892",
       "publishedAt": "2026-12-15T05:00:00Z",
