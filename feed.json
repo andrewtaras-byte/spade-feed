@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:42:43Z",
+  "generatedAt": "2026-12-17T02:23:09Z",
   "nasdaq": {
     "values": [
       25736.509765625,
@@ -33,7 +33,7 @@
       23106.4296875,
       23448.498046875
     ],
-    "caption": "The Nasdaq Composite rose 1.48%, supported by a rebound in chip shares, chip-export hopes and AI investment that lifted technology stocks."
+    "caption": "The Nasdaq Composite rose 1.48%, with headlines pointing to a rally in U.S. technology firms as the main supportive factor."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,33 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "d490e1f36090",
+      "publishedAt": "2026-12-17T02:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Rates",
+      "title": "Tech-Led Rebound Meets Signs of Credit Strain",
+      "body": "U.S. markets are sending mixed signals: stock futures rose after a technology-led rebound on Wall Street, while spreads on CCC-rated junk bonds were reported above a three-year high. The dollar also reached its highest level since last year’s “Liberation Day,” amid reports of expectations for higher U.S. rates and a hawkish Federal Reserve outlook. The divergence matters because technology gains can support equity sentiment, while wider spreads indicate greater perceived risk in lower-rated corporate debt. Reports also linked the strong dollar and Fed hawkishness to outflows from emerging-market bond funds, showing how U.S. monetary expectations can affect financing conditions beyond domestic markets. Together, these developments point to uneven risk appetite across asset classes.",
+      "uncertainty": "It is not yet clear whether the technology-led rebound will persist or whether elevated credit spreads and rate concerns will weigh more heavily on markets.",
+      "sources": [
+        {
+          "name": "Google News: U.S. stock futures upbeat after tech rebound boosts Wall St ",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHA1T0w0el9aMms0WDVPOHFTSWNzVlZmajdfLVVXUmVjZnlkS19tUUpZeU1hNDNCUmJwcC1SVHozb0VkUHNpUlM4UVJwZWh4c1ZVQVBmTnItTVJjazhhR3loSzdQbDR5U2xZcGJHTVBXR1pxbWNkZFdwTmdTQ3RhR0RWVDZkZXFCZ2kyS3VYa0gyUENVM3BjYkFGWGhUUlhuSHVLS3NhUTQyTGstV3pNTnYyYlg?oc=5"
+        },
+        {
+          "name": "Google News: Is the U.S. Stock Rally Just a Flash in the Pan? CCC-Rated J",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VMGJuUkxIOThOMEcydHJwU2UzZk1COHJBb1p3RFZqR3RRWmxydlMtMTZjRWFTRGJOX0NGUkFRdkptcy0xU1N4WmluZU9pRjFOSEdzd21pMlptVVVJMmdkWDJUV2dQSXBUZWV3SW5OOF9tX05FY3c?oc=5"
+        },
+        {
+          "name": "Google News: US Dollar Hits Highest Level Since Last Year's 'Liberation D",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ESHRLVjBlQ2ZSOFV1TlF4WlpqRmxnalVXaTZsLXFJcS1tY1NHVTFSdjc4M19HQWNhbVd1NWlRaVQ1NHVRSmZvSVYzWFVqeE5JbEhrZWhlOWpvb1d4Y3lrek1WRjRweXRHMHR1Q2ZB?oc=5"
+        },
+        {
+          "name": "Google News: Fed Hawkishness and a Strong Dollar Deal a Double Blow as Em",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRmpPclRYYnlXYWlWRmY4a0dPQ1hwb3RqQ2wyZER1aUpoSkxuelR1SG9sRjV3eG0zbDY0ZFJkZ255a1A0NkswMXZBSkVDczUxSFVfZGxTRFNleWg1MTJTQ19WZ3ZiUEdvN1VWaHN3QzcxZkhWWWc?oc=5"
+        }
+      ]
+    },
     {
       "id": "f3b4cf81b481",
       "publishedAt": "2026-12-16T21:00:00Z",
