@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:23:09Z",
+  "generatedAt": "2026-12-17T09:46:05Z",
   "nasdaq": {
     "values": [
       25736.509765625,
@@ -31,9 +31,9 @@
       23587.9609375,
       23308.75,
       23106.4296875,
-      23448.498046875
+      23448.5
     ],
-    "caption": "The Nasdaq Composite rose 1.48%, with headlines pointing to a rally in U.S. technology firms as the main supportive factor."
+    "caption": "The Nasdaq Composite rose 1.48% amid advancing global shares and gains in U.S. futures, with AI optimism ahead of Micron earnings also cited."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,91 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f259e3a414c8",
+      "publishedAt": "2026-12-17T09:00:00Z",
+      "section": "hourly",
+      "label": "Market Rebound",
+      "title": "U.S. Futures Rise as Technology Optimism Supports Stocks",
+      "body": "U.S. stock futures were higher after Wall Street recorded its strongest daily advance in weeks, according to reports. Enthusiasm about artificial intelligence was cited as a source of support, while investors awaited Micron’s earnings for further information on the chip sector. Global shares also advanced, suggesting the market rebound extended beyond U.S. trading. The move matters to businesses because financial-market sentiment can affect financing conditions and confidence, while technology companies’ results may influence expectations for investment in AI-related products and infrastructure. The reports did not provide the size of the futures gains or detailed forecasts for Micron’s results.",
+      "uncertainty": "It remains unclear whether the rebound will continue or how Micron’s results will affect market sentiment.",
+      "sources": [
+        {
+          "name": "Google News: Global shares advance and US futures gain after Wall Street ",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0JLdTY0QlJYTWlFWFVydVNWU2NGWDR2dWJUQ3AtQzYwYVh4WGlTZEJESDhOSHVlVUpDaUVPUmhXUnozWkhCSUhHczctd3hTU1B5a2VhN1BnemthTjlhVU1NdWctVS1ocjQ4MHNKT29LMGR5NWNYY053S0VfcmY3ZVBHNzBtSHdZVW96cTNMV2xWNnlScExibm50Q0xRLWlYZDEzbW4zdi1fZw?oc=5"
+        },
+        {
+          "name": "Google News: Dow Jones futures rise on AI optimism ahead of Micron earnin",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQenVCSHdNRkc4TnFneVVuVGJtMkVleDJlWE51c0kweVBZUGwzSENndFNoaUhiR0MwQV9uNkVBWGdDREl1dXNqdVgxOE1YUGwxQW42bHNRYmhweV8tV2x1UjBXTjNaM1d5bUVkUTYxVWxyS2dVaExnTWlrVU9DLV81MjZsQ0NFcXM5SHBUejMzaW5YNzI4NFJ6TEdaS2Iwdms0amFENXhwWFhsNnB6VkpHY0xoNGtVMzVNMVRLaGFZZ2NvVTF2eG5aamFZbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "025c2cda51a8",
+      "publishedAt": "2026-12-17T09:00:00Z",
+      "section": "ai",
+      "label": "AI Investment",
+      "title": "Corporate AI Adoption Raises Questions About Costs and Financing",
+      "body": "Corporate AI activity is increasingly being assessed not only as a productivity opportunity but also as a costly infrastructure and risk-management commitment. Recent reports point to varied adoption: Goldman Sachs is considering whether AI could reduce the need for junior bankers, Salesforce’s Data 360 adoption is being examined as a potential support for AI growth, and AWS has secured a supply arrangement for optical components used in AI systems. These developments illustrate how adoption may affect staffing, software demand and supply chains. At the same time, coverage describes investor concern about borrowing by Meta, Alphabet, Microsoft and Oracle to fund AI, while another report says banks are becoming more cautious about AI financing. The market significance is that spending expectations alone may not settle how companies are valued: investors are also weighing whether adoption can generate revenue and whether large infrastructure commitments can be financed sustainably. Separate coverage has also raised the prospect that companies will spend heavily on protecting themselves from AI-related risks, broadening the potential costs beyond computing capacity. The reports describe concerns and plans, not a confirmed broad reversal in corporate AI investment.",
+      "uncertainty": "It is not yet clear how quickly AI adoption will produce measurable revenue or productivity gains, or how financing and security costs will affect companies’ investment plans.",
+      "sources": [
+        {
+          "name": "Google News: AI investing is about more than productivity. Companies will",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPckdaUVFYTS12azNwcDVfV096bFlYRVVEVnR5SzdnbllXYzBRdGgyN0JqaDZrb2xnZ3JpV2pEVTBHQXozdHdGOGpxOVU2aUhNZGtUeUtfNEl3dnBSOUNLZ3o0UC04XzVRTHppcDhNWXVnSVY0Z2lRT2hWMVlNWTJLYTdOcXQ5djU4dGUxbHhJaV9EUHpXRFlXcG1OdVdpcFFHT0RCdHM5bmplVXE4Qnd4MFJfbFQyTzNGT0pfbjdELWxJR2pVUnBYc2N3M2dnR3Y0NWVRQi1rbXJneTg?oc=5"
+        },
+        {
+          "name": "Google News: NVDA, Memory Stocks Face Risk As Banks Grow Cautious of AI F",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNLUZXS0Q5b3M3U2FvUGxOOVNpcFdHZjB0WEI5dEp1cFFDMzhPZmJPRzY4UzNkTncwOFRReTdzWjl6VzJNamR5TWJTRUlzR09nNkdDOTJfMnVydXJ4eFJVNnYzVllYOGRsMFcxSjVnTzlmaFExMUh1blhya3piZXJiOHE3WVFYLTdHejZIdllqYXhybWRxOUh5RVZxVGtoVGJvNnA0bTYyallZOHJOUkJqeVRBUTJHazd1Qk1WTnZsanlmWlJqajdoZlpsS2k2SFNnZjVJZl83a0NLdHhvX2g4cHA5a1dVZm1FUEkzbFBVQTVLMmFXNEFrRF9CVFdNZ0JNWGo2dUc1akdPXzZibzlmX3l0aw?oc=5"
+        },
+        {
+          "name": "Google News: Will Data 360's Rising Adoption Strengthen Salesforce's AI G",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWTAxZjRmazBqWFhsdXBQbFdsamk4T1AxeVk2ZlZkSDNLcF9jaGpPZzg5VF9mamlEWFVZTkZwUzAzeUdSMDlBVVhVNWxSNGc0cnNjZWxuc1dTbl8walg3Zjc1ay1Qa2dTd3VLOERyLXhKV1BrOHRIdDItNHUwZ2oybi1Ia012TGx3VUptUUh6Y0pzZjVwOUhLdEx4RmtBQ1FyX0IzWmVzR3VpdlRCb2JZaG5kU1dGSU9Sa1AwMEpPbGdya1AzbVZkQlpXMFNPcW5EdlpKV0pjR2o2ZDZnMUlWaUpPaU9FZw?oc=5"
+        },
+        {
+          "name": "Google News: AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Micros",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5"
+        },
+        {
+          "name": "Google News: AI Competition Shifts From Spending to Revenue and Market Sh",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zMXdaZlZjMDQyc2xSOVNFS0JJNGRzSkdiem8wSFZjY29BNU5jNUVoUWRwOHhmZUFGcHQ4TnVCNlRJTjI1UHJ3dHBheHVqLVZGY2VOdDd3eXNCUQ?oc=5"
+        },
+        {
+          "name": "Google News: Goldman Sachs Eyes Fewer Junior Bankers: Can AI Fill the Gap",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGo0TUpMci1lVGZiNmtrOHloWmROUHF1eEVoajRiT09SSjdlY3FpcVplNHlrZWhUaUljcFZhZ0c2ZVdtV1hLcGVJZnFYZ1pIWUFNOHVDaDZzSlI2dE84NVotMVZDYzhacXF4TExGTjg1bmVhcXJvMmEzTlRzd2h0aHRLZWJSNG92amppbndiMUdJdlQ2RFRiZTBnWXJjSU0xNjV5eHpwOXlCRU1wNXFKUzNTcHhEdw?oc=5"
+        },
+        {
+          "name": "Google News: Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply Wit",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXQxZ0JHVXlDcnFwbWszNzFpXzFJb0lUTEZCRUducXBUVm4zdEc1TGttUG9FLVlwQ3FBUWZrb2liVTMzd21ncXVkLTFuU2pTdVk2eXdxTjlnRXI4RS1uZXRKd1Q2ZmtEU3AtVnJZbWtQSXYzdjF0U25DSHJtd20wT3BFX1JzU0J3MG1zMFBqQ211dnJjV3hRc2NpcTdsZW9JUzMtZkZpM043SG1idmZUZ3RYVWg5TmxGTHN0MjRXZzhMSHA5R0dnZG1wSXhuV1kyZEpjZ3JrNVpndGxCUFFHT1N3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e4af0d965759",
+      "publishedAt": "2026-12-17T09:00:00Z",
+      "section": "jpm",
+      "label": "Regulatory scrutiny",
+      "title": "JPMorgan Faces Renewed Scrutiny Over Debanking Allegations",
+      "body": "Coverage of a U.S. Justice Department report says five banks, including JPMorgan, were accused of denying services based on customers’ political or religious views. Separate reporting says a JPMorgan unit used “MAGA” and “America First” as client flags. The reports do not present a single conclusion: other coverage says officials signaled an end to debanking probes, while a prosecutor said no federal laws were broken. For banks and business customers, the dispute focuses attention on how financial institutions screen clients and explain account decisions. That scrutiny matters because account access and customer treatment can affect business relationships and public confidence in financial institutions. The reports describe allegations and official statements, rather than a final determination of JPMorgan’s conduct.",
+      "uncertainty": "It remains unclear whether the allegations will lead to further investigations, enforcement action or changes to JPMorgan’s account practices.",
+      "sources": [
+        {
+          "name": "Google News: DOJ Accuses Five US Banks of Political Bias After JPMorgan U",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXMyRjhXc0FVMmxfemZNYjJDdEgtZHRNMExMVDRDdmdoWVkwdzNtd09MZ0d1Ykx1WWlaYzJVck1TUExoZFAtSjlpRFZYWUY3LW5FQnRiTnd0bmd5Z09wZFlSS2hoWEs5M0FnOXRxLURXUEpzNEpxblUtUTNNZWxYc3Bn?oc=5"
+        },
+        {
+          "name": "Google News: DOJ report: Customers ‘debanked’ based on politics and relig",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vT01GOW10XzZHVFEzV2w3a0xzRVM3dUVMMWVVM1ZaYjREOWxjdEdPUlFxbHRTMm9ZeFhIWWhzS2ZPRGFKbzh1NGlqX2l3czRPUmpGUTBtYWJTaDUtNXpPRFpSN3h5TjhZSHB4VFFQVV8yekw5VUp6dVlR0gF_QVVfeXFMUDZEV295ZDJ1QktRWjR0bWk5Z21tRDFCUVlGWmNZTHJZRVg0eldVR3U1WjRCZzd1WkZNY3drMDZTM1ZfXzNETXZDcF81bzYyZWZEUGhDYzUtLUdGcmp6WW5GeHhPMXlxV3Zyc0VCajNxR19ESkhpcTh2UmpOQnhJYw?oc=5"
+        },
+        {
+          "name": "Google News: Trump Officials Signal End to Debanking Probes Into JPMorgan",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFVubHBqbE5RWDhtNTRPeVRjT1JUcTlqM19HS05fUnRhd0JUSmJNMXBERUxtQUhlTWJ5TUh5eEVXcTBITXpieF9rUjhQWFlEM3Mtak9tWG9kVkNFaDBFYkk5NU9EdkFkc0xlTnNtUHpTdEdKNm1ybU1jM3NieUFuRjZIbmtuRk1HSWxvQ05qYnBCOEd0cG0tX0M4ZHl5dlNkMEQ3QVZOOEJlM0ViZHdnSDZoU2NUZEdISC1zMlEyZjJUUQ?oc=5"
+        },
+        {
+          "name": "Google News: Pirro slams JPMorgan Chase, Capital One for debanking Trump ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUsxT2dRYzFMOG9SWTZZWXZUVFl5d0trOG1Xa2F3eU9SVUhOWld5cEdCNmpOVXlobXlNOFhPSFc1RVVvMzdfSFJVbDR2MndHNkowekh3VkpMRzNnNkpfSEowYU1CcWRkV2tLZ2s0eWNCekg1eFlybE5HQl91TnNXejlRNFpWY3dPb2VmeWhreXRUektqRVdHOdIBngFBVV95cUxPMV9YYVlwaC1nYWlrdFppVFdqWWVHc3lEdEIxblNJRERxTVVXRnJ1dENISDFSeTRlWmd4MUxDYXR0b0J5M0hEM2NNcWNaVHF5TUphMGp5WUtWdFk1SEpnTHdHckU5SHlKbDVnbm1aeVVjSEdlZ1ZMWUFWZ01pYU5aVzNHLTZQdWh1NmVZNVlIak1Wb3ZxczhLcEJDbGV0QQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "d490e1f36090",
       "publishedAt": "2026-12-17T02:00:00Z",
