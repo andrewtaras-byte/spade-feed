@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-17T09:46:05Z",
+  "generatedAt": "2026-12-17T16:32:40Z",
   "nasdaq": {
     "values": [
-      25736.509765625,
       24315.0,
       24579.4296875,
       25253.140625,
@@ -31,13 +30,13 @@
       23587.9609375,
       23308.75,
       23106.4296875,
-      23448.5
+      23448.5,
+      24267.91015625
     ],
-    "caption": "The Nasdaq Composite rose 1.48% amid advancing global shares and gains in U.S. futures, with AI optimism ahead of Micron earnings also cited."
+    "caption": "The Nasdaq Composite rose 3.49%, amid a rebound in chip and technology shares and improved risk appetite."
   },
   "jpm": {
     "values": [
-      352.1099853515625,
       337.3399963378906,
       334.489990234375,
       342.0799865722656,
@@ -66,13 +65,13 @@
       302.8999938964844,
       294.0899963378906,
       290.4100036621094,
-      292.010009765625
+      292.010009765625,
+      299.739990234375
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      555.7999877929688,
       535.9299926757812,
       530.6099853515625,
       545.1799926757812,
@@ -101,11 +100,35 @@
       439.9100036621094,
       428.19000244140625,
       422.2799987792969,
-      422.2900085449219
+      422.2900085449219,
+      440.46990966796875
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f581b26ba2dd",
+      "publishedAt": "2026-12-17T16:00:00Z",
+      "section": "msft",
+      "label": "Cloud outage",
+      "title": "Microsoft Links Azure Storage Outage to Its Own Security Scan",
+      "body": "Microsoft said its own security scan triggered an Azure storage outage, turning an internal process into a disruption for cloud customers. Reports described Azure systems stumbling across six continents, while a report on India said IndiGo’s check-in systems were restored after the outage and 287 flights were cancelled. The episode matters to businesses because cloud services support operational systems, and a failure at a major provider can interrupt customer-facing activity beyond the technology sector. For Microsoft, it places service reliability and the controls around security scans in focus alongside Azure’s role as a core business service. Such incidents can make continuity planning and provider risk relevant to organizations that depend on cloud infrastructure.",
+      "uncertainty": "It remains unclear how many Azure customers were affected and what technical mechanism linked the scan to the outage.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft says its own security scan set off Sunday’s Azure ",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXM2RVl0RnFwUzhHaXBhMXB6OFMwaEZDYUE1Y1FvdHB5WnVWUk1iaDhNZDlZQ3FnVlg3NnRjMUMyMDMyTlFfNWQ5N0xxRllfSFVMTHV1SERuTGVZNVlkYXlUak0yQkpXSy1NZzZIU1loUVJuTklpN0FES2w3bGFWcW04OUFTU0hEQW5tQUpiMzlsMERWM0hUN29heGFBeFZaRVhwU044RQ?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft’s Azure cloud stumbled across six continents overn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDY2TnpFYnJZMks2M0ZTaGhwcUtwdXU2Q3lMVEpYU0Qxb3lNWGJRQzhRUzAxTTVCQncxVUcyWHNSZHo4RmhlU1h5RkZxaGdtTloxbFpCMXpRTVZtdl83ZnBJMlZTNUc5UVFaaTk5aFhVaVJGSkNxbFYyOEpzdFVRM0FTdE13UkFsQmpoTFFIQTNWSFFyWmFJSnhB?oc=5"
+        },
+        {
+          "name": "Google News: IndiGo check-in systems restored after global Microsoft Azur",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObFA5dDRXVFNkRVFwOVlYcFRpOVVSclEzZjNYZEFpWnhEcEJGczJjd3dNM29XXzhrZndnblN0LXJmU2pTcFU5WFY1QkNvUjZtSUVrMndLZmNNdkdlcFUycHhhcGpkVDliVWY1d0RzRUtUX1FyUHNPXzVmWUhwdHBYcjhKTUU5T2N5MEx0R3hqZzl5U0c1Z0cwalk3OU5OdmhOZHZwcjRHTFBZTnctMXZFZ2tNMmhGM1FfNWYwUlRB?oc=5"
+        }
+      ]
+    },
     {
       "id": "f259e3a414c8",
       "publishedAt": "2026-12-17T09:00:00Z",
