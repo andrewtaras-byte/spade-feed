@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:32:40Z",
+  "generatedAt": "2026-12-17T21:12:28Z",
   "nasdaq": {
     "values": [
       24315.0,
@@ -31,9 +31,9 @@
       23308.75,
       23106.4296875,
       23448.5,
-      24267.91015625
+      24420.17578125
     ],
-    "caption": "The Nasdaq Composite rose 3.49%, amid a rebound in chip and technology shares and improved risk appetite."
+    "caption": "The Nasdaq Composite rose 4.14% as AI stocks rebounded and Nvidia led a chip rally, with its shares jumping nearly 12% on a cloud-business-model report."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       294.0899963378906,
       290.4100036621094,
       292.010009765625,
-      299.739990234375
+      300.8699951171875
     ],
     "caption": ""
   },
@@ -101,7 +101,7 @@
       428.19000244140625,
       422.2799987792969,
       422.2900085449219,
-      440.46990966796875
+      439.20001220703125
     ],
     "caption": ""
   },
