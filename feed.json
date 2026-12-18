@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:52:42Z",
+  "generatedAt": "2026-12-18T22:46:12Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -31,9 +31,9 @@
       23106.4296875,
       23448.5,
       24420.1796875,
-      24788.294921875
+      24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.51%, with AI-stock gains featured alongside headlines on inflation, interest rates and recession concerns."
+    "caption": "The Nasdaq Composite rose 1.92%, as technology shares and a continuing chip rebound accompanied broader stock gains, while Micron’s outlook cooled AI fervor."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       290.4100036621094,
       292.010009765625,
       300.8999938964844,
-      305.1597900390625
+      304.2300109863281
     ],
     "caption": ""
   },
@@ -101,11 +101,38 @@
       422.2799987792969,
       422.2900085449219,
       439.20001220703125,
-      449.3299865722656
+      452.1499938964844
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "a33a4d464957",
+      "publishedAt": "2026-12-18T22:00:00Z",
+      "section": "hourly",
+      "label": "Equity markets",
+      "title": "U.S. Stocks Extend Gains as Micron Outlook Checks Chip Rally",
+      "body": "U.S. stocks rose for a third consecutive day, and the week’s market wrap showed a 3.22% gain as technology and consumer cyclical shares advanced. The chip rally, however, lost momentum after Micron’s outlook cooled enthusiasm for artificial-intelligence-related stocks; U.S. stock futures also slipped. The mixed signals matter because investor confidence in technology shares has helped drive recent gains, while company outlooks can temper expectations for the sector. With inflation data set to headline the coming holiday-shortened week, market attention is also turning to economic readings that may influence views on interest rates and the durability of the advance.",
+      "uncertainty": "It is not yet known how upcoming inflation data or company outlooks will affect the market’s recent gains.",
+      "sources": [
+        {
+          "name": "Google News: Stocks rise for third day but Micron stalls chip rally - Reu",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Futures Slip as Micron’s Outlook Cools AI Fervor - ",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5"
+        },
+        {
+          "name": "Google News: Weekly Markets Wrap: Stocks Gain 3.22% as Technology and Con",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWxpZExYNXMwTVYyZG1qdTBIMFM1OTNYeEZzM1FfR05qRG1UUDBGZlZIS2VER0JIaTA3eElibjlMQ0hKdmNqazFNaUd0QWxwZ0FTUWs0ME0xdEo3cUh1ZjYyaHF2c19aeFd2bEFIN0otUEMxaFJJY2xtNVp6OWNtaDdDN0xXY0w3TG5LVnBteUw5STJvZy1TdWc3TDlwekVRd3hiWG9zcU5PUQ?oc=5"
+        },
+        {
+          "name": "Google News: Wall St Week Ahead Inflation data headlines holiday-shortene",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
+        }
+      ]
+    },
     {
       "id": "0ed09678bca6",
       "publishedAt": "2026-12-18T18:00:00Z",
