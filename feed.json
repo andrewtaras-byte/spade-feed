@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-18T13:50:41Z",
+  "generatedAt": "2026-12-18T18:52:42Z",
   "nasdaq": {
     "values": [
-      24315.0,
       24579.4296875,
       25253.140625,
       25065.869140625,
@@ -31,13 +30,13 @@
       23308.75,
       23106.4296875,
       23448.5,
-      24420.1796875
+      24420.1796875,
+      24788.294921875
     ],
-    "caption": "The Nasdaq Composite rose 4.14%; listed headlines raise Fed rate concerns and highlight Nvidia’s valuation, but do not identify a clear driver."
+    "caption": "The Nasdaq Composite rose 1.51%, with AI-stock gains featured alongside headlines on inflation, interest rates and recession concerns."
   },
   "jpm": {
     "values": [
-      337.3399963378906,
       334.489990234375,
       342.0799865722656,
       342.07000732421875,
@@ -66,13 +65,13 @@
       294.0899963378906,
       290.4100036621094,
       292.010009765625,
-      300.8999938964844
+      300.8999938964844,
+      305.1597900390625
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      535.9299926757812,
       530.6099853515625,
       545.1799926757812,
       533.1599731445312,
@@ -101,11 +100,39 @@
       428.19000244140625,
       422.2799987792969,
       422.2900085449219,
-      439.20001220703125
+      439.20001220703125,
+      449.3299865722656
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "0ed09678bca6",
+      "publishedAt": "2026-12-18T18:00:00Z",
+      "section": "hourly",
+      "label": "Federal Reserve Policy",
+      "title": "Rate Outlook Keeps Pressure on U.S. Markets",
+      "body": "Federal Reserve officials’ remarks put the interest-rate outlook back at the center of U.S. market attention. A New York Fed president said rates may need to rise further to keep the economy balanced, while Fed President John Williams said demand-driven inflation calls for tighter monetary policy. The comments matter because higher rates can increase financing costs for businesses and affect the prices investors are willing to pay for stocks. Market reports were mixed: one said U.S. stocks fell amid technology concerns and the Fed outlook, while another reported stocks rising toward a third consecutive weekly gain. Together, the reports show markets weighing policy signals alongside other factors.",
+      "uncertainty": "It remains unclear whether inflation pressures will persist enough to prompt further rate increases or how markets will respond to the Fed’s next decisions.",
+      "sources": [
+        {
+          "name": "Google News: NY Fed president says rates likely must rise higher to keep ",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcXdKNWphekRKbVc0alF0WnpWRnM4OGRxWHdJRlVtUk80WTJVekE2RC1KSGtuWWx1TVltUjEtM2ZibGJteTZfQUNWYURjaGwzMFRjTFF4aDdBWmpRd3hYb3pCLS01QnA5cGFlQzB0eXlEZ3lJUXJqNWgwc2IxbmV5d1g2bF8wYUdNLWZDUGR3TVNnQ2c?oc=5"
+        },
+        {
+          "name": "Google News: Fed's Williams says demand-driven inflation calls for tighte",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5"
+        },
+        {
+          "name": "Google News: U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5"
+        },
+        {
+          "name": "Google News: US stocks rise toward the finish of their first winning week",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVHljNlR2ckxLMWZFYW4xV0l1UHppMEdvRGgwRUNIRjdhaUFWQ3JodWE1NmpEMDBORUg0OHhidjNuc0FyOUdGQklQRTV5ZTRFb09iT3RmVjNrZ0ppYTRRcEl6VUhPc08xQi1IUk44UFpFTkxOTTNMb0ZpNDNTN19RUDMtNzlNQkVoTGVIMG4wMnNrXzBRWHh5c2lXWEJrYzU1bUN2YlluTVU5bEk?oc=5"
+        }
+      ]
+    },
     {
       "id": "30a3536ec527",
       "publishedAt": "2026-12-18T13:00:00Z",
