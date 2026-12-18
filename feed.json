@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:12:28Z",
+  "generatedAt": "2026-12-18T00:33:02Z",
   "nasdaq": {
     "values": [
       24315.0,
@@ -33,7 +33,7 @@
       23448.5,
       24420.17578125
     ],
-    "caption": "The Nasdaq Composite rose 4.14% as AI stocks rebounded and Nvidia led a chip rally, with its shares jumping nearly 12% on a cloud-business-model report."
+    "caption": "The Nasdaq Composite is up 4.14%, with headlines highlighting Nvidia’s nearly 12% surge alongside the index’s rise of more than 4% to reclaim 24,000."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       294.0899963378906,
       290.4100036621094,
       292.010009765625,
-      300.8699951171875
+      300.8999938964844
     ],
     "caption": ""
   },
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "23ac8e4a6e6b",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "section": "hourly",
+      "label": "Market Rally",
+      "title": "AI-Linked Shares Lead a Sharp U.S. Equity Advance",
+      "body": "U.S. markets saw a sharp equity rally: the Nasdaq rose more than 4% and reclaimed 24,000, the Dow gained over 1,000 points, and Nvidia advanced nearly 12% in a day. Reuters attributed the Nasdaq move to a rebound in AI-linked shares. The gains matter because they put technology-sector sentiment at the center of the market’s direction. Meanwhile, a separate report said the U.S. Treasury bought back $25 billion in debt as 10-year yields approached 5%. Higher yields can increase borrowing costs for businesses and households, creating a contrast between stronger share prices and tighter financing conditions.",
+      "uncertainty": "It remains unclear whether the technology-led rally will continue, and the supplied reports do not explain what is driving the rise in Treasury yields.",
+      "sources": [
+        {
+          "name": "Google News: Nasdaq rises 4% as AI-linked shares rally, euro up after ECB",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
+        },
+        {
+          "name": "Google News: Nvidia Surges Nearly 12% in a Single Day; Nasdaq Jumps Over ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XQTlRLVRyZzAzN29QMWFtM3p5a1JGVzZHRkpQY25kaC1JaGlIT21jZ1VTU1lXYTZtUlFvN0pJYnRvZUw4a09HdExIZ0xrM2NRa3Z4Z2tlbVZUQWV4Q09IOEtQd1JPQnZEdFdPVlVyNlRsZVQ1cHc?oc=5"
+        },
+        {
+          "name": "Google News: US Treasury Buys Back $25 Billion in Debt as 10-Year Treasur",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONG9jUTE5c1YzTWI1c3AzWVM1QzFIVVNrQW5na2ZHamZuZGhTaVU2aEUzQWkycE1IQkxiUEZILTQyem91dUVfSWJnOFZySHhxY0dab3JtdkZ0a2lEMkxRaGpjalRFMHBzcFdQRmxBQ1hYeTEtNWRoZ2Fkbk9KREVfSE04NFJTUzhvSkFNUEJkckZBTjFNYjYxNDNkbld3d0NnMDloamhyV2xKQQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "f581b26ba2dd",
       "publishedAt": "2026-12-17T16:00:00Z",
