@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:33:48Z",
+  "generatedAt": "2026-12-18T13:50:41Z",
   "nasdaq": {
     "values": [
       24315.0,
@@ -33,7 +33,7 @@
       23448.5,
       24420.1796875
     ],
-    "caption": "The Nasdaq Composite rose 4.14%, but the listed headlines do not identify a clear Nasdaq-specific factor behind the move."
+    "caption": "The Nasdaq Composite rose 4.14%; listed headlines raise Fed rate concerns and highlight Nvidia’s valuation, but do not identify a clear driver."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "30a3536ec527",
+      "publishedAt": "2026-12-18T13:00:00Z",
+      "section": "hourly",
+      "label": "Technology Markets",
+      "title": "Micron Outlook Weighs on Technology Shares as AI Concerns Persist",
+      "body": "Technology shares weakened as investors reacted to Micron’s outlook, which underwhelmed despite an earnings beat and revenue surge. The response underscores the importance of forward expectations: strong reported results did not prevent selling when the company’s outlook failed to sustain enthusiasm for the AI trade. Broader stocks were mixed as concerns about AI persisted, while the euro and yen strengthened amid developments involving the European Central Bank and Bank of Japan, Reuters reported. For U.S. markets and businesses, the moves show how sentiment about semiconductor prospects can affect technology shares, while overseas monetary developments can influence currency markets alongside equity trading.",
+      "uncertainty": "It remains unclear whether concerns about Micron’s outlook will spread beyond chip shares or persist in subsequent trading.",
+      "sources": [
+        {
+          "name": "Google News: Tech stocks dip as Micron outlook underwhelms, denting AI tr",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcDMyWkdiTHdNLVBYY1A4YlFGbV8wZVdTUV9FRGkxWG9HZGdrX3Z3SjU2YzBVOFZaTVJsTFpXWTQtaFdiX2dJUlJQZS02dkU2MVRzc2N1MXkzX3htSTNERHdoN3F1V0wtdmRzczZBXzhHVGFTazFZM2xkcnpXbTJxZFAtOTVYS0hLLTV5REhsT2ZFSmRKZXhHdFIyVnV0d1JiS2tkcjNPd3VtM0FPaC1MZy1R?oc=5"
+        },
+        {
+          "name": "Google News: Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5"
+        },
+        {
+          "name": "Google News: Micron Stock Price Falls 7% as Investors Look Past Earnings ",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3BwRE1JeldXN3lrbUlRb1FRTHBKUXROYmluMzdLUXduc1pSVmYtMi1HLWRsdXhMd0JTaGFWOTNFS3dkUzFkVjNmcGo1UW5GbG92czZrTDB0Zng2UXA3VWRpU3pTWFRkRkJ1YjBrbi1hVFZ6SnJOb0hFVjhPZy0xcFJmVlZzRmRfVVhUaVpTSUdNd1EtdUZnak4yVXIzYUl5eTQ2M21HcDdPbk03T19RYmRXNTVLV2o4U1E?oc=5"
+        }
+      ]
+    },
     {
       "id": "52972dcc1de4",
       "publishedAt": "2026-12-18T06:00:00Z",
