@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:33:02Z",
+  "generatedAt": "2026-12-18T06:33:48Z",
   "nasdaq": {
     "values": [
       24315.0,
@@ -31,9 +31,9 @@
       23308.75,
       23106.4296875,
       23448.5,
-      24420.17578125
+      24420.1796875
     ],
-    "caption": "The Nasdaq Composite is up 4.14%, with headlines highlighting Nvidia’s nearly 12% surge alongside the index’s rise of more than 4% to reclaim 24,000."
+    "caption": "The Nasdaq Composite rose 4.14%, but the listed headlines do not identify a clear Nasdaq-specific factor behind the move."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,90 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "52972dcc1de4",
+      "publishedAt": "2026-12-18T06:00:00Z",
+      "section": "hourly",
+      "label": "Equity Markets",
+      "title": "AI-Led Rally Lifts U.S. Stocks as Mortgage Rates Ease",
+      "body": "U.S. equities surged, with the S&P 500 rising 3.2% and the Dow advancing more than 1,000 points as continuing gains in AI shares supported a technology-led rebound. Nvidia rose nearly 12%, according to a separate report. The moves show how strongly AI-linked companies are influencing broad market performance. Meanwhile, the average U.S. 30-year mortgage rate eased to 7.15%, its lowest level since mid-November, a change relevant to home-financing costs. Together, the reports indicate strong equity momentum alongside some easing in a key consumer borrowing rate, although they do not establish a broader change in economic conditions.",
+      "uncertainty": "It is not yet known whether the AI-led stock gains will continue or mortgage rates will keep easing.",
+      "sources": [
+        {
+          "name": "Google News: S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQk1sQmh3ajFMUmd4dW5uQlJoZkNpT2dQS1RzM3V3RlBnZUh3LXBYRV9LZ3JRNHN1ZFlkQlc5MUstdzRWMjg2VXBHeS12NGF6UWw1czBlZF9hWmg5YThnRkRGS2hhLVF5Q3hmWVMzZ3BYZW0wRjRkZngyYk5TaHdRWGF4NHR3QWVINGpRcnE5NnAwdnF6SzgzeXF5N1VZMnVwUWYwSl9xalBiWjVBeHJQRGZybEs3Q29hWDFhVlJpOGJYLXBMUUltZUtwLUVmVE96VF9iS1ZUZDJKU3NCbFI5WmtyMk9JX3diY29VcUtSTnFjXzBvRDA1S2hReGRNS1hsN0lR?oc=5"
+        },
+        {
+          "name": "Google News: Jensen Huang’s $10.4 billion windfall: Nvidia soars nearly 1",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX2ZkTkxicEhpVUVVZ21uWW9XNFR2aXI1d0dYRG84VzZCNkFuOG8yYlFqZXJwTXd3LTljZHVwMFVuSER0ekU2TDhFRVZjN1BVcVFwYjNZblVJMUZmQmN3bTJ4S05WVEd3UGVEQzhwd3hTYXRNdU52NTZlVklSc1M4c2MyZGdhWXJMZURneHFOY0dPOTRGSFNDUTg0ZG5ZZmRmR3pqQmVHOGZrU0hXMEdnNE5PMjllb21nYVJCaXRnUkVyMG51RjZ0clhRWjA0OTJMb0E2RTZLT1UteDZSZmfSAeQBQVVfeXFMUDhUYTVhUVJKUGVXbzZ1QUd4VDJlYzlnNWdDWGNHVDhkZ09Ucjg1T0VtamRVRlJYWkwtaC1uNEhreXBwT19sTEU3UkxmU2lNdXdKbm1ZbkxuUXhnS3FmblEtbWxRRlp5SFBUYUsxRnRpcGxWQzZPVVNpX2N2WUVvTXcyNkZsVGxjaWwxaFpIaVdtZzV6cmlUWkVPTFFlLUE0aHhDN2ZlN25mS3VYdms2aWJkUnFrSG1Pd1FNZGZkRjBtOFd5ZFY3ZzFRY0ZTM29lRW95MWZYSFJMZWs0UHpKQVJOZGQy?oc=5"
+        },
+        {
+          "name": "Google News: The average US 30-year mortgage rate eased to 7.15%, the low",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZThsaVF0V0NRNmVtREtaMUxSZk5YZjk4SXdGUmViWW9zY1hJdG1KX0hrRXNFWFFqZlhfRmFaalc2T1RORzdVMnFrWm03bkR0NmhWczFmajd5QklHOXNQclFoc0pXOEdUWnpNSTVzcGhRUnpJUXVXaFdwc1NVODJYRHlLdG5BQ1BwSlBEbnFzNnZFaENVbTE3QXk1NElXN3lCYjNxdVhVSE8ydVcwZlA0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d91efa21039c",
+      "publishedAt": "2026-12-18T06:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption",
+      "title": "AI Adoption and Investment Shape Company and Market Developments",
+      "body": "Recent reports point to a broad pattern in AI investment and adoption. Databricks’ valuation was reported to have risen 24% to $236 billion as investors increased bets on enterprise AI. Separately, a report on FactSet’s Q1 2027 earnings call said AI revenue represented a double-digit share and MCP calls had surged to 6 million; another report said FactSet’s Q1 revenue increased 5.9% year over year and beat estimates. At Alphabet, a report said shares rebounded as the Gemini launch offset concerns about a slowdown in AI spending. Together, these developments put commercial use, investment scale and investor expectations in focus. FactSet’s reported AI revenue share and call activity offer indicators of business use, while Databricks’ valuation and Alphabet’s share-price response show how closely markets are watching enterprise demand and returns from AI initiatives. However, the reports do not establish whether this adoption will produce durable earnings growth or justify ongoing spending.",
+      "uncertainty": "It remains unclear whether reported AI adoption and investor interest will translate into sustained revenue growth and returns on company spending.",
+      "sources": [
+        {
+          "name": "Google News: Databricks Valuation Jumps 24% to $236bn as Investors Increa",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd1N0VGNhUkpTN2JSV3VueEtJX0g3N09GTlM3Rmw1LVNCNnE4Mm51T1dvTjBYcEZZR0pZejJZSWwzY3BSdW1GSklHMXlubUNZS25RN1FBRnBEXzRhNHNLeksyUktkeG5yZ294TGZ1aGI0cGFwRlpIVV9kYnJvVW12M0pONXUwdEFMc1dkM1Bha2tvX1hLdTJPZEtyY2d3T09HblJrY0lTUWpSb0U?oc=5"
+        },
+        {
+          "name": "Google News: Alphabet stock rebounds as Gemini launch offsets concerns ov",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemMyMFJib1hmckZDUXlFb0lmQUM2dzJySUpETWg1akJDekV3eFFDYkFQT0lvMUY2ZEx2ZTQzTlJ6TVFsTTdPOEdQVVI0V29UaHd3bUlfVE16VFZ5ZG8yWEZkRGw5VHZZTzRpNWpkckZhN2tzQlNTRkw0TWNlQUQxdkFWX2FBSFFKUW9iMld5VmFmSGVJU2t6VW5SZlZRYVVuZnRKcm9fb0lZVURuV0hIa29JdTcyT3pkbFB3?oc=5"
+        },
+        {
+          "name": "Google News: [FactSet Research Systems Q1 2027 Earnings Call] FactSet bea",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sYnNwY0lwNGJGcFNRU00xX0w2MVU2Mm1PekR4ZjNIYlk2WDRFSzlHVTFob3BGams4UlMxZTVONUJmaURERkhPWnRWcFE4dFl2d3pySzlsbGpMYzRz?oc=5"
+        },
+        {
+          "name": "Google News: FactSet's Q1 Earnings Beat Estimates, Revenues Increase 5.9%",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTdMM05ac0VHMUo4ekNsM0UzaXJYX1NZX21wUDFnc01mNkNKR3pSVHFxYzY3UEJCLUJWWFgtUF80N0hfRS00dW5jbUNsdzVsQ1ptNU5ONENIY1lZc3NfNUlnTGYwOE50QV94U3ZvZ1lzcl9LSVNWRFBzX09KLXNsZ0MzWlEzVWtESVpfUlZ4Sks4cTVZUzd2WGpHSE1VNFRnZlVJZUY4c2hRR1k5QjdkZEhqUHFJSHZ5bEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dac553928958",
+      "publishedAt": "2026-12-18T06:00:00Z",
+      "section": "jpm",
+      "label": "Project Financing",
+      "title": "JPMorgan to Help Finance Japan-Backed U.S. Chip Project",
+      "body": "JPMorgan Chase and Bank of America are set to help finance a $21 billion, Japan-backed chip project in the United States, Reuters reported. The $21 billion figure describes the project, not either bank’s individual commitment. Their reported role places two major banks among the financial institutions supporting a large semiconductor investment. For markets and businesses, the arrangement is notable because financing can connect large industrial projects with sources of capital, while the project’s scale points to substantial funding needs. The report does not provide details about the project’s site, participants, financing instruments or schedule, so the extent and timing of the banks’ involvement remain unclear. The announcement signals a financing role for JPMorgan, but does not establish how much capital it will provide or when funds may be deployed.",
+      "uncertainty": "The available report does not identify the banks’ individual financing commitments, the financing structure or the project’s schedule.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan, BofA to help finance $21 billion Japan-backed US c",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDhFY2R0bV9xbXNybHFNLU5jcXNXcUhXcGVOcGExRG9NYnlVVDJyVzNZU3Z3LVZHdlhkdGdLYnZkX0JfSWJ1amlqREotaXB6ZlA1SHFFWGxrMTZkSDg1akJhc2dsYnNGS0ZOa3A4MWpzNWxiT05XRG1IbVRTdGlFb3RBMl94MmN3TXVmcUVzb0dfRjBsc09UUW1YbGpGb0tnUVhXRnBraVBldndub21vYkE1WVZJV05vMkNv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bb54fe7586af",
+      "publishedAt": "2026-12-18T06:00:00Z",
+      "section": "msft",
+      "label": "Copilot adoption",
+      "title": "Microsoft Copilot Subscriber Growth Reportedly Slowed",
+      "body": "Microsoft 365 Copilot’s paid subscriber growth slowed sharply in the September quarter, according to a report by The Information cited by Reuters. Microsoft also omitted a Copilot seat count from its October earnings update, according to coverage of the disclosure. The developments leave the scale and pace of paid adoption less clear from public reporting. That matters to markets because seat growth is one indicator businesses use to assess demand for Microsoft’s AI software and evaluate its commercial traction relative to the resources being committed to AI. For corporate buyers, slower growth may also raise questions about employee uptake and the evidence available to support deployment decisions. The reports do not establish why growth slowed or whether the pattern continued beyond the quarter.",
+      "uncertainty": "It remains unclear how many paid Copilot seats Microsoft had and whether the reported slowdown continued after the September quarter.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft 365 Copilot quarterly subscriber growth slows shar",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3N6NUJ6X3I5eVEzbTVDUTYxY2JKN01GaXpoRVJNNXE3TEg0T0RMWWJkQWRpQURtVEQwQTExcVNwTFNXNGZTd1lfUkdPYnREN1VaM1dkVDh1M0R2SWNacjBhUkZYU3VWSlZWcE1NOG03SV9ZUTlsMklsdFVuUWlQTEtqR1hGdFhtc3NlSEUzbm4yb3o5TXRMOW05Tjg0NjhwcmMxZHZIQTVlVzlzaVhRcVlmNGtlRk5zekpEeA?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft Skipped Copilot Seat Count in October Earnings - T",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZGlISFFIelpTY2pWSXVoZ1ROU3pWcE9NMmpva1NmbUVtb2hiQXBVa29PVUF3UjZVaHlmYVJYcE9DbXNZVGE3OWNQMGNRNERNX2NyUlNOb0RTcXE2WmozZjNEeDlzOFBORGFyRjFFNDRyUW9nQldwMkM4d25NY0E4NE11UG5YcjNpelY0a3NrM19oVU85?oc=5"
+        }
+      ]
+    },
     {
       "id": "23ac8e4a6e6b",
       "publishedAt": "2026-12-18T00:00:00Z",
