@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:46:12Z",
+  "generatedAt": "2026-12-19T02:07:40Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,10 +33,11 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92%, as technology shares and a continuing chip rebound accompanied broader stock gains, while Micron’s outlook cooled AI fervor."
+    "caption": "The Nasdaq Composite is up 1.92%, amid a reported jump in Anthropic shares and headlines citing an AI leadership shift and tighter Federal Reserve policy."
   },
   "jpm": {
     "values": [
+      337.3399963378906,
       334.489990234375,
       342.0799865722656,
       342.07000732421875,
@@ -65,13 +66,13 @@
       294.0899963378906,
       290.4100036621094,
       292.010009765625,
-      300.8999938964844,
-      304.2300109863281
+      300.8999938964844
     ],
     "caption": ""
   },
   "msft": {
     "values": [
+      535.9299926757812,
       530.6099853515625,
       545.1799926757812,
       533.1599731445312,
@@ -100,12 +101,46 @@
       428.19000244140625,
       422.2799987792969,
       422.2900085449219,
-      439.20001220703125,
-      452.1499938964844
+      439.20001220703125
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "46788ffc4230",
+      "publishedAt": "2026-12-19T02:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Sentiment",
+      "title": "U.S. Stocks Advance as Consumer Sentiment Improves Modestly",
+      "body": "U.S. markets ended the week with a three-session advance, with stocks gaining more than 1% on Friday as December consumer sentiment rose to 56.4. The improvement was limited in outlook terms: only 8% of consumers said they expected the economy to brighten, while inflation concerns remained. Reports also linked support for equities to a rebound in the AI trade, although Micron weighed on chip shares. Treasury prices fell as stocks rose, while the dollar recorded an eighth consecutive weekly gain. The mixed signals matter because consumers remain cautious even as equities recover, giving investors and businesses contrasting indications about confidence and financial-market performance.",
+      "uncertainty": "It is not yet known whether the improvement in sentiment will persist or whether the equity rebound will extend beyond the AI trade.",
+      "sources": [
+        {
+          "name": "Google News: US consumer sentiment improves in December, but inflation co",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGtvT2RfNFJWM1UzVERFdzdxZlVfZDMyMWdGbGRNUjZKSm1NZ3BibTRiNzF2ZXd4R1VDLUJxMWZYVUR6M0Zrc1dtU2g2ZHpvUF9pWEowdjh6X1pZSXFwdkVIUU1IazFCZXpmT0c4dFlOcXVJc1E4ZlVEUjZEcFhmOV8xY0lha2xUZEZoN3ZKSk5jX3VnZVRkYldPcHF0aGtzN3RZT19xMXJoZ1ZfLVpMVG13?oc=5"
+        },
+        {
+          "name": "Google News: US Consumer Sentiment Climbs to 56.4 in December, But Only 8",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GaEdjR04xYXY3Qng4NUhxOGFYMlBscjBSVlg2enVDUHcwTC1XcmExTEpnNlNXVlJNMTFWREk0dzh1R09vb0dfM3lSUVRfUEotWXJjRTkzVzdyU3dfaFE3M0luMTU4b0ZvU1B6NTdQTlNpcVdrWGc?oc=5"
+        },
+        {
+          "name": "Google News: US stocks gain over 1% as December consumer sentiment rises ",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXMxQmV2bzNrSGtvS3liRDZjbDBJcjR0cGhQajBqWEd2bEo5MTFLNllVN2RoUVBJbGJCek5mWjhkVVNXUU5YMXhweHpiX1FkZXRxWlBtalc5YXozU2J5SUFlZ3NINnpKMEpXNE5DSzVlMVNhTGZRRFdtNUhsazFUR3Jfd2txQk03RE93aWtMbFlqN0dSaVVkSnozME1TaXQxamlwdnVIT0pWMHIzc0E?oc=5"
+        },
+        {
+          "name": "Google News: US stocks close higher for third day but Micron weighs on ch",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWEtdlpGclBkSmJ0Uk84ZFhsVXhUbjBIdXFaS25OQnpseVlEMnRodDBOSnlaZGFpN0I0WXFLYm4wUHNWTkwtUjduTVhUQXhUX3RZTGtQZk5vOElNenJ3eEhLWHl5dGtiLWotSERsdmNLRmJZNzNfTUtWYzBUWk1Fci01RkZjN2lCWHlZUTBOb0N6SmpmMXg3TXU4VjRuYTQxQnFLa1cxRHh2dDNjODZHZktzU3pzVEtPLWNqejFoOEx3TWlCVVYtTmlhWVlWYTVx?oc=5"
+        },
+        {
+          "name": "Google News: Treasuries Slide as AI Rebound Lifts Stocks; Dollar Rises fo",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Oejc5ZldudFd4NGJEUUp1TGhKZjlJR0dKYmZCdjNKZkRWc19FbHhXMzlCYTVNNGhhdVl1OTBzc2pXc2hraVQwNUpqdG1OREtSTjl2UjExTG5lRzhvS1hsWkhkVE1wdnoycVpRZkprSVZYTEhOeXc?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Indices End Week Higher Amid Rebound In AI Trade— A",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOThLenQ2RWdkNzZfUm1KVWJoRjhwYVpETzN2NUJZYWtmanBwUkcyN09OREtyb1JuNVk4RDNVTVpYckRRU1FWeHlCWlhKaC11N2Z0RzJjdFlvZnFGUVJidkhFdHpPQ2ItdlNTVENJVXByRUlLZ2p0SmxOYkdGb29WV0t2RzhEaUJJVUhOUWh4b05HcXgz?oc=5"
+        }
+      ]
+    },
     {
       "id": "a33a4d464957",
       "publishedAt": "2026-12-18T22:00:00Z",
