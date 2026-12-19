@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:52:28Z",
+  "generatedAt": "2026-12-19T14:08:27Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92%, while headlines cited upcoming inflation data, hopes for a Santa rally, and concerns about AI profitability and chip-sector spending."
+    "caption": "The Nasdaq Composite gained 1.92%, amid headlines on AI-trade optimism and Anthropic’s 12% surge ahead of Nasdaq-100 inclusion, while inflation and rate concerns also featured."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,37 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "a32d3e6ea01a",
+      "publishedAt": "2026-12-19T14:00:00Z",
+      "section": "hourly",
+      "label": "Economic and Market Drivers",
+      "title": "Inflation, Rate Expectations and AI Deals Shape U.S. Market Focus",
+      "body": "Recent coverage points to inflation, consumer confidence and the Federal Reserve’s rate outlook as key concerns for the U.S. economy. One report says a Fed official signaled the possibility of further rate increases in 2027, while another identifies inflation and consumer views of the economy as major areas of focus. Borrowing costs remain relevant to households: the average 30-year mortgage rate was reported at 7.15%, although it had eased to its lowest level since mid-November. In markets, an Anthropic-Nvidia deal was reported as easing concerns and supporting chip stocks. Together, these developments matter for financing conditions, household demand and technology-sector sentiment, but the reports do not establish a single direction for markets.",
+      "uncertainty": "It is not yet known whether inflation will ease enough to change the Fed’s rate outlook or whether the reported AI-related support for chip stocks will persist.",
+      "sources": [
+        {
+          "name": "Google News: The economy is beset by high inflation and an AI backlash. W",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMFFIOU9EUTZ5d28xMmJoNmhBSFVGSFIzLWk5RzNEdlIxYzV4NDhyNnRvRFF3bUJmOG1jM3VwbjYxc05IYndKbkNWdTlzYlpfOFg1NTdjRnNtRDJMc3Zra25aaEYxeUhaRG9xakNvT1RpeEFrMnhiUkhqVFNkUUYzcktpYXhNY1poVGRTdDNfUGF3WlA5dDB2VC16STR2UHZUYWIyM2pJRXQ1Y0xNdmdzMkhiaGYyUHVTeDBRWmp2LU43Q1V1clhr?oc=5"
+        },
+        {
+          "name": "Google News: Fed’s Beth Hammack signals more rate hikes in 2027: What it ",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUxraWdYaDdLTUFNXzBxU19Nb1MzYVNtakxGSkpFcEx0SmdGQnlscFUwb21ORTJpd3o1TlBrMy1WOG5tQk81TzN2OUdFam5LZ2VVUEIxaVk1M3ktaFBDMUhVaGtMOHVySnBHZHZIZkM1QkNfMDBHTkUtM28yUlhpV244NDd5UGpzdDJDNTU2ekpMV2JZbi01ZFpLOHQ5dGhQcFpXVF81YjEyMDliUzdPbmdZbFliSWJxTWxPa05FcFVRSEY0d2pCbnBxZzI2alFoSEhJME04aHVGaGNm0gHjAUFVX3lxTE5sTE5OQ1VkeWJyWmZ3dzE3WjVUYlBvT3pCVDJxSUxIX2syall2QUpHdC0zeFMxczZEeXR3dlZUbEh4UWhtY2FpVHJYSDdlMDM3c3BsdTJqcnA2cnpyaUs1eUs4Ukw5bTh4ZXE4VEZ0N1RoOEZBWTEzODhkVkxRWHcyMXNZYzRGdXZfVVd0bkFDdHVwVEczdmxGeWtvSVlpS1NKZE05dGFjb0VXc1hPMWYtREZkN1k2SEFJV0RTTFE1UUdxNHhDSW9wbzVhbkNrS041YXVoRkNqMTd6Tm1vWlZNMTQ0?oc=5"
+        },
+        {
+          "name": "Google News: Inflation and how consumers feel about the economy remain th",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORXNZVV9QcU1YRkNjbTBsWTdYLXpMVzBqc3o2YmRoYTBWd2FmZTRJdTRMdXlZbGdib3VwWjEtNW1FMktoc0pyVV8tdzZOUk1lNWhTYk5kVjNmMXllY2Frb010RnJyaHMwb0FWU1JPekFKX1pReGFBeU5kcmZQY3Z0N1ZZLVNXbmp1ZVc4d2RTVHFYMXM3aVRaYmlCMlYwN1lPQVdvSDZVOF84UXd2TFp2bnJuQmFQOEktd3N1WjkxSEZkOXhEMTdoVHdLU1ZGMDTSAdQBQVVfeXFMUEw5Wm9zRjdTMGtBeDhydzhtTDZaOFA1c2M2N1VqcEpZcFROeTZPOEdXSUVsUDhKYWhHSFhNOVlyOVRVbmIwTnpBOElEZzNiZHZ1NERyakQ0ZHVpd1FqYS1iVVMyQzctSzFCaTNrUm5DY1ZTREpXbzlhV0ljYmtZOWs5QkdGb1FKX2JYaFVyR1NpYXZMdVh5d0lEbFR0cXgtV1hSWG5ZYnBJTGQtT0doU1BWVWRGMmRDTi00cjhPQ2VIZnA2eEhyWFBPcndJX2RYc2p4UU0?oc=5"
+        },
+        {
+          "name": "Google News: Anthropic-Nvidia deal rescues chip stocks, easing market wor",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTnBRTEhjZWFCYTlfQmlLeGlPNA?oc=5"
+        },
+        {
+          "name": "Google News: The average US 30-year mortgage rate eased to 7.15%, the low",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZjFNSGF5czFoNzAzVEZjeGNWYVhMdXB6Yk41LUFHdzVGQkczUFFRbmtzZTVPbTk3dUVxa0dXS1RNak5VOW9PZnpoWllMMlBndzU0UFBJTVdkenB6ZWRwVUZlanJjeEVtQzhVOVB4REI1b0pHeEUtdzBGSDFOVHB6d3d0Y3QyeUtidXJ0a3FjR3o4dU0zUDBKbnlFME1KZnNqQ1lWTjR0T1dOX3NDSVVRbGh3MXJnY3lndm14WWdBUDE4TVFPVTBTQklYa0dxV2otc1E?oc=5"
+        }
+      ]
+    },
     {
       "id": "cc9073a95a11",
       "publishedAt": "2026-12-19T07:00:00Z",
