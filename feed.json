@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:08:27Z",
+  "generatedAt": "2026-12-19T18:24:02Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite gained 1.92%, amid headlines on AI-trade optimism and Anthropic’s 12% surge ahead of Nasdaq-100 inclusion, while inflation and rate concerns also featured."
+    "caption": "The Nasdaq Composite rose 1.92%, while headlines focused on interest rates, inflation and consumer sentiment, housing-market concerns, and thin holiday trading."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,21 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "fec699265e6d",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "section": "hourly",
+      "label": "Housing",
+      "title": "Homebuilder Confidence Falls to a 15-Year Low",
+      "body": "U.S. homebuilder confidence has fallen to a 15-year low, according to a report highlighted by Yahoo Finance, renewing attention to weakness in the housing market. The decline matters because builder sentiment reflects conditions facing companies that construct and sell homes, and a sustained deterioration could weigh on plans, activity and related businesses. The report characterizes housing as an economic warning, placing the signal alongside wider questions about economic strength. For financial markets, the development adds a sector-specific measure of caution that investors and businesses may monitor as they assess demand and the outlook for housing-related activity. The source summary provides no underlying index reading or explanation of the move.",
+      "uncertainty": "It is not yet clear what drove the decline or whether weaker homebuilder confidence will persist.",
+      "sources": [
+        {
+          "name": "Google News: Homebuilder Confidence Just Plunged to a 15-Year Low. Americ",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQempNMlU1SGhocGhQMUtwdDQ5WTB4V09TMUs1eUZiVm5MTXRsT3VyMm1kZDVYZ2FfU1pnR3BSc2U0dTAxdzlyTVIwcFBqWll4RzltY1Y2RXZVT3dibmhzTUpXYk1XZUtRMk5STTcyV0gxU1ZzSDQ5MUhwTU1pRmp0U2I4dEhVWnN3eFVLQXpud2p5eUx4SmpCUXFLRXpQcjNka0E?oc=5"
+        }
+      ]
+    },
     {
       "id": "a32d3e6ea01a",
       "publishedAt": "2026-12-19T14:00:00Z",
