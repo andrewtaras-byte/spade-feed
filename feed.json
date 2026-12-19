@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:24:02Z",
+  "generatedAt": "2026-12-19T22:06:26Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92%, while headlines focused on interest rates, inflation and consumer sentiment, housing-market concerns, and thin holiday trading."
+    "caption": "The Nasdaq Composite rose 1.92%, as investors focus on inflation trends and consumer sentiment amid year-end rally hopes."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "d02cb5d69d3e",
+      "publishedAt": "2026-12-19T22:00:00Z",
+      "section": "hourly",
+      "label": "Inflation Watch",
+      "title": "Inflation and Consumer Sentiment Set the Near-Term Market Agenda",
+      "body": "Inflation remains a central near-term focus for U.S. markets, alongside measures of how consumers feel about the economy, according to this week’s coverage. Investors are also watching the U.S. personal consumption expenditures inflation release, described as a test for year-end rally hopes, while Fed Governor Michelle Bowman has said she is more focused on upside risks to inflation. These issues matter because inflation readings and the Fed’s assessment can influence expectations for interest-rate policy, while consumer sentiment bears on the outlook for spending and business demand. The immediate market story is less a confirmed shift in economic activity than a contest over inflation risks and what the next evidence from consumers and prices will show.",
+      "uncertainty": "The available items do not report the upcoming inflation data or establish how consumers’ views or markets will respond.",
+      "sources": [
+        {
+          "name": "Google News: Inflation and how consumers feel about the economy remain th",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWGRwSjB0Rl9PeGlMSmxKbGcwTUo0ODcyX21iZDVIUTZVZWJRbGdCLWlITXdGck56NnRFRXlhaUVPdGI4dlZncjlHck5FT0RYdFRQUU9BV243NUMwT0J2MVo1dkhSNklPTGRTU2JtTTh3VkhIdXJqdGpoamdFSlFaU3F4UXB2dGpVUmNZa1dqWXhXczQ?oc=5"
+        },
+        {
+          "name": "Google News: Santa Rally's Final Hurdle: South Korea's December Exports a",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sNDdSTmFGUTJHcUFqSEZGNmJlR2NCSE9ud1dQN05TRVlwMF9kQ3RJRnlkQ1pCbm9BTUVvV2tkY0tPMTkwRHhEalRWZ0dkcXdMa19DVjYxc2lLXzF6bkR0dWNGX2J0R3RJQmpjOFBoTDJEQlRlcGc?oc=5"
+        },
+        {
+          "name": "Google News: Fed’s Bowman: I Am More Focused on Upside Risks to Inflation",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkhaS2F2ajlRMGJ2YUZucU10X0tUaEwzenB6SHJieEJOLVhCYUNqUWdYeC1LeEM5NjcwZjBHN05MRHdCbFJ6cVBTeHh1Sk1CcW5RcUN5VmxWUnlybXljWVFCaXlDcEY0ZlFMbDhlRVU0X1BGb0hJS1UtX0NrVF9VeHpfYmFQNWZGQXZ0TzZCcUZNeHpLSHpNV1RsTjZjQ1dnbDVfZk9nRHV6eWdGQm5lbQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "fec699265e6d",
       "publishedAt": "2026-12-19T18:00:00Z",
