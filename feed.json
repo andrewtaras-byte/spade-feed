@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:17:17Z",
+  "generatedAt": "2026-12-20T17:49:43Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92%, while coverage focused on whether the technology sell-off is over; the headlines do not identify a definitive driver."
+    "caption": "The Nasdaq Composite rose 1.92%, amid headlines highlighting a stock-market rebound alongside inflation uncertainty and concerns about AI-fueled stocks."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "e25e50a0c1dc",
+      "publishedAt": "2026-12-20T17:00:00Z",
+      "section": "hourly",
+      "label": "Inflation Data",
+      "title": "PCE Inflation Report Sets Up a Test for U.S. Markets",
+      "body": "U.S. markets enter a holiday-shortened week after a stock-market rebound, with the upcoming PCE inflation report identified as the main near-term test. Market coverage says investors are watching the release for signs that inflation could disturb the recent calm and affect hopes for a year-end rally. The focus matters because inflation data can shift how investors assess the economy and the outlook for financial markets, with consequences for share prices and business confidence. The reports do not provide the forthcoming PCE figures or establish how markets will respond; they identify the release as a potential source of volatility.",
+      "uncertainty": "The size and direction of the PCE reading, and the market response to it, remain unknown.",
+      "sources": [
+        {
+          "name": "Google News: The Week Ahead: PCE Inflation Test Follows Stock Market Rebo",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5"
+        },
+        {
+          "name": "Google News: The PCE Report Could Disrupt the Stock Market’s Holiday Calm",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0ZUVzJHT1JUZ2dIRDZCb0NkMHVkSDVRMGZPVzhNci1JUThrUGxrM3VVNnExbmFGMXJQb2VKMTNmbFRkc25DWmVtUFZGZ1FhWl95SDRqeng4dzZyQzdWZTdKTjIwSFhVRC16TVJsVjlZVWdqYk1sNVUxV3ZETkJNMXJLZHpiMktKOTJMU0JrT0FpV25sSkVXRDBB?oc=5"
+        },
+        {
+          "name": "Google News: Inflation Data Headlines Holiday-shortened Week as Investors",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkFmX0tqMkZFZGlkaHVSNlV0WUI3NWxYamhjMjY0QVA5Y1VvMGctZGt6R1dGOUVmVzNacjZqaUFHcUZ2VGhxb1JRLURIamRXLWdoMDlWQnV1aHhJRmNkcVBMUEw0d2ZuLTdrOFRNZ1FDRS1jT0FKN1p0allXYUJyMnhR?oc=5"
+        }
+      ]
+    },
     {
       "id": "1f751482a93e",
       "publishedAt": "2026-12-20T06:00:00Z",
