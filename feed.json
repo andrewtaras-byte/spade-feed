@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:06:26Z",
+  "generatedAt": "2026-12-20T00:55:42Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92%, as investors focus on inflation trends and consumer sentiment amid year-end rally hopes."
+    "caption": "The Nasdaq Composite rose 1.92%, while headlines highlighted continued AI-related technology interest and a sharp decline in Intel shares."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,25 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "6731fc384587",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "section": "hourly",
+      "label": "Fed Policy",
+      "title": "Investors Weigh the Fed Outlook as Asian Stocks Show Mixed Trading",
+      "body": "Investors are weighing the Federal Reserve’s next move, and that focus is reflected in Asian equity trading. The Wall Street Journal reported that stocks across the region were mixed, while a separate market report said Hong Kong’s Hang Seng fell 0.77% to 21,956.81, closing below 22,000, amid concerns about Fed rates. The developments show how uncertainty over U.S. monetary policy can influence market sentiment beyond the United States. For U.S. markets and businesses, the reports point to continued attention to the Fed outlook, but the mixed regional performance does not provide a clear directional signal about U.S. assets or economic activity.",
+      "uncertainty": "The reports do not establish how the Fed will act next or how U.S. markets will respond.",
+      "sources": [
+        {
+          "name": "Google News: Asian Stocks Mixed as Investors Weigh Fed’s Next Move - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUExT3lRZ3hqRHZhbVZMeFVVN3BqdHdFMlhueDFjbFBGLWFXbGlPbWdmQjQ3clozS0NhS3BFTmRZYTd6NDRLcFBTU2k0SnJaOGNsRERfTHlBS054cWhadVBRbksyeDJSTVFqVTFERDVyTEpRX3g1bGpPS2JfSzBqRXBRUkJKSDlyenJzYUxuZVhNdENmTDhoSw?oc=5"
+        },
+        {
+          "name": "Google News: Hong Kong Stock Exchange Today: Hang Seng Falls 0.77% to 21,",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWU2aEpfQXk1UTZobTh6TFRYMGdLXzI3c2pydEJJVHdXdnhQem9nMzJXWVpVOEtNZVNaS2hiRm9yX1h1TU9LYjdaNHc2ZUI3Yi1UbU8yUjRIaC1YOGxmMmEwa0RTakczY0FidW5nckI0NVc0eWdNbU14MTAwR1RZRk1PZ3VvVEFmajVqLW1lSDlwQ1FoUkhVc2ZOajFxVGhGSk1zV3FUWmJmWUNyS2IyeGJlYnN1ZkM4bmVMN01qLUdyZGR0UjRMTUhrUHBHZ2NmS0ZQUA?oc=5"
+        }
+      ]
+    },
     {
       "id": "d02cb5d69d3e",
       "publishedAt": "2026-12-19T22:00:00Z",
