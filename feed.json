@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:49:43Z",
+  "generatedAt": "2026-12-20T21:35:07Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92%, amid headlines highlighting a stock-market rebound alongside inflation uncertainty and concerns about AI-fueled stocks."
+    "caption": "The Nasdaq Composite rose 1.92%, while headlines highlighted inflation and consumer sentiment as upcoming market focuses."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "5ea47e58d560",
+      "publishedAt": "2026-12-20T21:00:00Z",
+      "section": "hourly",
+      "label": "Economic Data",
+      "title": "U.S. Markets Await Inflation and Consumer-Sentiment Readings",
+      "body": "U.S. markets are focused on forthcoming inflation and consumer-sentiment information as the year-end approaches. A report says consumer sentiment improved in December, while another flags inflation and sentiment readings as upcoming market data; a separate headline says the prospect of a year-end “Santa Claus rally” is uncertain and highlights a U.S. release due Wednesday night. This puts incoming data at the center of near-term market attention: investors and businesses will be watching for signals on price pressures and household confidence, which can shape assessments of economic conditions. The source items do not provide the data values or details of the release.",
+      "uncertainty": "It is not yet clear what the upcoming release will show or how markets will respond.",
+      "sources": [
+        {
+          "name": "Google News: There May Be No 'Santa Claus Rally' This Year-End... Why Wed",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVDZ5RlNUX0s1VWd3cGx2aXI1N0tJWE9VeVlrU2JpR0JtamQ3TWZ1SU04aHVBWDBIZ1VZNU9saTBmOEkzdzVja1BEVTJHUVU?oc=5"
+        },
+        {
+          "name": "Google News: Ticker: Inflation, consumer sentiment on tap - Boston Herald",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMGUwY25UR2twZkRMSFdPQnFtWGlqcjdyX09rVERoRTZ5U2pFNnZyaUJEck9Nd1FKMGc1UGJBYUVtb192MVBJZUY5ZFp1WE5wZ1pNWkNPWFRRZnZoZXpHVE83dV9nT2h4MFVrT3l2dkVZS0xWLVZPLW9oa3dmUVRFc013eHY0TlB2cGFB?oc=5"
+        },
+        {
+          "name": "Google News: US consumer sentiment improves in December - The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaTBnalFtek0xejE5bDktSG0wb2U3NzBRLXdmNENxZ3A1Y3FJbEdjMHN0U19fNTU0WmJwYjVYVkVtM3d0TXVJRWJEa29wbDdHRlByd2xiQU92aHNuNi1Mc1NKY2tsakhtTWdiM1RtMFF6Unh2QmhOYTBjcW1Vb0ktalh3TUtoWHV3WHB1Q2h5TG1hNDdRa2xLZ0h4MEJxSDg?oc=5"
+        }
+      ]
+    },
     {
       "id": "e25e50a0c1dc",
       "publishedAt": "2026-12-20T17:00:00Z",
