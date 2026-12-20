@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:55:42Z",
+  "generatedAt": "2026-12-20T06:17:31Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92%, while headlines highlighted continued AI-related technology interest and a sharp decline in Intel shares."
+    "caption": "The Nasdaq Composite rose 1.92%; the supplied headlines highlight U.S. inflation and semiconductor exports but do not identify a specific cause of the move."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,90 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "1f751482a93e",
+      "publishedAt": "2026-12-20T06:00:00Z",
+      "section": "hourly",
+      "label": "Stock Markets",
+      "title": "U.S. Stocks Extend Rally Ahead of Key Economic Data",
+      "body": "U.S. equities closed higher for a third consecutive session, while the Dow gained 600 points, according to reports. The advance was not uniform: Micron fell 6.2%, weighing on the semiconductor rally. Attention now turns to the final estimate of third-quarter U.S. GDP and November personal consumption expenditures inflation, both scheduled for release on the same day, as well as the Nasdaq 100’s planned rebalancing. The growth and inflation figures may inform assessments of economic momentum and price pressures, while index changes can prompt portfolio adjustments. With U.S. markets also set for an early Christmas-week close, the data and shortened trading schedule are immediate considerations for market participants.",
+      "uncertainty": "The GDP and inflation readings, and whether the recent stock-market gains will continue, are not yet known.",
+      "sources": [
+        {
+          "name": "Google News: The Week Ahead: Final US Q3 GDP and November PCE Due on Same",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOTEyX0FMbWpDcXhXWnE0TFlEMmJCSGxoZjBrWTB1eS1KbnEyVTZaa3NnZW02Zk8tYzhoeDg5M0RmbGlCY2lsdU5GQU9pS29icjZLSUtrSTRLa25Xa1gzTXc0bzJ6NXdGUmpHN3VKNnM1b2FUMDlWX1hid2k4dmpjYWk1cWh5R2EwZU5zTmxGMlhpNmF4UlVjNUtNdTd4WVpsQ3dOdENldFgyOTRkSnp5anhjV21JcElnMS1wSVNHYzNpTzdJYzNyTGhPQVN0eHN1YmcySjVaVkM?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Market: Wall Street Extends Winning Streak to Three",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXNJZ0xZTloySlYwSjBfdExZdm9XUHJLSFpKYm9yOE1URmpoSkh3dVZ3WmJXVXVvNFhDS3J0X3dkbzB4ZThOdnh4UTNBNlZ5Sm80UWs3bDlLZzhvb1NnTXpmdUF5dE9iUzhNVW5GMy1CazgxU21NM2ZkeHh5a0pfWk8ySENNdkpvV3hN?oc=5"
+        },
+        {
+          "name": "Google News: US stocks close higher for third day but Micron weighs on ch",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1DQlhUVjV0NXY0MFBUbzZTZGp4NElZck1FOHN6M1laVFV1SDVsdS1IUWhxTW9DMnQ2NnBjVnRuXzlNRjQzNExqN1k1bVRrbkoxei1hZHZzcTBPdFBsN1NEZmxyN21LT3NjSTB0TW1Lak5rNHVDNVJKcWRxSjQzVFBrTjNLbzl5NGNrckM0TkllMldMOTZ4QjVCMzY4TGd0QTJsbk5VTXZiV0JFNXJvVE1kTWY4VU9PbTc4R0QybDhHMHJsSVRhcVE5UVN4QdIB0wFBVV95cUxQbC00cHNhQTA4WmdveUdsX2FmSzFITkdsRzBnQXhpLXRkRGVzUzdrUVpNamhBYWg4VVQwdzRKRUZrWTY4SldVWHJvTmtWZWEwdUtMaTUyWEFmZ2dvalA4SWN5SjgtcERBWWxJZVV5cmo5REVWLXRkaUVVSFJxaE83VjlObTBsTmFvNUlmQUk0NVMtdk9oWTRoLVJBdHNmV1MyR0xVQm1odTI1Nkh0REpQZ0lMUEtGd0o3NW9aaHNoaEQ0dFhWbDZZaUJ4R2pjSWd5Y0t3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "681e13532254",
+      "publishedAt": "2026-12-20T06:00:00Z",
+      "section": "ai",
+      "label": "AI Infrastructure",
+      "title": "AI Revenue Claims and Infrastructure Demand Draw Market Attention",
+      "body": "Recent coverage suggests AI’s commercial expansion is being tracked through reported software revenue and demand for the infrastructure around it, although the supplied summaries provide little detail about actual enterprise deployments. A report says Palantir is expanding AI revenue, and Proactive reports Nextech3D.ai generated $250,000 in AI revenue; neither summary identifies customers, products or the period behind the claim. Market coverage highlights Equinix’s role in the US AI infrastructure buildout and identifies Arista Networks among stocks watched for data-center demand. Another headline presents Amazon as a possible catalyst for Vistra, but the summary gives no details of the relationship. For businesses, these reports point to two commercial fronts: selling AI-related products and supplying the computing, networking and other infrastructure associated with adoption. For markets, they show investor attention extending beyond AI software makers to data-center and infrastructure companies, while revenue quality and valuations remain questions. The items do not establish how widely large companies are using AI in day-to-day operations, or whether infrastructure spending has yet produced sustained returns.",
+      "uncertainty": "The available summaries do not establish the scale of enterprise AI deployments, the customers or periods behind the cited revenue claims, or whether infrastructure investment is generating sustained returns.",
+      "sources": [
+        {
+          "name": "Google News: Amazon Could Be the Catalyst Vistra Stock Needs - 24/7 Wall ",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0w1VnAyOXBjUFgtNG1HOFd3Y1NmeTljU1BXdW0ydUtidi1YVFAtd2szaUpBa1Nzc1ZlYkpIT3lJZjUwWVpnZnpTeWxrUzJLTTR3Y09yMXYyNk1ZdHZ2Q0pmQkNFSE5XWnVSdmFPZkhDT1c5eHRYdVZfOE9iRUtwWTgzQ1dobXFRbVdsSmtfV3AzcnRzdVE?oc=5"
+        },
+        {
+          "name": "Google News: Palantir Delivers Strong AI Growth Despite Valuation Concern",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44c3NscGlNTXFMZlBQenN5NTlBSFpNTlJQcTI1ZWV1UlFzOGtSdnpjMmNRRkZlWk1aVVVIWGxlam9XWmh5d2lnb1E1bzYxYTVWcXRYOXMxXzh1ZzFTU0llZXF3?oc=5"
+        },
+        {
+          "name": "Google News: Why Equinix Stock Is Central To The US AI Infrastructure Bui",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMzJTdlJIN3lPc2hpSElZc3FoVFpUT193NTBsMWtfSXQ3R2hrbUt0TlViM200VElVUzcwLUFmVklpeklsMnVCeENwRTEyM25iUURPVTRtc0lIRGFHdTJPMTRsWkFaei14bzgxOWtOSjFQWmhxb3NDTzdwY1NxQkk5M3JobFpaZGNaZmxZNklORXRjdFNoSG5MUHBqYk9TUEJQb1R2Q0p4ZUZ0VGlIeDZRc2dlNTRfNzB2SGswd1NpQ2xsQnlNMC0xMdIBzgFBVV95cUxOMlktVzZ1ZmlRSEFjMkV3clpMeUtQWmFmMGlMSHdRRkx3c1BlckVOTWVyR1BENEdIWFUyTGdnNnZteGhGOUxFTVp0bHNLVThhR0FrOUV0OW53d3ZkZmZiU1g3QVdNZTdYLWc4U2RzalNzb2k0QXliMW5tRDBLdE5MZGNET3pVek55aUpfRHBtRDJScm5JTXloZXJlUnN0a3BxaGNzMHZkdmZpN0Q0NHFPVm1La1RPbU9BSkozSEc3MnB1RHdTZUtSN2NELXVYQQ?oc=5"
+        },
+        {
+          "name": "Google News: Arista Networks Stock and 2 AI Infrastructure Picks for US D",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGhKREUtX204NERDZlhrM25HMXUxSzZjWGNXVlZkZWVhMzdHWHVwU0R6OWdWOVZYRzlFbGQtLWRjU095ak5YUDI2eFl2ek5vdkVUS3pkX1g4SUJDVkVrS1BSY3l2S0lEV0M4WFVMWG42OFJuWWIxQURLV3E1dFJNQW1LSF9ucTRVVnRCN01lN2k2X2hW?oc=5"
+        },
+        {
+          "name": "Google News: Nextech3D.ai generates $250,000 in AI revenue as platform ga",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkc1OFk4enFqS0hUbHA2VnpsSGxUS25oY0dBenUyWDBoV2NhNGhRREs2UDAtSm5UUnVOdFhxdEJSZm5EQURaemdWbGZtcHBHckRLZG45ZElBcTV3Ymotb2o5RmNzZm5JZGg3SGEyQ01hMG5kWHVKVWd2VFc0ZlViUHg2cEp5SGh2R0Y4NXpVVnp6MGpKck96VGFMOXk3ZzJQd0dnRkJ3eXZZeE1sVTRmbXdFUHhqS3RMVnVkWXFEbWV3bFJESE9yeEhTOUpZcmZ6Z1VNWkphUmhOQnY1YmpHQktR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "11fe59c34b2d",
+      "publishedAt": "2026-12-20T06:00:00Z",
+      "section": "jpm",
+      "label": "Headquarters",
+      "title": "JPMorgan Chief Weighs a Larger London Headquarters",
+      "body": "Observer reported that Jamie Dimon is weighing a London headquarters larger than JPMorgan’s New York tower. The item does not state that JPMorgan has selected a site, approved a project or committed to moving its headquarters; it describes the idea as under consideration. For businesses and markets, the report matters as a possible signal about how the bank may organize its offices in London, and because a project of that scale could have implications for commercial property and related business activity if it advances. At this stage, however, the available information establishes only that the possibility is being weighed, not that a decision has been made. Any assessment of costs, timing or operational effects would therefore be premature.",
+      "uncertainty": "It is not yet known whether JPMorgan will proceed, where a headquarters would be located, or what its scale, cost and timing would be.",
+      "sources": [
+        {
+          "name": "Google News: Jamie Dimon Weighs a London Headquarters Bigger Than JPMorga",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUR5VF9mMG82anNsQWpSbENVd0xWdTNFQk5DRUlHMXJfbEpxTng4T21MVi05cmpMRTJYVVRIUVZOaVc0S00yMUxPaVVHWkRVN3BEZXJxU1RxaW95OGM2YjM4VmFMMkdUcUFNOUxsQXRBVVcxWDd2OUJkUzBMY0swMnYyT2J5U190bHZKaTMycGtNRzdkNkhxQ2Rva0NySUh1cTRXVmZDOG1pNG8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f63e1a505aad",
+      "publishedAt": "2026-12-20T06:00:00Z",
+      "section": "msft",
+      "label": "Cloud outage",
+      "title": "Report Attributes Azure Outage to Internal Security Scan",
+      "body": "GBHackers News reported that a Microsoft Azure outage was traced to an internal security scan that triggered server failures. The item does not provide the outage’s duration, affected services, customer impact or the technical sequence beyond that description, so its account should be treated as a reported cause rather than a complete incident review. For businesses using Azure, service disruptions can affect the availability of hosted workloads and dependent operations; the report therefore raises operational questions about how internal security activity is tested and contained. It also illustrates the challenge cloud providers face in maintaining security processes without interrupting infrastructure. The source provides no details on remediation, safeguards against recurrence or financial impact, and it does not establish whether Microsoft has publicly confirmed the stated cause.",
+      "uncertainty": "The outage’s scope, duration, remediation and whether Microsoft confirmed the reported cause are not established by the source.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Azure Outage Traced to Internal Security Scan That",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5"
+        }
+      ]
+    },
     {
       "id": "6731fc384587",
       "publishedAt": "2026-12-20T00:00:00Z",
