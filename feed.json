@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:16:01Z",
+  "generatedAt": "2026-12-21T07:19:51Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92% amid reported Wall Street gains, while inflation and Nvidia remained cited risks ahead of a key U.S. inflation report."
+    "caption": "The Nasdaq Composite is up 1.92%, while headlines highlight AI valuation concerns and attention to U.S. inflation data and Anthropic’s Nasdaq 100 debut."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,114 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "7913d884d2b6",
+      "publishedAt": "2026-12-21T07:00:00Z",
+      "section": "hourly",
+      "label": "Monetary Policy",
+      "title": "Inflation Data and Rate Expectations Shape U.S. Market Focus",
+      "body": "U.S. markets are entering the week focused on inflation data and the Federal Reserve’s next policy move. An Oninvest headline identifies U.S. inflation as a key event, while CryptoRank reports that markets are pricing an 83% probability of a Fed rate hike in January. At the same time, The Telegraph describes the U.S. bond market as being at odds with the Federal Reserve, pointing to a gap between market signals and the central bank’s stance. The divergence matters because expectations about interest rates shape assessments of borrowing costs and financial-asset pricing, making the inflation release relevant to businesses and investors monitoring financing conditions.",
+      "uncertainty": "It is not yet known how the inflation data will affect rate expectations or whether the bond market’s divergence from the Federal Reserve will persist.",
+      "sources": [
+        {
+          "name": "Google News: U.S. Inflation and Anthropic's Debut on the Nasdaq 100: What",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY2I5YlV4MTM2RWdMV1BrWFpWWXZNaHlyS09Ya3BSZy0tVEpoWC1JNy1ZYUlIS0g2SHhidUQ5b1NOQ19icEp3V0lOOE1Ub3dyb2dsVW9OQk83Y05iTndRZlI3TVREZEdEM0N1V202WWRWeWl3MUFiUFFibk9DM2R2ZkYzZ3VxeG1scFgzdHF2SmQzSVo3NWJHRGpWc0RUUlFmeDhMczh4bmZudncxaFQ2VlNVQzZ3TjZyVXM3OE1n?oc=5"
+        },
+        {
+          "name": "Google News: Markets Price In an 83% Chance of a January Fed Rate Hike: W",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnFjT3ZKWlFoUzdzbGdKOHlPMXgyVm5YQ3ZfMUFIb3U5MzFpUU9jczVFSjBISWlsYzljQXVDN3l4Ql9ubDcwTzJfWVAzNFdUM3ZuNHgzWDlwdVE0djYwWW1ucFRpMWdOLW9Ya3FQRm9lUWlUY29yakgweDlsc0c3RzcyY0lxNXFSckpzSHJadEVSUWlVLThhd3NZQ2pRYlVneTlRNEZ3TVJhY05ZUzVFZVV3?oc=5"
+        },
+        {
+          "name": "Google News: The US bond market is at odds with the Federal Reserve - The",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTJ1VlhDVTBXcnNKenhBU2hIcUpVUUtReHN1MVRnSTlGejhQc3FTSU1qYXpmLUxVWU9mdktEZDlUalg1X2kya1NCSWZCMHNSMmRKUktnWGthS2Y4Rm5TTUUzU0pqdjhlVE02OU5TUzdMTi15YTNXcnNjRW1rbzREU2RiZTdUUDUxak1ReG9GSG5Ld2VxWUxreQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "148480d4db3c",
+      "publishedAt": "2026-12-21T07:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption",
+      "title": "AI Adoption Expands as Markets Weigh Infrastructure Demand",
+      "body": "Recent reports describe companies and business groups adjusting operations around artificial intelligence, while investors assess the costs and commercial returns of the buildout. South Korea’s KCCI is promoting a “frontline-led” transition for smaller and mid-sized firms, and Australian technology provider Data#3 is described as pursuing an AI and sovereign-security strategy. A separate report says India’s IT sector is adapting to an AI reset. These examples point to adoption extending beyond the largest technology companies, although the available reports do not detail deployment levels or measured results. The market effects are mixed: coverage highlights strong profits for memory-chip makers, alongside warnings that heavy AI infrastructure spending could slow or carry financial risks. Other reports focus on data-center power constraints and the potential effects of AI use on productivity and youth employment. Together, these developments matter because businesses’ spending on computing, power and AI capabilities can affect suppliers and expectations for technology earnings, while uncertainty over returns may temper enthusiasm. The reports signal active investment and adaptation, but do not establish that productivity gains or lasting revenue growth have yet matched the scale of spending.",
+      "uncertainty": "The available reports do not establish how quickly AI adoption will generate durable productivity gains or revenue, or whether infrastructure spending will continue at its current pace.",
+      "sources": [
+        {
+          "name": "Google News: South Korea's KCCI Touts \"Frontline-Led\" AI Transition as An",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Va1RNVHM0LUNSNUJLSkZ0S1B5US14ZVYwa2ZtNm0xa2RDbWVZZDNfR2hBelVHVGstbnNlWDVXZ1FxQUtpN251Nm1LVE5oUjctTnVFTE80a0lwM2lRVUhDdndtSWJPMkxSRGdHOTlmN2VOM0tfMUE?oc=5"
+        },
+        {
+          "name": "Google News: Inside Data#3’s AI and sovereign security bet - ARNnet",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekRVdGJjTnpxWWw3aERxbENsR2tZeXdKZkVEOFJ1Ymc0Z3VLS0xLYk9naDBNQkJDZEt3VGJJMnVEVUItREVhYWVOdXhTNWN4YXdvZzkzVDBnME84RVp0MDZLZ1UxdXY2NFBCRHJEbFZmb1NUcUJTZTRxTnBxYktwUTQ3Qlh5MW1JY2NWR2tITjFaUmNl?oc=5"
+        },
+        {
+          "name": "Google News: Micron memory chip profits: Millions by the minutes - TTR We",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWlua2d2NWJsWWpwVS1KdzFPeGZacmhicldRc19jME5ocmZvdFZSOFh3ZmpfbFg4MzBGdDNaNjZ0RVowbzFvdkp3UXgxR3Z1QnFCZGRqMUdXU0NTbU1QWjJ3THVPTzhzY3Q4dE45NnVJNUZLY2VVbHNhVUVMRDRwLUI2YzkwaDlPMVRfRlE1bk1QMzV6?oc=5"
+        },
+        {
+          "name": "Google News: As AI Use Grows, Productivity Soars but Youth Jobs Plunge, '",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zSDFxdjhZaGFRNU4yOS1XM1J0UG1ZTUNFem1vaXdkWXI0ZVlZUjlQSjNQWlJiVEdIdFdvbFBxZS05OEt5OTVuR09IMFdTRUpYZ3RPbw?oc=5"
+        },
+        {
+          "name": "Google News: AI engineers cash in on salary premiums as global hiring slo",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUF9uUWFKZXVzSkVOSnFiMHB3eE5mV0F4S2Z1eGpYYTNFeGNjRmhkOEhwYUNWR0dCUUxKb1JLdkF1RkVOSndINjN0ZWs3TXFpQ0o5WmJ0aEkwYTVQMEZLTU1QeUtCbUVZZnJBNk9TaTk5UTA5U1F2TzNuc1ppaF9rREswRmtYaHNSbWZwYnJhQTc0Q0NOMm1wTDdLYUVubGZmS3VyOTJJcUxncDJ6LWc4MEYxOTN2ejRsOGRaR1g0Y0EtYlRaVWRZUzBSalZvR3ByQjdvNDRYeVhKTjVvSEpQNnk4cE5IemdaZ2FaX9IB8gFBVV95cUxPejFzdmFiRzFZRlNRcTdGbUFxZTFteDFjUWdWaDVsaUhMMVZBRG9QY2RUczg0cGVaVHRhU3VLUU1vZ2stQUFHM2JPdUJVYXJ5NVNOZXB2MjczNmxLUlAwWjA4d0FZT3FPdnFsdTE4VlFzbmdiOG1MUU9HdXY2YzB4YXlKN2txdzEyRzJ6NFZIRjZEaUhnME9ZQ0lyZDNOdGJHd25aV1pqU1Y0QUpUMW5mWWg0X1BCenl3bEg1RTdlYXREWWlfVjJFdE5ITF94YU9GZ3M2ZENhTUM2U0ZadXA4NkFHSm1ES3FUa29LSGtKLXlHZw?oc=5"
+        },
+        {
+          "name": "Google News: Chanos Warns: AI Capex Boom May Echo Dot-Com Bubble, Tech Ea",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mazYxem1ZWXE5NE9UVE03ZHJqWERFU19leXBmR2ppdzRvTGlLYmR6NU1DNjhXQ2tLWlU5dFFFb1p5U1FVRERIT3FYT2J2TUQybjhCQVJ5MGlEaHBxT2FaeHpKQW4tLU1MUWw4TzB5eVZGYjg0VWc?oc=5"
+        },
+        {
+          "name": "Google News: Cisco (CSCO) Warns Of A 2027 AI Spending Slowdown - Simply W",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUdLYkhMSGt2ZU1QbjVoajRlbEFqZU15RHl6MnpUbXRHMlctQmIyUDNnUXdOR1hkbTl2NkJkNmRwTWJLcVViWDhXQUMySjRBWWdLNC1QTDhKZVBiRlJwZTNLYU1yeUVEUGFxMWlnaDFaYTRjUTV0bGNtZjJ2UEIya3dUTVNHQTVkOHNOcHpQcW5JdFliX0NqcDk0YUNUN2tLaFhnZll6SjJySkdQQmtzWlBlU2VCZ9IBuwFBVV95cUxOUlE0SG9fdzJ2NEVZSkhmQk5wYTBOWF91WFdGcm1oWE1PLS14Tm85akZycVE0U2ZpVUhub0hQRDRUak9GV01hbGpHdzU1ZjN6Q2V4eVpvVUdQejU5bllzZXhPX1FkRm1LRWZCRUw4Z2JPeGoxTmZrcUhfMWd2RnRqb0pLYjBZMEUxWjdWTi0zcUNvUXlYTXduSDZJa2Exb3RIelpaVTZuLTlQb1RuNnk0Y1NsekJ4VW03WGUw?oc=5"
+        },
+        {
+          "name": "Google News: 3 AI Infrastructure Stocks Investors Are Watching As Data Ce",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0x5Q09OUTNaX0VuSl8xanZySk1KMFJPcWF1R2J4cExYZFVUN1M0ZEVkT2NtdkRoM2U0MXV0ZWt4OUNQamJiVGNWcXNIM0ZXUGxKdnluWnduM0FQZnRSY2FmQmZIMHRJaHRyRGZ0N3FHZ1NvZWM5RlMxWkNsWHV4YWpTcjc3TXFvV1RZb19oU09maHM3NXZjeURFMHo4b1JObDFxZXNDUGJjVFlwUWR1T1phUmNUXzA4U2xLakFidkp0dEszZDU5M0ZhZ1hjc1ZDZnlmc2JoWndwQnhEcmJN0gHkAUFVX3lxTE44Q3d5MTRQckJtXzZvdUhBbUF0WVFILWRHUkRjckl6U0lrLW8yb2FRdUV4QUxzdHVEaGhiTkdQb1JQV1ZKODQxeXNYSXlDUXZVMlNCT29XNmYxZXJSN1ZjbC1zajZHLVdJNlFUM0RJN0lILU9tam5XRmp2a3RpLWJSZFlYUWJ6ZEZuTlgxR2dOem9SMVRFUzZzWVJ1QXJDeldVdTRET3B3cFpTdlBjczFOZWNGcl8ybHFGVDdodWc0N2h6cE02eEE5cGQwWWllNy11S3Zwc056Wk5NTWZ1V1hISXJLLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c318e428be28",
+      "publishedAt": "2026-12-21T07:00:00Z",
+      "section": "jpm",
+      "label": "Banking Technology",
+      "title": "JPMorgan Opens Kinexys Deposit Accounts to Japanese Banks",
+      "body": "JPMorgan Chase’s Kinexys is opening blockchain deposit accounts to Japanese banks for the first time, and one bank has decided to adopt the offering, according to reports. The development gives Japanese institutions access to a JPMorgan blockchain-account service and expands the platform’s availability in that market. For banks and other financial businesses, the move introduces another infrastructure option for managing deposits through blockchain-based accounts. An institutional adopter may also provide an early indication of commercial use, although the reports give no details on implementation or account activity. The announcement is relevant to markets because it shows a major bank extending a digital financial service into a new national banking market, while the available information does not establish the scale of expected participation.",
+      "uncertainty": "The reports do not identify the adopting bank, explain implementation terms, or indicate how many other Japanese banks may take up the accounts.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan's Kinexys Opens Blockchain Deposit Accounts to Japa",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55WFYwQ3Y4TmVSVk1TQS1DZy1hMUh2Z2RDUjBHdHBaVjdpYTZDbU9yU3dZMVJ2blNZUmE3c0RJUktFZ3FiaTdTLUpMczZJREV2X0ZqTlRFeXFZS0Z3WUgwY2NlVTFQaWE4cExDM2ZVakE1cjNwYnc?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan to open blockchain deposit accounts to Japanese ban",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbVNQQVNKUlJxTTY0bDFKeloyWUxWelR5cG9aQTVnVmVCSWhsa091b0lKOF9WRlQwVjA3YVhvWWowZnppdTNMcUtUT0ZXeGNvS1ZQM245NDhCQ1dpNF9JQ1hKOUIwdGVOOEVNUVNCTGhHNkZUODE2YnZWT2NsTUV3ZzZaQ3N3NTZGYUlv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aa28a915f502",
+      "publishedAt": "2026-12-21T07:00:00Z",
+      "section": "msft",
+      "label": "Cybersecurity",
+      "title": "Microsoft Brings Forward Hybrid Cryptography Target to 2027",
+      "body": "Microsoft is reported to have brought forward its target for adopting post-quantum protections, with coverage describing a move to hybrid cryptography by 2027, two years earlier than planned. The change places a shorter timetable on work to combine existing cryptographic methods with newer approaches for the post-quantum transition. The reports do not provide a technical deployment plan, but the shift is relevant to businesses that depend on Microsoft products and services: security teams may need to assess how the revised timetable affects their upgrade planning and technology dependencies. For markets, the announcement signals a change to Microsoft’s security roadmap rather than a quantified financial development; the available items do not identify costs, customer commitments or revenue effects. Clearer implementation milestones will matter to organizations assessing the operational impact.",
+      "uncertainty": "The available reports do not specify which products are affected, how Microsoft will implement the change, or what costs customers may face.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Moves Up Post-Quantum Security Target to 2027 - Th",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX3RNeEpKN1daQTVZMDE0RGhtT00zOHNaWGlLLWpnYllHN2lNcnNHa1RWSUtQdm9yN2NvS1QwUEw4eElMVHJNNXlEUHhNSzQ0QjlIdEZOeFBIeVpmd0lxRUtqb0FVdERpLW0xQ0t2d0RvNlVJSGNPOHloYmJOMFpJWTZiMnJaUW50Ym9Uc0VHTTA5enh5djJVeExwOHN6dw?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft speeds up move to hybrid cryptography by 2027 - Se",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaldCVVAwN2pfVUt5dmtuVHRaSHlwYkRqa3VKRG1Xd2RBcGdSUDY5cWRjbDBRUjZRMi1zejVRT19SaFRrYWc5ZEFDd1FhSXBBRVlUbkNnZWFET2dhVHNFVHlNa0ZFSXRNak02UVdHM1pkZzZSRzhXYUcwamVTeVhwVlN4ajV3X0h0aGZ5WkNKN3pDN0hl?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft Advances Hybrid Encryption Deadline To 2027, Two Y",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUzlvXzJiV1JfbkRBVHRjME54Mmh0SGQ1azFfZHJwY2ItYmFDcUI4NDRwQVNoNWlBSFZVYlFMOF9RUmVjRUZmck9KT3JhU1IxR1Jja3NLZ3BodVhEeUFqcDFZWmRGSktTS2FrdGQ2Y0dsNlU5d3Ffb3dLTXlkeEFhQkpfNHNKSUo4NlhrV2xKYkR6VllqZmNrT3lBRzZIVC1ERjdLN3hoc1FYWklPMWNFNERMckhCZnM3WEFDbnFIc2lDaHVqM2dmWHJxX0ZqS3lIQXdISG9xbmRVYWM?oc=5"
+        }
+      ]
+    },
     {
       "id": "2853dd32ec8d",
       "publishedAt": "2026-12-21T01:00:00Z",
