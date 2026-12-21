@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-21T07:19:51Z",
+  "generatedAt": "2026-12-21T17:54:14Z",
   "nasdaq": {
     "values": [
-      24579.4296875,
       25253.140625,
       25065.869140625,
       25466.189453125,
@@ -31,13 +30,13 @@
       23106.4296875,
       23448.5,
       24420.1796875,
-      24888.1796875
+      24888.1796875,
+      24974.470703125
     ],
-    "caption": "The Nasdaq Composite is up 1.92%, while headlines highlight AI valuation concerns and attention to U.S. inflation data and Anthropic’s Nasdaq 100 debut."
+    "caption": "The Nasdaq Composite rose 0.35% as investors awaited inflation data amid mixed U.S. stock trading and divergent moves among technology stocks."
   },
   "jpm": {
     "values": [
-      334.489990234375,
       342.0799865722656,
       342.07000732421875,
       343.3900146484375,
@@ -66,13 +65,13 @@
       290.4100036621094,
       292.010009765625,
       300.8999938964844,
-      304.2300109863281
+      304.2300109863281,
+      305.75
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      530.6099853515625,
       545.1799926757812,
       533.1599731445312,
       521.1300048828125,
@@ -101,11 +100,43 @@
       422.2799987792969,
       422.2900085449219,
       439.20001220703125,
-      452.1499938964844
+      452.1499938964844,
+      462.2300109863281
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "75157f0731fb",
+      "publishedAt": "2026-12-21T17:00:00Z",
+      "section": "hourly",
+      "label": "Inflation and Rates",
+      "title": "Inflation Expectations Shape U.S. Market Trading",
+      "body": "Reports point to inflation and interest-rate expectations as a central focus for U.S. markets. Coverage of November PCE suggested prices may have stopped rising, while a separate report cited an estimate that core PCE inflation reached 3.4%. Investors were also reported to be awaiting inflation data. The market picture is not uniform: U.S. stocks were described as mixed, while the S&P 500 was reported on course for its longest winning run since October. Meanwhile, rate-hike bets were linked to higher yields and gold near a three-week low. These signals matter because expectations for borrowing costs can influence corporate financing and the valuation of financial assets.",
+      "uncertainty": "It remains unclear what the official November PCE release will show and how the Federal Reserve will respond.",
+      "sources": [
+        {
+          "name": "Google News: PCE Inflation Report: Prices May Have Stopped Rising in Nove",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONngzUWprZFVjSVBXWG1aS2NUN0Y1OTMzSnNDSkx1dWdnUmNsVk5qeEc4SHFnREJBbnFYLXZheWRLNTNIVUdScXNVSDRfY2pHck9LMFdNbzNYMGZLSWJDSGlDWk53Zm5UejJ6UmViQk5NMHpPd1NjSVRsbzBSdzlybkE0M0MzRFpGZ21QTk9SSnlwOUtwYXROeTZPeU02UHpOYU1HU0RVc2JLYlVRSzVvZF9ZbmFuMl9LcU0zMTkxSXZCUURrT3Z3Sk1MSnZQQQ?oc=5"
+        },
+        {
+          "name": "Google News: U.S. Stocks Are Mixed; Investors Await Inflation Data - TipR",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVpscV9RUUNEbHY2R3RZZ1NzWFhteGNYUDl0dTFXc3RoVFZnRkQ3R3hHN0p3R243cU1sbmpieVh5Mm45SGlVenFoZ2liRHZfMmFBcmpmRkFQLTdRRUNCVnhZQXFSTTBRR3lsenUzWTZaY2t0VGFENS03cVkyZGNZMnFqTkdyV0FW?oc=5"
+        },
+        {
+          "name": "Google News: S&P 500 Set for Longest Winning Run Since October: Markets W",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5"
+        },
+        {
+          "name": "Google News: Gold price slips to near three-week low as rate-hike bets li",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVRqcFQxcmhMQ05HWTBkeVFqc3JVcFNlWWJSUWszN0xQMlRPdzRYMzFfbHNGdGRIYW15TE11Q1JFZVdVLW1IUlJQTjN0Ri11eThrWlVpTXhKak9pTlBtMl9zX21HSnRONmlNX1ZILXBnQ2w3Rm9KNXpxQUgtM0xMX1VsUHM5TF9EUUFXdEJIaURnd1YySXRsdlY3VGMwUQ?oc=5"
+        },
+        {
+          "name": "Google News: A Fed Official Estimates Core PCE Inflation Rose to 3.4% in ",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CWGljYWFyTFN4Y1JMdnFnR2hWblptaFNCMk5mY1NLVE1OR2pyX3gyLTl6YkNkaGJqcnFCeWx4UXljTHdRNFk3SDh1aEswQmV6NFZlQUdWNnRWXzB0SWluQ3R5OUVqYzQ5TW9vMXNrbVhTUUozbTM2bkI1Zw?oc=5"
+        }
+      ]
+    },
     {
       "id": "7913d884d2b6",
       "publishedAt": "2026-12-21T07:00:00Z",
