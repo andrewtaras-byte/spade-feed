@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:35:07Z",
+  "generatedAt": "2026-12-21T01:16:01Z",
   "nasdaq": {
     "values": [
       24579.4296875,
@@ -33,7 +33,7 @@
       24420.1796875,
       24888.1796875
     ],
-    "caption": "The Nasdaq Composite rose 1.92%, while headlines highlighted inflation and consumer sentiment as upcoming market focuses."
+    "caption": "The Nasdaq Composite rose 1.92% amid reported Wall Street gains, while inflation and Nvidia remained cited risks ahead of a key U.S. inflation report."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,33 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "2853dd32ec8d",
+      "publishedAt": "2026-12-21T01:00:00Z",
+      "section": "hourly",
+      "label": "U.S. Market Data",
+      "title": "Markets Look to U.S. Inflation and Growth Reports",
+      "body": "U.S. markets enter a Christmas-shortened trading week after Wall Street recorded weekly gains, with stock futures rising and Asian shares higher in early trading. Investors are focused on the U.S. core PCE inflation report and final third-quarter GDP estimate, identified as key releases this week. The inflation reading will provide a fresh measure of price pressures, while GDP will indicate economic activity; both can shape how investors assess the economy and financial conditions. The positive market tone follows Wall Street’s recent gains, but coverage also identifies inflation and Nvidia as risks. This leaves markets balancing momentum against concern about incoming U.S. data.",
+      "uncertainty": "The actual core PCE and final GDP figures, and the market response to them, are not yet known.",
+      "sources": [
+        {
+          "name": "Google News: Asian shares rise, inflation and Nvidia remain risks - KLSE ",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUo2VVVabFVjZlp1TWNMU19WVlFnOGVra1VUeVl0ejdobTZFZ3Q0TThobGpncXV0dDJ1dUM2YjFORnBZVnB2NzhoWWcza1lqNzNZcVVBSDR4dDl4bDlOLTlTSmR0NXlyejUyTERFM25VckIxVkszcnhhME0xRmFEcjJyOGZ6a2ZYNGNWd3I1QVBsVjgzdjlRQWZEMEFiVHVBdlRv?oc=5"
+        },
+        {
+          "name": "Google News: Asian Stocks Track Wall Street Gains Ahead Of Key US Inflati",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNN0gwT3EtM1VKSERYamZxT1dYTFNhVHptdkMtenRpR0pBSnJ2Nk5SZDJzVXFVbmx6U05BdnFPTEtSZXMyMjNXdjQwemltMlRQczBRWktaUm1LNnY5d0JpVjBxMHYwRy1PSUhiYVB0TllNaW40Q2NiLWJqeWxQTFFtSlAxQmNpbG1Uc0o3dWtYOGJjZUNHQVoybmllVGJobHE5dzZodEl2MU03UDV4Y1UwVkxrM0Z5ck5DZlkteXdtRkFvaWt6aWt4bXdTX1M5NDZ6YVhHcnhLckw2VFJFMlZVVEphNjFRLWNaaUJSX2c2YnoxNHlCdXd5aDRuaVpneEZNM1lsZGpEWi1tdm9WQUtRamVpemc1dmFQdlNWZDVaTl9HcWRWeXpUeHotOXVHS0o2aDVkWURWYklkb0M3OURFaVQtQTF1UHFreE1v?oc=5"
+        },
+        {
+          "name": "Google News: Core PCE, Final Q3 GDP Headline Christmas-Shortened Trading ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80YWtQR3pXV0RlLWpFcXltTk9ZMmtnaWdCSzVkdTEwRFU3ZmJkSTBRUG82ckdHZy1nci1vZUJpUm9WYWd2dmRVWUtiWnlLUHVlZHpQT19ia3VEOEtwVjA3QjBzbVkxS3JxU3lybEt6NDFYZjN5eEE?oc=5"
+        },
+        {
+          "name": "Google News: Stock Futures Rise as Wall Street Extends Weekly Gains - Per",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44NFhmakNEb0xfUURnSTMxeFNVcTVfTGozZXcwRDVOelRfTFFhMkFnWU5kZjBMV1RmWjEyc29HcXBfMHJVNjh4MFllZFp1V3JFN3l6dkdtSDE1SmVqQ3BxQVJ4bjJkV2w2N0xrUndWbw?oc=5"
+        }
+      ]
+    },
     {
       "id": "5ea47e58d560",
       "publishedAt": "2026-12-20T21:00:00Z",
