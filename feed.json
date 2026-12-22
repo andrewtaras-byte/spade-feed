@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:33:14Z",
+  "generatedAt": "2026-12-22T07:31:10Z",
   "nasdaq": {
     "values": [
       25253.140625,
@@ -31,9 +31,9 @@
       23448.5,
       24420.1796875,
       24888.1796875,
-      25017.283203125
+      25017.279296875
     ],
-    "caption": "The Nasdaq Composite is up 0.52%, with headlines pointing to technology strength and debate over AI spending, alongside attention to inflation and interest-rate policy."
+    "caption": "The Nasdaq Composite rose 0.52%, with headlines citing wavering AI momentum and semiconductor-related pressures in Asian technology markets."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,83 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "7b0b6f022847",
+      "publishedAt": "2026-12-22T07:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Inflation",
+      "title": "U.S. Stocks Extend Winning Streak as Investors Await Inflation Data",
+      "body": "U.S. stocks have posted another gain, extending Wall Street’s longest winning streak since October, according to The Globe and Mail. Meanwhile, Asian equities were mostly lower as investors watched upcoming U.S. PCE inflation data for clues on Federal Reserve policy. Silver prices also fell as markets awaited the release. The developments place U.S. inflation data alongside recent equity momentum as a focus for financial markets. The report matters because it may influence expectations about the Fed’s policy path, which investors are monitoring across asset markets. It remains unknown what the PCE figures will show or whether they will alter those expectations.",
+      "uncertainty": "It remains unknown what the PCE figures will show or whether they will alter investors’ expectations for Federal Reserve policy.",
+      "sources": [
+        {
+          "name": "Google News: US stocks roll to another gain and Wall Street’s longest win",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUm9KcHJpRWNFRnlEbWxDZjN2WUhVNXBBZ3dJbVB6cGc1RTN6TWxBQ0pPYU9Tbk5QTEM3VzJHa1Z1ajFpNS1yaUFVd212b25Va2VNQmdGS2JPTjRnejVPLVVYZ25UQ2ZZS0VyQkZFWmhtaU1RU1VKMXBiSkZEZXZpaFBub3d5S1VrOTJ4RlZrWDRuay1ZcXJiREFkSzV6NHdSZ21ST3ZaSnV2bktGczhkMGxrbU5mNEtXNU8xOTQ5Nk1RaExCc2lCZzN5aVl1eVpqLUFvNVQtUWlnTXl4WGw5bURycXhHb2hiLXd6MEtUWjNNaHlSLTh2cmJ6Qmt6eUVsb09JV0RR?oc=5"
+        },
+        {
+          "name": "Google News: Asia equities mostly lower as investors weigh RBA minutes, C",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOclpnQ3R2RlJuNFVncVYxQjExTDRhbGVYNmFmRWtEWUFueDNYMDZHLUJTNUFjQ19FN0JyQURHZHNjemNTZHhDb216M1FRdi1sOGY3a3VYRGRidUJETkEyMmNWYzczMF9vM1pYb043aXFGUTV0NGl6TzlMOW5zRlF2S0w2Q0tDZUxQTFVUU25HYkhNNjRwUXNZZDhkRUpOZ0puR1VVbUtwQl92UDlucTdEVEl1MXJ0NEVUSEkyNU95MXBCMlBLUXdv?oc=5"
+        },
+        {
+          "name": "Google News: Silver Falls As Investors Await Key US Inflation Data For Fe",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMURXb3dnak5RRDJUNV9pV0VGM010WjlYTzRtUHFCYVAtV0dvX3NnZnMtVmlwcmc4d3M3X21tUF9kRTFhLXh4TDB3OXpOb0Z0OEdUaHozT0tsX0NwWUdqVENuUkFlUFJVa1VnVlpCZUJsZE9zb1pnbllxYUtKUjh1R3R5NldwbVlYV1ZNcUI2VTNfTldsLVp5R1VEX0lfQUNtYXg0VlllZGp2UFRuRlAtTUpPMTBEQnlmdy1vSjd2ZnZoYWxRTWx0T3dxVElhN2c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5f8e0470a507",
+      "publishedAt": "2026-12-22T07:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption and Markets",
+      "title": "AI Spending Drives Business Adoption and Market Attention",
+      "body": "Recent reports show AI moving beyond investment into commercial use, while markets weigh whether spending can continue. One report says AI investment nearly doubled this year, but investors are bracing for a slowdown in 2027. Company coverage describes TechnologyOne as turning AI into revenue and says accelerating AI adoption is driving Palantir earnings growth; Palantir’s chief executive has also signalled growth without additional hiring. These accounts point to businesses seeking both new sales and productivity gains, although the headlines do not quantify AI’s overall contribution. Demand for data centres and related infrastructure is also influencing market attention. Macquarie Technology shares rose 3.6% as investors continued to bet on an Anthropic data-centre deal in Sydney. Another report said Vistra shares rose 6% after Amazon’s 20-year nuclear-power deal, alongside a 1% rise in Nvidia shares. Together, the reports show investors tracking AI-related software, computing capacity and energy needs, while questioning the pace of future investment. The market response reflects expectations and deal speculation as well as reported company developments, not proof that spending will produce durable returns.",
+      "uncertainty": "It is not yet clear whether AI-related investment will continue at its current pace or generate sustained revenue and productivity gains for businesses.",
+      "sources": [
+        {
+          "name": "Google News: AI Investment Nearly Doubled This Year. Investors Are Bracin",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNk5KcG1xT2tnc3pOZzRGclRyMm5fb0pKRHZfUm9fc0FidVBCVGlVdHFEb1d5NGNJdndKYUd0amIySmc5YTl0dFdzOUQ1X0xxZjNSemhGWUtndmVfNTBrQV9HZEtra2JCbXNTYV9CTGVtTWw2blB6MXpkM1QtaFR6bjE3SC13Q1R1U1lmUEFLTWluY0dwb2hHYjdKOTk4bmQtUk1fVG1JTDJCY0NhTkJaTDNSMXRZbmZTVXQ0?oc=5"
+        },
+        {
+          "name": "Google News: Macquarie Technology Shares Rise 3.6% as Investors Keep Bett",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZVhFT1dTZDBUYmN6dmUxZklVMy1oM2xsa0p1WWUwU1AxSEdOekxUcFdQbm1GdXVkZUg2aTRhNi03VGhqc0dWdkVESkRtSlNQTWMtRGRQSlppZUYwc0N1aHpUMzVWTm1QcnpIVzJmVzJpdHJraExQRkcxeDNNRUw2YWtINUJ2bXlNakJ0R0dLSWJ5bjg?oc=5"
+        },
+        {
+          "name": "Google News: TechnologyOne (ASX:TNE): ASX 100 Enterprise Software Group T",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVRlN1lsaXBjcExFVDA0dnNTUmdGUFJaend4OGFhcFhObzY0MFdPSlVSOFVLbWtmWHkzVmZ5QUNpYW1ac1Axc0o5c1BtTGxwRUdmNnE1NWJSeU9MU2lpeG1NU3BrU0RELVU5aVFfM3V4dm9zeFRGRnROWmFyY0M0cXNfS1hRT0kwNEdEZGktVVRRZGJ6bjk0dlgxaHpGb0F2c0xsZlJWVDVxZ2hjX20xaFdBOThvSElCLUlXYWJoeHZLaXJiek5DTEVSYUZ2UDR0?oc=5"
+        },
+        {
+          "name": "Google News: Palantir Technologies Inc: Accelerating AI Adoption Drives E",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUGxBc3B2SG8yV0JmTFlhc0NVQzRGbi04eF9uN1NJSVFOS0MxMU5hRGFkWlVONWhCQWpVTHZlbXh0dXNSVUdiVThVUDdUU3FwYklhbDNHcVNENXJQamtTR25YY0c0d3RzNExiZTU5aDF3VjVlSENNY3N0QWZLbXVpNHlfNERYUjVWSndSdEt2Zk1oRHI2enp0eUlON1FuY3hfdjROWkppRk83Mlg0Rk1CNjZ3Wnd2ajYyYkxPbWZ3TnI4eXFRQW5fbjRxb2ZjVUlrRTV4V3Z6UTE5dTVnNFN4dVFWcElNRHktX052aU80QTZpT292bmZzQ3hER3RyUQ?oc=5"
+        },
+        {
+          "name": "Google News: Palantir stock gains as CEO Karp signals AI growth without h",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUk1kS1g5Y2VWQkVKUHp1ZkxjTUQzNnpSR1BzdVdnUWNscEdjS1F5WWRHc00zRGY5UWU5MU1ZVExjLTZxVEpfYVBKNzdUcWQ2cG9TLVUtLVJhMW5JcFhQbHpHVndDMTdrQkpQcFBLVS16aEJiSnJNU1lZdzFDZUxfdGp6aXJDWVlwbDVCWlBOMHpIRzdCbE9VMW9FRE9jVHlTNGlZZlhKSS1SQ0hyRU5LZUxXdnFEcVRRRmk3d2lkUQ?oc=5"
+        },
+        {
+          "name": "Google News: Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkVScGxGZGtnR0RBcFRIUk9TRTRPNWFBSkxtdThIbWNKNkNYSk9fNUJHb2szekNXUW1TWWlTTGRxcm85cUVWblc0N1U2ckM5SVN1WlRjVFpmcHNYWDVqRVcwQkp1Nm5NR2JmR1ExYzY3NXpVRG1hRWpiZUtON0x1ZjJ3SzktV09ndGxoYmIwQkliYjljaC13X00yckJFbzVONElqR1k0ZXRleHpiNExkTW1RdE9EQl9qMmNr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cfa84a7595e2",
+      "publishedAt": "2026-12-22T07:00:00Z",
+      "section": "jpm",
+      "label": "Capital Requirements",
+      "title": "Fed Holds JPMorgan’s Capital Surcharge at 2026 Level Through 2027",
+      "body": "The Federal Reserve will keep JPMorgan Chase’s global systemically important bank (GSIB) capital surcharge at its 2026 level through 2027, according to reports; Bank of America is also covered by the cap. The decision leaves the additional capital requirement for the two banks unchanged next year rather than allowing it to rise. For JPMorgan, a stable surcharge provides more certainty in capital planning and reduces one source of potential change in how much capital must be held against its activities. That matters to markets and businesses because capital requirements shape banks’ balance-sheet flexibility and capacity to support lending and other financial services.",
+      "uncertainty": "The reports do not specify the surcharge amounts or how the cap will relate to forthcoming rule changes.",
+      "sources": [
+        {
+          "name": "Google News: Fed holds JPMorgan, BofA capital surcharges flat through 202",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclFMa29ydGFZaVFLYVRtLVRkemxhOUMzLXNyd0FCNG1rdXVZT2h1TnQ3UGtLVGxNMDBaa1RTXzBocHliaGxVblk3ZS05TnhBZ2hhdXBYbzM2U25GdkYyd3R6cndxdDdweHNnOVVrSGFDSGVhMVFFaWMtVExUTzFnUjNEMWFXSjBwMHkwY3ZDb20zTUdLY09sOVNhdC0wRHBjOXhmTTNIRjBvNVdIUGg4WjlBNEc3OUc2?oc=5"
+        },
+        {
+          "name": "Google News: Fed to Cap Next Year’s JPMorgan, BofA Surcharges at 2026 Lev",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUgybUNwbmwxYURsUlY0cXVpSmk2V3pnYVNhSmVoRUhjZnNCaENIVllJcmhSUEhGUndrWkRoTjdPNmpvNldWWElyVUVHNXhlSXJYV0ZuczUwV3JlRjJwRzdsRWFWWTg1NFdtTFNtUHdXM0U3NDZOeW5XTEpmeGhUSmhEWFJHcTltVS1PUnRvMmxRSDJsVTlxY0lzUUNEcUd6MXVQckdPZjdoWFUybUdreDBHbw?oc=5"
+        }
+      ]
+    },
     {
       "id": "fc26e3b29496",
       "publishedAt": "2026-12-22T00:00:00Z",
