@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-22T07:31:10Z",
+  "generatedAt": "2026-12-22T15:52:13Z",
   "nasdaq": {
     "values": [
-      25253.140625,
       25065.869140625,
       25466.189453125,
       25366.08984375,
@@ -31,13 +30,13 @@
       23448.5,
       24420.1796875,
       24888.1796875,
-      25017.279296875
+      25017.279296875,
+      24699.541015625
     ],
-    "caption": "The Nasdaq Composite rose 0.52%, with headlines citing wavering AI momentum and semiconductor-related pressures in Asian technology markets."
+    "caption": "The Nasdaq Composite fell 1.27%, with headlines pointing to a broad technology sell-off led by chip stocks, including AMD, Nvidia and Micron, amid China export curbs."
   },
   "jpm": {
     "values": [
-      342.0799865722656,
       342.07000732421875,
       343.3900146484375,
       342.82000732421875,
@@ -66,13 +65,13 @@
       292.010009765625,
       300.8999938964844,
       304.2300109863281,
-      305.92999267578125
+      305.92999267578125,
+      307.05999755859375
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      545.1799926757812,
       533.1599731445312,
       521.1300048828125,
       523.0,
@@ -101,11 +100,31 @@
       422.2900085449219,
       439.20001220703125,
       452.1499938964844,
-      458.760009765625
+      458.760009765625,
+      459.10009765625
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "fffe14a21bf0",
+      "publishedAt": "2026-12-22T15:00:00Z",
+      "section": "hourly",
+      "label": "Market Developments",
+      "title": "Chip Export Curbs Pressure U.S. Stocks as Consumer Confidence Falls",
+      "body": "U.S. stocks came under pressure as chip shares led a broader technology sell-off, with reports attributing the decline to new U.S. export curbs affecting China. Nasdaq-listed chipmakers including AMD, Nvidia and Micron fell, reviving concerns about trade restrictions and the outlook for technology companies. Separately, U.S. consumer confidence declined in December amid the stock-market sell-off. The developments matter because export limits can cloud expectations for chip businesses, while weaker confidence adds to uncertainty about household sentiment. Together, they put attention on both the technology sector’s exposure to trade policy and the resilience of the consumer backdrop, two factors relevant to market assessments of economic and corporate conditions.",
+      "uncertainty": "It is not yet known how long the export curbs will affect chip-sector expectations or whether lower confidence will translate into weaker consumer spending.",
+      "sources": [
+        {
+          "name": "Google News: US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron s",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWNnaG1NdmdvN1ZIZGZrRzdCbnl1cEs5SThDWVBlZmVRMV9YWVMwX19TS05Fb1NCOExVZzdmNXpKa0ZHRXVNWU5aQWVjVlhHVm1zaXZZVHQ4WXI1NWxWbEpuLTdNd1pjdmFyYmNtUU5ZNGlIZ1VWdm9Rc0NvZndseXRxbGRSeXR1Vkg2UzlTNXk3aWdNcERjeE9oYUN3OFppclRjYWx0TjJsYXozcGJKTm9CNmNJQWlYOFBpeFJQbnl3d1VSZ0xn0gHMAUFVX3lxTE9WM0FZeS1wOUsxZEwzWWhHNllaU19rZFkydEUzV1JkVFRJVE43dENsQ0tyVzFKQm9icjVfOFlNanRkR0taVlQ0cTZSTHNvdzJyaEZxUlZ1azFkemFXN3Axemw3QW0yT09sdG9xZi1kanJ2ZXNPczZKU0J3d1J3ZW5nVThMNlRDdWloTUdlZndDY1B3LWFLTDB1MVAzcUFtcGJFcnJxdWYzS3BnQ3Q2a1ppbDYybnhRQ3FBa2QwYlB3ZGwyUklyM0psZ0pHRw?oc=5"
+        },
+        {
+          "name": "Google News: US consumer confidence falls in December amid stock market s",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5"
+        }
+      ]
+    },
     {
       "id": "7b0b6f022847",
       "publishedAt": "2026-12-22T07:00:00Z",
