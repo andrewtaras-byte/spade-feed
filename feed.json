@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:54:14Z",
+  "generatedAt": "2026-12-22T00:33:14Z",
   "nasdaq": {
     "values": [
       25253.140625,
@@ -31,9 +31,9 @@
       23448.5,
       24420.1796875,
       24888.1796875,
-      24974.470703125
+      25017.283203125
     ],
-    "caption": "The Nasdaq Composite rose 0.35% as investors awaited inflation data amid mixed U.S. stock trading and divergent moves among technology stocks."
+    "caption": "The Nasdaq Composite is up 0.52%, with headlines pointing to technology strength and debate over AI spending, alongside attention to inflation and interest-rate policy."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       292.010009765625,
       300.8999938964844,
       304.2300109863281,
-      305.75
+      305.92999267578125
     ],
     "caption": ""
   },
@@ -101,11 +101,34 @@
       422.2900085449219,
       439.20001220703125,
       452.1499938964844,
-      462.2300109863281
+      458.760009765625
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "fc26e3b29496",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "section": "hourly",
+      "label": "Equity markets",
+      "title": "Technology Shares Extend U.S. Stock Market Rally",
+      "body": "U.S. stocks extended gains for a fourth consecutive session, with technology shares providing a key lift and the S&P 500 reaching a two-week high, according to market reports. The advance is notable because it came despite reports of Treasury yields near 5%, which can compete with equities for investor demand and contribute to higher financing costs for businesses. The move points to stronger near-term appetite for shares, particularly large technology companies, while also showing that elevated bond yields have not prevented the recent rebound. For businesses and investors, the combination keeps attention on whether equity momentum can hold alongside borrowing costs.",
+      "uncertainty": "It remains unclear from the reports what specific developments drove the technology-led gains or whether the rally will continue.",
+      "sources": [
+        {
+          "name": "Google News: Wall Street Rises for 4th Consecutive Day on Tech Strength; ",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KMU5mQ1FVamhQRmh5WmZzN3hieGNEYUZ5OFd3T1dlN0RuYUp3N29fWGZpMHZESlhQWl9YenlkUnRIRngyal9fc2JxcWpWZ25QS2d2bFE5QkVMUkhjTzhHWG9sSWlKNmtuZTVUa21n?oc=5"
+        },
+        {
+          "name": "Google News: Big Tech lifts S&P 500 to a two-week high despite 5% yields ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2p2NHAxTVlEeFNSMzdlTXk5OV9yRnQ4S0tfQXlmblFnVElsU0pmQzg2RUV5SjNLZXZxVzcxUWtXdG9TSDBGdm5Nd014YmhzeFZxVGRrUXJ5UlJmeWxJUTdqTmVXYnh4UWRvc1hKTnB2cW41TGdiejU3dmQ5OWh6emNJY2VrbXExeUV0SHJ1cllXNTBYaEZ4WnpBSkZ2UXRibU95M0NPaEtEQll2Z3pkdFhjcGF4ZHVRMUc0ZEIzMnI?oc=5"
+        },
+        {
+          "name": "Google News: U.S. stocks roll to another gain and Wall Street’s longest w",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZmJic2cyY2NHWE9RbEkxZGlRd2FsTmYtZjZFUUszcmx1MEo3QnQyOHg2MWhUR0JnVVg2bWpmMHZnWU5iZkdESlNmSk1qV3NWNkFZTmd2SHZZQ2NqVXdpMXhVazRPTnk4TGQwZFJHNXUtQUhVbXZEdVdIS05ORUdhZkZwU19KQzltLXVubEFEam4xVldpV2JrcVBzTjFITzdmNkFnVEtOS2t5UElkTnRFMUpFUlA0cHREbFdUc3Q3R192cEVhbTJrZGdHVm10SG9LZXc0di1PZ0dEQ3g4bHBEWk1hUlptdVgw?oc=5"
+        }
+      ]
+    },
     {
       "id": "75157f0731fb",
       "publishedAt": "2026-12-21T17:00:00Z",
