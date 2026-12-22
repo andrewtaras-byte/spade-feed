@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:52:13Z",
+  "generatedAt": "2026-12-22T21:27:16Z",
   "nasdaq": {
     "values": [
       25065.869140625,
@@ -31,9 +31,9 @@
       24420.1796875,
       24888.1796875,
       25017.279296875,
-      24699.541015625
+      24745.98046875
     ],
-    "caption": "The Nasdaq Composite fell 1.27%, with headlines pointing to a broad technology sell-off led by chip stocks, including AMD, Nvidia and Micron, amid China export curbs."
+    "caption": "The Nasdaq Composite fell 1.08%, with chip-export curbs and an Nvidia downgrade cited as pressures on semiconductor stocks."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       300.8999938964844,
       304.2300109863281,
       305.92999267578125,
-      307.05999755859375
+      307.5
     ],
     "caption": ""
   },
@@ -101,11 +101,30 @@
       439.20001220703125,
       452.1499938964844,
       458.760009765625,
-      459.10009765625
+      458.9100036621094
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "bf6a4304cfa4",
+      "publishedAt": "2026-12-22T21:00:00Z",
+      "section": "hourly",
+      "label": "Consumer Confidence",
+      "title": "U.S. Consumer Confidence Falls Sharply in December",
+      "body": "U.S. consumer confidence fell 10.2 points to 92.2 in December, its largest decline in five years, according to reports. Concerns about jobs and persistent inflation were cited as weighing on sentiment. A weaker confidence reading matters to businesses because household expectations can affect spending decisions, and it gives markets another indicator to assess the outlook for consumer demand. Separately, U.S. stocks declined, with the Nasdaq down more than 1% amid reports of chip-export curbs and a downgrade of Nvidia. The confidence data and the technology-sector selloff point to distinct pressures for markets; the reports do not establish a direct link between them.",
+      "uncertainty": "It is not yet known whether the drop in confidence will translate into lower household spending or persist in subsequent readings.",
+      "sources": [
+        {
+          "name": "Google News: US consumer confidence plunges 10.2 points to 92.2 in Decemb",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlpXNjhsY3BGVW5FdGJXTVdseHZXcDZ1V1pkM1NhVXVpc2t0NWRKVDBuSGp5Z1lNZzhRZ3ZEbGY2SmJVZ25LcVF1MWRwY1RYaXZBOXpLQ0tVeGI3WTNhdlR0TTJTRnZVcHNDODZyT05UWmJBZ0hJQktZUHZIVEZ4NGNGSks0ZnVETXNKZlFxeGc1RUtnVlJsYjFNd3RaYk1DbndlS0ZJdmhBMUxCTWgyd0dfTVM5Q05INzNyWGFvRXEwYmtJWUlZ0gHHAUFVX3lxTE1iWlc2OGxjcEZVbkV0YldNV2x4dldwNnVXWmQzU2FVdWlza3Q1ZEpUMG5IanlnWU1nOFFndkRsZjZKYlVnbktxUXUxZHBjVFhpdkE5ektDS1V4YjdZM2F2VHRNMlNGdlVwc0M4NnJPTlRaYkFnSElCS1lQdkhURng0Y0ZKSzRmdURNc0pmUXF4ZzVFS2dWUmxiMU13dFpiTUNud2VLRkl2aEExTEJNaDJ3R19NUzlDTkg3M3JYYW9FcTBia0lZSVk?oc=5"
+        },
+        {
+          "name": "Google News: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade ",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMkNMbXZzaGttbG9fR0FVek51bTljRnhkZFFPZzBUNFdnVXZmMFNhdDRDNk9JOWRLMDZiLUhhWHRpTlNpdjJSWFZzT1FDYno2YjdydmZodXlYVVF0eElOVWtWSU1hZnBJTHFPd0Vsd3pnNnlFRVZQLTBBQnRUOUV1OWpVX0g1R3NXUjFIS1E4R19OXzlOQnhzZi1kOWQ4N3htOWdycE1Gbjgya0c1NTBicXRPX0FZZXRHMzQxb3czbHpsTGhOTU1DeDJlMXRiMmtEU0xqQ21uY3RGT0FmNUg0adIB5gFBVV95cUxQT0FPTWZlT28xRE1odUh3emJKWmtVTUMzNzFfZWFBN3ZhaU93VDdEa0YteUpibXcyOV9PNHZ2c2FCQlhNVFUtM2FtdnA1UFNFbm1DY1o5bDVmQ25tQl9WeFI5SXhxUzVzMXBfYU5aaWJROXdHeFU0N0ZEZFRoMG9WT3pPQkNCd09PUVRuUWh6bTRIMDNVSm0tOG9TZzZlLVJMa2s0TXRCN2pxeGNEX3Zwd25IaDBWSjdCZ3JvcjJsdzh1ZzhCVHF2cXp4OWtPNnVzUDJvZklGbWJ0TGNkeERZTk4tam5VZw?oc=5"
+        }
+      ]
+    },
     {
       "id": "fffe14a21bf0",
       "publishedAt": "2026-12-22T15:00:00Z",
