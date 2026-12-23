@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:15:38Z",
+  "generatedAt": "2026-12-23T21:57:07Z",
   "nasdaq": {
     "values": [
       25065.869140625,
@@ -31,9 +31,9 @@
       24420.1796875,
       24888.1796875,
       25017.279296875,
-      24841.9140625
+      25028.962890625
     ],
-    "caption": "The Nasdaq Composite fell 0.70% as persistent inflation pressures strengthened expectations of another Federal Reserve rate hike."
+    "caption": "The Nasdaq Composite is nearly unchanged, with Nvidia-led gains offset by caution over inflation data."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       300.8999938964844,
       304.2300109863281,
       305.92999267578125,
-      308.2323913574219
+      308.989990234375
     ],
     "caption": ""
   },
@@ -101,11 +101,34 @@
       439.20001220703125,
       452.1499938964844,
       458.760009765625,
-      457.6600036621094
+      460.2099914550781
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "287b5001311b",
+      "publishedAt": "2026-12-23T21:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Inflation",
+      "title": "U.S. Stocks Rise as Inflation Fuels Rate-Hike Bets",
+      "body": "U.S. stocks ended higher, with Nvidia helping lift the market, but trading remained choppy as inflation data prompted caution. The dollar gained and Treasury yields advanced as inflation and growth readings reinforced bets on Federal Reserve rate hikes. The mixed response shows investors weighing demand for technology shares against concern that price pressures could keep monetary policy tighter. That tension matters to businesses and borrowers because expectations for interest rates affect financing costs, while changes in major indexes, yields and the dollar shape financial conditions. The session offered no single market signal: equities rose even as rate-sensitive markets reflected a more restrictive outlook.",
+      "uncertainty": "It remains unclear whether the inflation and growth signals will lead the Federal Reserve to raise rates.",
+      "sources": [
+        {
+          "name": "Google News: Wall St ends higher on Nvidia but trade choppy as inflation ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+        },
+        {
+          "name": "Google News: Dollar gains as inflation, growth data back Fed hike bets - ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5"
+        },
+        {
+          "name": "Google News: US Treasury yields advance as inflation data keeps hike bets",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDVEZ2FZeVZyZWMtUjJtdzFBOTBTR0Y1RHhnMGRJOHdoUThJMlgtVEc2MUlORDJudkVEbE8wRVlXNEpWRjZ3a1F5emFRWnRQRF9OVlBhbkg3Z0tsazNSc2hFMWQzWFBhaHNLSVBGYlozNkI0LWVnUTZCT29PTnZqZDNtLVhxZW9TRXEtWWZEcXlWT3l3RHBZdXdyZmxBb0FNTkJSUmpOTks5Z0RCMEJfaVY2UFl1N2hFdkJR0gHAAUFVX3lxTFBoR2cybXM1dFNtYXFEZi1WbWxSeEpMUmRjOUVlT0Nib3RPSi1RekMwT2FjTjR0UHFVLS1NME1TX1hJWFEwQnpoS09pUW53b3UxVzFJQW1PdHUxMElabVU3QzFSeVREblBwWXpkTEpYbEJoa2IxVkF3SXpNQzNnWWtCRFlfSVBCUHJvcVFOeTRvaUxiMjZNaDI0a1NzZEloQlo2TVE3UGdYZktydkRPSGpDYk9qRjNaRVNSRkh1M3pRUw?oc=5"
+        }
+      ]
+    },
     {
       "id": "5e75b5844182",
       "publishedAt": "2026-12-23T09:00:00Z",
