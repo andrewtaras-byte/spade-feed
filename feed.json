@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-23T02:17:48Z",
+  "generatedAt": "2026-12-23T09:56:43Z",
   "nasdaq": {
     "values": [
+      25253.140625,
       25065.869140625,
       25466.189453125,
       25366.08984375,
@@ -30,10 +31,9 @@
       23448.5,
       24420.1796875,
       24888.1796875,
-      25017.279296875,
-      24745.98046875
+      25017.279296875
     ],
-    "caption": "The Nasdaq Composite fell 1.08%, amid reports of a tech selloff and investor focus on upcoming U.S. inflation data."
+    "caption": "The Nasdaq Composite rose 0.52% as investors awaited U.S. inflation data for clues on the rate outlook, with chip-export controls also in focus."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,94 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "5e75b5844182",
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "section": "hourly",
+      "label": "Inflation Watch",
+      "title": "Markets Await U.S. PCE Inflation Report",
+      "body": "U.S. markets were focused on the November personal consumption expenditures (PCE) inflation report, with reports describing stock futures as higher or muted ahead of its release. Treasury markets were steady, while gold edged higher as oil prices eased. The data matters because investors are assessing inflation and the outlook for interest rates; a reading could affect expectations for borrowing costs and, in turn, asset prices and financing conditions for businesses. The varied futures reports point to an unsettled market response before the release. With the data still pending, trading in stocks, bonds and commodities remained focused on whether inflation will alter expectations for the rate outlook.",
+      "uncertainty": "It is not yet known what the November PCE report will show or how markets will respond once it is released.",
+      "sources": [
+        {
+          "name": "Google News: Gold edges higher as oil prices ease; US inflation data eyed",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
+        },
+        {
+          "name": "Google News: US Futures Tick Higher as Investors Await Key Inflation Repo",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdWhFTHZyaFJQN1gtRlpZYkV4VFUxWG5HZU1KQnlCNHdJVHhBR19mSVBwTXVIX1FJXzNJWXAwTVVyRVJ4TkRkOWl3XzFHVENkTzdXLUM1U1NmWjNzcEJTeg?oc=5"
+        },
+        {
+          "name": "Google News: Stock futures muted ahead of key economic data (SPX) - Seeki",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjZydzFaSmQtb2cxaDF1emZtTnRfYWFaVEMzLU9Kc0FuZTIzc0M0M1FNUzFIMjhfT20xNUdLenNrQk1VV25RNUtuNTZUS2Fob3ZRUktnVHRsRE4wOXBUNHlWOUh6TzR2WXlNOExTYVprTlFOOEhRZFp6dnJKalFTcDNvOGYxZUUw?oc=5"
+        },
+        {
+          "name": "Google News: Treasurys Steady, European Bond Yields Mostly Higher Ahead o",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHJfODJ2TDBuaDdZeXB0T0VSWDNyQmNQeHJlTmU5b2o3S2cyZk8wR2Y3ZVN3bElCYUpta0pKbm4yQWM5dVpRZ1ZRUjQ1RGdTVzFRV0pBbVJjN2FSOEZtZ3NXTjFOSHhWLXc1UUtxbFZza1VWaTduU2xseDJlVjRKYkIycTJIZTFZTGo1ODZrMnRXVG5kNWxnT0E2WFl1Y284UVV3OVZzVUJabmJ0WlVBNGV3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f5c1d2e5abd0",
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption and Markets",
+      "title": "AI Adoption Raises Questions About Business Returns and Market Value",
+      "body": "Recent coverage points to a widening business question around artificial intelligence: whether companies can turn deployment into lasting economic gains. A Times of India report citing McKinsey says AI investment requires more than technology and emphasizes change management, underscoring that adoption also depends on organizational implementation. A Policy Circle item describes AI adoption as reshaping the economics of the IT industry, but its headline does not specify which firms or cost structures are changing. Meanwhile, The Economic Times frames AI’s demand for power as a possible catalyst for India’s power and electrical equipment stocks; this is presented as a question, not evidence of realized market gains. Coverage comparing Salesforce and Adobe likewise reflects attention to how established software companies may compete in AI. For businesses, the central issue is whether technology spending, organizational change and supporting infrastructure produce measurable returns. For markets, these developments sharpen scrutiny of where AI-related value accrues, while leaving adoption outcomes unsettled.",
+      "uncertainty": "It remains unclear whether companies will achieve measurable returns from AI adoption or how those returns will be distributed across software providers and supporting industries.",
+      "sources": [
+        {
+          "name": "Google News: AI investment needs more than technology: McKinsey says comp",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWkE3aTdlRWtjSG5FcG13cDNVSVN3RVZhM3prMmdNWDdCbHBTNS1kaW5EUEtUNFBFMkptakVmU2FHWV9lc1JvRXlVNHdZeTMyZVpuS0I0dm54bERNb2ZST01FYVpOQzd5aDZ6em9Idl8yaHM4WnZ1T2F4czJrVTFYZjlPYzA3dXY2d25vdGNBbG5CODN2bnozY0Fhb1FCT3JYNmh2NlRJVjEtMUFXUzRJejgwejNnZXR4T3F0SHpGUlRzTHN3Yy1WeWhwdFdyRWdPLTdSbkhzcW81MW04TnE40gHkAUFVX3lxTE9uREdTYVNXc25hbzFUNlBJQmpjMlpuNHNkQ05DVHZBMVhOUGZMNE1lY1lXMXlKc1J6cmstWVYzbGlveDhEODZxLUo3TWlSV3Z0djI5cWVMemFDZVNsQmtneHVyRmRud09HWXg4bWlCT0ZqeG96aTF3U3paMjNnaWJabUVfOGtfZGVVMlpsVjlNaDJyaG04OS1UdGZlX3RfNGRJWEpRMWs3b09TRlk4aFQxbFU1blQzcGE5NnBmNzVwVkdTV01CbTNzVW1mMS1oRFM1Tk1sYWFwVHpNNDZzNUprQ01scQ?oc=5"
+        },
+        {
+          "name": "Google News: AI adoption is rewriting the economics of the IT industry | ",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82WmZoS05iZWQtQW5SdVN3OHZwSnkwNU1QN2o3enp0NDk2NjZNMDlPRFRxd18xUnRZZ29yLXVYSkdWTVZrQlZsTHNfRE04UjZ5SmtXd1haSzRDeUIwbm01c210YnZZYmd3RHhRdFFWZDhDeVFtTl9F0gF8QVVfeXFMTkx1LVlKWjBIa2Zsc283WkpmRGZTZW03eU16cW5kYmxKaWROb3ktbWNtY3hJSGVKb2xpUFVZbjdMcXZZNzRRRk1wVmt5cmFpYkEwRHhfRFR0cVFNVGo3eFRYRmVta0hEMlVUNUpDQW1MYWFtcUNJeHlzMWxfRA?oc=5"
+        },
+        {
+          "name": "Google News: AI is hungry for power: Can India's power and electrical equ",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSTY1QVF0ZnluWEZOSFYtaVIxZ1AwNFNlb0xYRi1fNG1tU2pXVnZmY0FOOGp1ZkFfelFGTGZfTmJ1SlRwWGxSZHNDQmU2TFd1b2FPWlUyNVhhNmhuUXFtUnAyU0ItLUN1Y1pKZTJVYVY3VTJtSl9qa0k1M19HeXBoMGF5Qi1lektBUmhHNzU5Y0VxNmJVZ3RpY3VLWEtCZ3pkWUJSRjM0OVY2MU1zbzFWSFhYNFFmc2Rvei1KeFdLdTlYVXp2Q0pSNDJwZVJhbUoxNEFwNkxlWDdoaC1COXVLUU13N2RjNW1PMDRRVmRJVEsweDVyNVU4NUVna2JDX0w0UmR30gGIAkFVX3lxTE96UzB2eEMxQVp1Nk92cjhHTDdibnJBcUdOUkZxU3hsT3A0QXZ3NnJmZVRxRXMtZHFrRVVWUXNnaVlNWkVvenpyRDlBZkV1Z2RFNUJhaXhVa21fSjhPUU1sWWlNd1ZfeGFmekZqa2daMGF6bnFwQ2drak12MXl4VnNNeVI1NWUzMkZ2MGdIS0p2Y0FEdHluWlVuWi1lTzdqWnNybXZCYlNqMjFXV3dzMkFCZTFHUUQ2c05GbDZieURxdjVSV3BlSFBnOUw0QjdaVUgxNlRQSktvT0duTjROWmxqOUg2bC1McUt1R0psdmV5ejhrejFoQkl5bFcyRVZERF9Qa3V1WnZrbQ?oc=5"
+        },
+        {
+          "name": "Google News: Salesforce vs. Adobe: Which AI Software Stock Has the Edge? ",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVd5bm14S1RCZXgwRU4wN3dCVno3SzVKUVRTT0l1cVR6WVBocGY4bVRldnlOcE01QlZxUndtUzFwUkl5d1BhV2x4TmZwbkozQTdvbzk0WEJFVVh6eDZiZ3ZoWW9xaXFMdFdxUVh6VVJqcDYta1dZczEtV0ZSWGxHcnBnd04tYTZUWXdYQk5BLU9UU3lmWExkWnJnWm1JaW1VbG1ZQUNRQXJsU3k3VEhFek5ZTnEyTzFyMHFOcW9DUE9SU3pNNmZPak5ZSndNdnFGWDRZUmhSMXpUdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "deb393c99b98",
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "section": "jpm",
+      "label": "Digital Payments",
+      "title": "JPMorgan Opens Kinexys Deposit Services to Japanese Banks",
+      "body": "JPMorgan Chase has opened its Kinexys blockchain deposit services to Japanese banks, with the service described as supporting cross-border transfers around the clock. The move places a bank-facing digital payments product in a new national market and gives participating institutions a route to send transfers outside conventional banking hours. For businesses that rely on international payments, continuous availability could make payment timing less dependent on operating-day schedules; the report, however, does not quantify expected usage or any effect on settlement times or costs. The development positions JPMorgan as offering blockchain-based transfer services to financial institutions, but the item provides no detail on participating banks or the product’s technical and commercial terms. These details matter to evaluate adoption and implications for payment operations.",
+      "uncertainty": "It is not yet known how many Japanese banks will use the service or what effect it may have on transfer times and costs.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Chase Opens Kinexys Blockchain Deposit Services to ",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQamEzNlVCbkNEWTVGMkpQVlQtRHBIU0o4bmRSM3dkcFFsMjZkRXVnZHlrRHZFZlJwSnpjbGZQZjI5X2tmSmdyUmpOWmJHU2xsT0JaNXBNamlNX1QwVDVFbDR4VFVJT291TUY5MWh4VzJUY1lacmt1NEdYVlJMcFV3bnEybkRBZWYtckE1a1FDb2dLWFlpMU9vSGtaUDlnWENJNU91a2VlMjJvcE5rdi1jdDhvZTRtVWFSXzQzZk8wTDdJOGRBZVh1alVnSDA0aVRxejdDQVJhREpCZjFBU2FqeGZQUkNRZ0laQnZn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d22d094f1b7f",
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "section": "msft",
+      "label": "Product Update",
+      "title": "Microsoft Plans Edge Password Sync Through Copilot",
+      "body": "Microsoft is preparing to let Copilot offer synchronization of passwords saved in its Edge browser, with the feature reported to begin in January. The planned addition brings credential management into Microsoft’s Copilot experience and connects the assistant with a sensitive part of browser use. For businesses, password storage and synchronization can affect how employees manage credentials and how organizations assess account-security controls. Administrators may therefore need to determine whether the feature fits existing policies before employees use it. The available reports provide no operational detail, so this is best understood as a planned product change rather than a confirmed shift in enterprise practice. Its relevance to users and businesses will depend on how Microsoft implements the option and how widely it is adopted.",
+      "uncertainty": "It is not yet known how the password-sync option will work, what controls it will include, or whether businesses will be able to manage it centrally.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Edge Will Offer Password Sync With Copilot - gHack",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWc2X0VLdFlsZEFIYzk1V0RfRjRHS08xR0xmc0duczF6WkZlV1hEM1Y3bmhDZjhZSTVfODNwZnFMTkVaUlMzNmJFR1ZTNl90bi1qZEstRVUyYm93ZUNCWkZyZmdVeE81Q256dXB1dzF0aWRBZlpYc0EyVVpNbnVJYV91ZnRYUGc?oc=5"
+        },
+        {
+          "name": "Google News: Copilot will offer to sync saved Edge passwords starting in ",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9icEFGM1poUS1uR0pnRFZ0OHphdS1VX01zelcwdnBVMjI1MHRhMHUyOXNWdFhKWGExN3l5WVBCRUR3TXdwT2tQM3M3UmVmdjlreUVEQ2JpeEluX0xCeWZROHNXOFRRM00?oc=5"
+        }
+      ]
+    },
     {
       "id": "ce47f84848ce",
       "publishedAt": "2026-12-23T02:00:00Z",
