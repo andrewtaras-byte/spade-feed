@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:27:16Z",
+  "generatedAt": "2026-12-23T02:17:48Z",
   "nasdaq": {
     "values": [
       25065.869140625,
@@ -33,10 +33,11 @@
       25017.279296875,
       24745.98046875
     ],
-    "caption": "The Nasdaq Composite fell 1.08%, with chip-export curbs and an Nvidia downgrade cited as pressures on semiconductor stocks."
+    "caption": "The Nasdaq Composite fell 1.08%, amid reports of a tech selloff and investor focus on upcoming U.S. inflation data."
   },
   "jpm": {
     "values": [
+      342.0799865722656,
       342.07000732421875,
       343.3900146484375,
       342.82000732421875,
@@ -65,13 +66,13 @@
       292.010009765625,
       300.8999938964844,
       304.2300109863281,
-      305.92999267578125,
-      307.5
+      305.92999267578125
     ],
     "caption": ""
   },
   "msft": {
     "values": [
+      545.1799926757812,
       533.1599731445312,
       521.1300048828125,
       523.0,
@@ -100,12 +101,61 @@
       422.2900085449219,
       439.20001220703125,
       452.1499938964844,
-      458.760009765625,
-      458.9100036621094
+      458.760009765625
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "ce47f84848ce",
+      "publishedAt": "2026-12-23T02:00:00Z",
+      "section": "hourly",
+      "label": "Markets and Inflation",
+      "title": "U.S. Markets Weigh Inflation, Oil and Chip Restrictions",
+      "body": "U.S. markets are balancing the prospect of fresh inflation data against pressure from energy prices and trade restrictions. U.S. stocks ended lower, with Nvidia falling 4.6% as chip export curbs and oil prices weighed on sentiment. Stock futures were steady after the decline. Separately, oil was reported near US$94 amid concerns about shipping attacks and potential supply disruption, while the dollar held near a 21-month high ahead of the inflation test. These moves matter because energy costs can affect businesses and inflation expectations, while export restrictions are weighing on technology shares. Together, the reports show investors responding to both economic data risks and developments affecting major industries.",
+      "uncertainty": "The available reports do not establish what the U.S. inflation data will show or how long oil-supply concerns and chip-export restrictions will affect markets.",
+      "sources": [
+        {
+          "name": "Google News: Dollar steadies near 21-month high as US inflation test loom",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0ZYUTNQcEZHQmxJaDVUTmtseTdKZFc3amk1RENQZzk3aUdGQjBNcnhVdXQ1NmIzZGtLRTBickpRMGJjWDNEMC1FYTZPclFvQXZORVdMb0RCR3J1QUpPWmxFUjBRLVVueG9kQXJ6UkdwcTl4b2Y2cExjdXp6OWhFQUQwZENYWVVyeDF1R0xpU3R6NUxraVR5QU52ampJaDg?oc=5"
+        },
+        {
+          "name": "Google News: US stocks end lower as Nvidia sinks 4.6%; chip curbs and oil",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObDZnNlhnYTNPQl8tX2lNSUlfT1VrYmZMcFk0YUkyRGlBbGUxS3NrT0t4V2NhUFNObnhja2FQQzAtMXFKdFRhdnlZOS1TanI1Wmx4UjJqQXVQNG51SGJUQk5USGRqRVlUbXJvUmdodmFCS25FRmVyRGN3OXFuVk1oSVlFd2c0OW1TVlZPeW54SVhWbUVJYnFHeUxvMTlSYzVRV0tnN3RoTFpYUHNBRFA5QWt3bnZzTU1HMlA1OG05Q0hPOFNJeFkwSWlOOEt1YTRLX1FHWHZUaUwzSHE2OGpQdFZReXlzbjVYOVB1X19zVGQ0bktTUV9n0gH-AUFVX3lxTE1BR1Zyd2ltWW5KVk9relhkZS02WU5iWXVXaU5TYms4UlE4OEV1ZmJITFV0dkhIYlhod3NzbWJIYjh3cUJhSWszUlBiY20wcldCOUVPN05wVDUtLTRBTDdvU09KcklVeXpOU0d2MWxMNUdzNE10M2hXVTczcGFQdmJyQmNkdnFsUmVmVk9vUWs0Qk9mX3k5SmZDQVROeXQtdnVFSFlBbWxHRlk1TExxdF85Rm9BOVUwYS0yN0dGZllfV0hTQ2ZjbTZXODFjRU5MbzVncGRWRkVHVTRPTGFKd2huWjl5OFY2ejNmYnRQTlowLWxtbHROUnF5aGtONW5n?oc=5"
+        },
+        {
+          "name": "Google News: U.S. stock futures steady after Wall St declines on AI chip ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2drM3BBNl93T0k2SFNwblRHZVRxUndQZmQ4bElOME9DdFFNSkQxaV9BSXIycVR6cTZoLURhSzRXV1g3ZmU1andIZWdVQk5lNU9XRUl3SmVzbFFJMTgtel9peU5hTHZ2MlRZLVZiT1loaF91eFJKM3lPenNXVzNLTVBrZ2JBeFhqb2NlYng4cjlhSXhwdXBr?oc=5"
+        },
+        {
+          "name": "Google News: Oil jumps, Nvidia downgraded ahead of more US inflation data",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjN0RkxLY2xUQ29uTDdqYlNUZVpBOFRYREd2TFVxV3k5VkNhLU1CYjFVbXdVM1VWbTQ4T3RyNkNMVElkSXNVaWZGQWp4WkcwczA0ek1EZUZBbXBUMVlGUF8zcEd2Y2xWVUNfWVdqcVliYW1nRzM0SnAwNDllSHV5b0VQUGp3bjdqdVE?oc=5"
+        },
+        {
+          "name": "Google News: Oil prices hold near US$94 as Middle East shipping attacks f",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnJoR2VzUFRPVWs3ZWduLWhRdkNoVTE0dEl4b3NBSTRXNUdVeURmb1gwTUEwd21BczU0UDVqSlVpWmFSX2kxOUtXYnRNdzF0XzJzcTQ0QVRTUEZqX1VKS05EOWdOaTFlTEZXcDFUYXM5SUtzRFNhRjlsWXlraW9pdW9rT1VuLUZ0SEhyNkdmQ2JuYmFBVW9IYm5hSTJtdHBFc0VOWDZRR0V2S0dSdUlHVzRpMWZPNWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f4679a17ed07",
+      "publishedAt": "2026-12-23T02:00:00Z",
+      "section": "msft",
+      "label": "Copilot Pricing",
+      "title": "Microsoft Reportedly Raises Copilot Credits Pricing",
+      "body": "Microsoft is reported to be increasing the price of its Copilot Credits pack to $250, with a separate report describing a 25% price hike. The headlines indicate a change in the cost of prepaid access to Copilot, but provide no further detail on which customers, plans or purchase terms are affected. For businesses using credits to pay for AI activity, the increase could alter expected operating costs and make credit usage and renewal budgets more consequential. The change also provides a signal of how Microsoft is pricing access to its AI services; the commercial response may matter as companies weigh ongoing Copilot use against technology budgets. The available reports do not establish the size of any effect on Microsoft’s revenue or customer demand.",
+      "uncertainty": "It is not yet clear which customers or Copilot plans face the reported price change, or how it may affect usage and demand.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft will raise the Copilot Credits pack to $250 - Brie",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemxTc0VvMmtFMU53M3VmREJoVW0yX0V0amdYQjFqdWtqNm8wQ3M2MHRzZUZNUC1wRHVsM1FsVEJ6ZGRmcDhIMnZnckVKMERhN1c1bldkTTk3WHdydXFlaTFoMDkzWHgyVU5xczBMZFh1VWdFLUpQUDlBbFhtUXljamxYSlM4bXhM?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft’s 25% price hike weakens case for prepaid Copilot ",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVW94d01nb05UNEd1N25fVTFXODZEOFpYejRMUmtZRzRaX2VpU3ZIYUZnWERDaDZUNWdOQmtjeGt4X3pBb1ZsSWFzRjAtUHhDaGlGUjl1cUZuVjhMS1lRTlYxdUJnT3drbHljSmdEVkhQeEhyanlpZW5UdkpRcGJyN0k3azEyaERnRmdHMUNTQ1A0eFRZZ1k5bmNvTVA4bjhBTTYzR2ZoaHc?oc=5"
+        }
+      ]
+    },
     {
       "id": "bf6a4304cfa4",
       "publishedAt": "2026-12-22T21:00:00Z",
