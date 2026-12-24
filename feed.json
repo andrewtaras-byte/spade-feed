@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-24T10:18:51Z",
+  "generatedAt": "2026-12-24T17:43:14Z",
   "nasdaq": {
     "values": [
-      25466.189453125,
       25366.08984375,
       25136.26953125,
       24509.759765625,
@@ -31,13 +30,13 @@
       24888.1796875,
       25017.279296875,
       24745.98046875,
-      25028.9609375
+      25028.9609375,
+      25159.88671875
     ],
-    "caption": "The Nasdaq Composite rose 1.14%, amid headlines citing an extended U.S.-China trade truce and falling oil prices, while sticky inflation and inflation data prompted caution."
+    "caption": "The Nasdaq Composite is up 0.52%, with headlines highlighting a broader market rise and the extension of the U.S.-China truce."
   },
   "jpm": {
     "values": [
-      343.3900146484375,
       342.82000732421875,
       346.19000244140625,
       338.2099914550781,
@@ -66,13 +65,13 @@
       304.2300109863281,
       305.92999267578125,
       307.5,
-      308.989990234375
+      308.989990234375,
+      311.8299865722656
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      521.1300048828125,
       523.0,
       523.8800048828125,
       517.989990234375,
@@ -101,11 +100,31 @@
       452.1499938964844,
       458.760009765625,
       458.9100036621094,
-      460.2099914550781
+      460.2099914550781,
+      464.2900085449219
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f3ecb32deb59",
+      "publishedAt": "2026-12-24T17:00:00Z",
+      "section": "hourly",
+      "label": "Equity Markets",
+      "title": "U.S. Stocks Rise on Trade Optimism Ahead of Christmas",
+      "body": "U.S. equities moved higher on Christmas Eve, with Wall Street rising on trade optimism and gains in megacap shares, according to Reuters. Separate market reports said the U.S.-China trade truce had been extended, a development that accompanied the positive tone. The advance matters because trade conditions and the performance of large companies can influence equity pricing and investor positioning. For businesses exposed to cross-border commerce, changes in the trade backdrop are also relevant to planning. The available reports describe a rise during a holiday session, not evidence of a lasting change in economic conditions.",
+      "uncertainty": "It is not yet clear whether the market gains or trade optimism will persist beyond the holiday session.",
+      "sources": [
+        {
+          "name": "Google News: Wall Street rises on trade optimism, megacap gains ahead of ",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
+        },
+        {
+          "name": "Google News: Stock Market Today: Dow Gains 333 Points, S&P 500 Rises 0.64",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSkxTS0lFQ09LZXNhMjVDTzA5bDlUOEQ0aVJHTUlUaWE0MFNadVBWQ0F3OXdkWllOY29NS3ZOZ3ZoOXBFZ0FoZmlfOVRXajN4SUNKS3dPVDQ2cElIb3h3TVNic05rSWtjQnFnR2pIWTdJdWxuMmdaNEtNc1FtMVN1SFNQNVFFbHJ0RV9FeHh3MldiS1BkR2lib2VGYjEzY2ZLTTFaR25mOXplZnhJUUNkQjBB?oc=5"
+        }
+      ]
+    },
     {
       "id": "d6cca0466bbf",
       "publishedAt": "2026-12-24T10:00:00Z",
