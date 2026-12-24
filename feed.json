@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:36:47Z",
+  "generatedAt": "2026-12-24T10:18:51Z",
   "nasdaq": {
     "values": [
       25466.189453125,
@@ -31,9 +31,9 @@
       24888.1796875,
       25017.279296875,
       24745.98046875,
-      25028.962890625
+      25028.9609375
     ],
-    "caption": "The Nasdaq Composite rose 1.14%, as AI stocks rebounded amid a broader Santa rally, with headlines citing Nvidia and a China deal."
+    "caption": "The Nasdaq Composite rose 1.14%, amid headlines citing an extended U.S.-China trade truce and falling oil prices, while sticky inflation and inflation data prompted caution."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,94 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "d6cca0466bbf",
+      "publishedAt": "2026-12-24T10:00:00Z",
+      "section": "hourly",
+      "label": "Markets",
+      "title": "Trade Truce Supports Equities as Inflation Keeps Rate Concerns in Focus",
+      "body": "U.S. markets showed competing signals as reports said stock futures edged higher and shares advanced after Washington and Beijing extended their trade truce, while another account described U.S. inflation as sticky. Separate reporting said inflation and growth data strengthened bets on a Federal Reserve rate increase, and the dollar gained. The combination matters because the trade extension changes the near-term trade-risk backdrop for businesses and investors, while persistent price pressures and expectations of higher rates can affect borrowing costs, currency values and equity valuations. The reports point to markets balancing improved trade sentiment against concerns about inflation and monetary policy, rather than responding to a single clear force.",
+      "uncertainty": "The items do not establish how long the trade truce will hold, how inflation will evolve, or whether the Federal Reserve will raise rates.",
+      "sources": [
+        {
+          "name": "Google News: U.S. inflation sticky, Washington-Beijing truce extended - W",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0JaLTZYSkdwU21ORU9mNXZNbDh5VVRiVFZIWTF5ekZXQjdTUXFZTEtwSjdhNkZBaVdNQVA4ZnFYYVZSVTJLOVE5bXFMTVJQZk9QQkdrRGI1Z0Y4TzczbWZSQTF6UGZtRGQ3cTJOdHI1R2JsNjZ3akFxcXl2dUlyNkx2N1JmYzZidnNGTVBiQkZILWJhZkhWYUFTdVYzeFFSUXNsMQ?oc=5"
+        },
+        {
+          "name": "Google News: Stock futures edge higher as U.S. and China extend trade tru",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTU5uWlpRUHNBd1ZPV1FfNTROWWpuVEJFcXNMTjBmaXE5QVVyWjh3ZW1ralJlSVM3SHB1cEZNVnA3cktTN2I5NHpzSzZSRmliMHc5aUoyeXdhNmdYbnhUOWYxNGRWdFhfTVRpYzh6OWo5N3RRblZtSDNXU0g1aC1uNU9sbHFrNUdl?oc=5"
+        },
+        {
+          "name": "Google News: Greenback gains as inflation, growth data back Fed hike bets",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2dzcjAzV2dsd0JWUUJXNjA4RklIcVgzY3Z1Q1YxdmlOTF9ORVJJTEdjcjBGNEl3Q1ZhMjZpVElPbk9sSmNvYjNZTmRmeEtDQlRGZzRBcENUaGhHUnZYMkVkLVFjY2VqdGVtV2RvUF91SjJUZTJmNHFpdENvSVYtQkdMX3czUExxTUlCa2w0LW9hZ25LSFR4VzMzSFA4LWlLUWw0anJR?oc=5"
+        },
+        {
+          "name": "Google News: Shares advance on US-China trade truce extension and oil pri",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0k0NU1BT09aSnVUWmFYUmRzMjN3dzdLUml1bWZkUDZtM1JlMHVnT1h4NDFDTFhSOFhodFptTmZVQ2h3eVcteVpWeVZ4c01hZjBVaHgwRk10Ri1ualRrbzI1cU5wTXZMNmxBUXZnWU5ETkpfZW8xWHNIbVJLano3LVBpMXVxNkp1QVJ0dTV1X2pDZHNicFlRMlo2RDVYemVJUmR3MnZ3UDFBOFhrcWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "32d2bd1e0930",
+      "publishedAt": "2026-12-24T10:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption & Markets",
+      "title": "AI Adoption Expands, but Revenue Gains Remain Uneven",
+      "body": "Recent reports point to a widening gap between the use of artificial intelligence and its measurable business returns. South Korean small and medium-sized businesses are using AI to raise productivity, but revenue gains are reported to be lagging. A separate report on registered investment advisers likewise describes high adoption alongside limited revenue impact. Those results suggest that deploying AI does not, by itself, ensure near-term sales growth. Markets are responding to expectations as well as operating results: Genon’s KOSDAQ debut was reported to bring a 175% share-price jump, with the move linked to investor interest in AI software. At the same time, CNBC reported that new Anthropic models impressed Wall Street even as AI adoption and revenue growth slowed. Enterprise use also carries execution requirements; one report emphasizes independent verification of AI-generated code and tests. Together, these developments show why AI affects both company operations and market valuations: businesses are pursuing productivity and new offerings, while investors assess whether adoption can translate into durable revenue. The evidence remains mixed, with enthusiasm for AI-related companies existing alongside reports of modest financial gains from use.",
+      "uncertainty": "It is not yet clear whether productivity improvements and investor interest will translate into sustained, broad-based revenue growth.",
+      "sources": [
+        {
+          "name": "Google News: Genon Jumps 175% in KOSDAQ Debut as AI Software Bets Pay Off",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TcDFBa1NnYjdIUmNERWpiSzZLeHZod3pYZE9fZE11TUxhTFVsbHRXN003VEs1UGgtWkxCQjFlZzlMU3JyMnp5SHVjbERWR1VUMjBiNzFtSzIyTGN3YUJTbXRmN2VnbHFGWVdfOHBZcVQxcjk3UkE?oc=5"
+        },
+        {
+          "name": "Google News: AI boosts productivity at Korean SMEs, but revenue gains lag",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTWlYbFJ3Zm52Z1JCSUFwVk81bTJTMUdpMDBPVW5tMWNORnNpRmR4T3R4cDJuNFduMTQyYmt5MDVOZzJoVWdJOWpoT3J0MUJKNzNmUVFxaEo2RFRpcWJQMExtSDl2VUZDYUNJdFlTbXRsRzVjV01FNnVSc0ZkMlhnQ1VR0gGWAUFVX3lxTFA0cHFJUUNHSDBVNThXSllmOHZIenFEMVBBbklUVUJRMnp5TFc4YVFhV285Ry1wWDZ3ME5vdlBxTWg5WmozSjVHT0dXd0hPdVZDQ1p0RTlxR0FfQVNwb2hUeUxMZ0xZbFFTbDQ3X3RSZ044bkd0SzBpMXU5cmdBMk5hSThfd2pPcGdDTDFpNHljdUJlYUJUdw?oc=5"
+        },
+        {
+          "name": "Google News: New Anthropic models impress Wall Street even as AI adoption",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWpHeXA4UTBoTjIzT1A5MWxhYXpXMHpPOXJaeDZKRzhJWDVTWWxkTkVTVkxmdGpBeGtQY19rX3lzcHJlcDZRQkJ4dFdmR3JXVW9iVjRzcUxHT1V4MW5SWFBRMXN6S19mZ2VMQnFUc09OWXVKTFZUVkEtV2s1d2FXRmN1bHFzc0Rn?oc=5"
+        },
+        {
+          "name": "Google News: Why AI-generated code and tests need independent verificatio",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTXF3V2ZRRTJIaldwa1RSUzV3eUwwSUcxMi16WldfYWI0OG53ZVJkOWNENkR2SmFfVFBmM2UzVElqSWZJWndtQUNPM1o1YUFMUGtVVUx0Z1c4S2JKY05Hem12cmd5amhIZDJTaFd6YU1sUWNrWmZneXRxVUZZd1FYSFlkM3NEcGhlYUxQOWpCc2ZFRkFEZG81akZnVFlERGJGN2tuMGo2Wk9vVkZvMHRmUWZySkFfdzVPajJmTzl5WlIxZzM3UFQ0Z1dnVUFBQjg1TkFCWHVWQWg2NlYyb2tXSDBmZmExZXlwWkFCY3FaLXNCZS1nWDFJ0gH8AUFVX3lxTFAwTlMxN0V1Q2dtZWVQTnlXSEhhLXowWkJSeHg1ZWVrRnpJOHJockptS2xiRTlzWXNrWUV1aHphV2t0M0dyNERvVmQzd2Q5TWRWWWJFbXZqTU1MNnNBbE5LSGFXOFA4blpCUWRuNWJwWFBjUUpNRWJRV2kwVi1TWmVod2s5Z25EU0F4YVFMb3VWTVhBb1Q0QVNfWXBmTVRiV2FmSG1TTi1uVUh0bjRLdjROZkpMdkhMa05idmx2dndsOTlzaUFlWmxPS0NDbmJzb1V3SlFlbV9FTGZzMm1DdHVMYkZEM214QUVjLS0wVUJOenU4azBwb041N05ZYw?oc=5"
+        },
+        {
+          "name": "Google News: Sandisk Jumps 191% Year to Date: Time to Buy, Sell or Hold t",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYW5fVnQ0ZEJ2Zkk4dkRUbHdjbU9VUDc2QlN6ZWo0YzlnQWdabnB4X3VsMTRiRU9KcDVxMjRtSG1pN2U5QUVtU0VvYWVwb2FrZ1F1UnZiQmV1NVpmZ0V4azRLTHF5MFh5UC0tdFR4aHFscWJUeEpCaVR5RUJNNkVvV1dkZ2VsOU5hQ2dHbzBMQW96YnI2cnh1RlJ1bWFvSE5iWHZ0b2VnMDZBNEpFdFY2TDVTYm1lLUhIOXF5cW1n?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "94d60fc58991",
+      "publishedAt": "2026-12-24T10:00:00Z",
+      "section": "jpm",
+      "label": "Capital Requirements",
+      "title": "JPMorgan to Retain 4.5% Capital Surcharge for 2027",
+      "body": "Simply Wall St reported that JPMorgan Chase will retain a 4.5% capital surcharge for 2027 under the Federal Reserve’s cap. The figure concerns an additional capital buffer for the bank and bears on the amount of capital it must maintain against its business. For markets, the requirement is relevant to assessments of a major bank’s resilience and balance-sheet flexibility; for businesses, bank capital constraints can influence lenders’ capacity to extend credit. The reported level provides a regulatory reference point for investors and counterparties monitoring JPMorgan’s capital position. However, the item does not describe any change in lending, earnings or capital distributions, nor does it detail the calculation behind the surcharge.",
+      "uncertainty": "It is not yet clear from the report how the 4.5% figure was calculated or what effect it may have on JPMorgan’s available capital.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Chase (JPM) Keeps 4.5% Capital Surcharge For 2027 U",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd183YTFGZUtscnNRVTk3d1c3NnVaNDZsVlJoc0Z2VGFmMzcwMjdlZ0pZekk3VXdKem5aREhMWHFZQUFLcmQ2eHFqZjE4c2xROU80Rmc1UlZFNXhFU1dZOUwybzJyRUtJY1JxSXZybUJ0ak02ei1WTHQtdkdLX1BBNVVJakc0NGpSNk9NRlFTVzVabmpUTVNGQlhxb0hBLUhtcnNLMFNiM0h4cXphU2FJTzgzXzJiSER4bWFqdm5yVzdqaUlYR0HSAcsBQVVfeXFMUDZZUGNmM3JVc3d3WG9vOUU3N1VvNG1jVG1WY2Z3cDhPLXNhd252YjAyMVlWSklfV014cUhuYVJDM2VjdTNiNkptSU5Tc0E3TUJ4UmpnUE9yLWM3MnR2Q1hsNVNSY2FkeGhNaDNaejZRektjdG5MYXpWS05FTm1xTGlyUUdpRmJfLTU3WFUweUVyTGlmMXFrbTJVUlR4cmdGWU1DSWJPVENkQ25nNUI3aHNUazFiRzMzbkhqY1ExcFF4RUhxd2FSWmN6MVU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4da6609e60c8",
+      "publishedAt": "2026-12-24T10:00:00Z",
+      "section": "msft",
+      "label": "AI Deployment",
+      "title": "Zones Reports Faster Order Verification Using Microsoft Foundry Agents",
+      "body": "Microsoft said customer Zones cut the time required to verify orders by 50% using agents built with Microsoft Foundry. The announcement presents a specific business-process application of Microsoft’s AI platform: using agents for order verification, a task where shorter processing time may improve operational throughput. For businesses evaluating generative-AI tools, the reported result offers a practical example of an efficiency claim tied to a customer workflow rather than a general product demonstration. It also gives Microsoft a customer outcome to cite as it seeks enterprise use of Foundry. The figure is a company-published case result and should not be read as evidence that other organizations will achieve comparable savings; the source summary provides no broader adoption or financial impact data.",
+      "uncertainty": "The source item does not specify the measurement period, comparison baseline, deployment scale or financial impact of the reported reduction.",
+      "sources": [
+        {
+          "name": "Google News: Zones reduces order-verification time 50% with Microsoft Fou",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDTUJkTHFyQ1NLZmFrcW5HSG9sX3lvc2ZMUWVTNUJ6SmNIZ01SazAwYnRZR3NxQmZ2NXFSTldBWTZsYlJhSTRLa01JU0FhV18yMDdWZEdudmV1VlFRcHN2ZTN2SUJ6bGI2TURhTmF5V0s5VjhqaGw5TExEZ3psNzA?oc=5"
+        }
+      ]
+    },
     {
       "id": "3a0de5c08415",
       "publishedAt": "2026-12-24T02:00:00Z",
