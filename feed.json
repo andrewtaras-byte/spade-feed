@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:43:14Z",
+  "generatedAt": "2026-12-24T22:51:59Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -31,9 +31,9 @@
       25017.279296875,
       24745.98046875,
       25028.9609375,
-      25159.88671875
+      25187.150390625
     ],
-    "caption": "The Nasdaq Composite is up 0.52%, with headlines highlighting a broader market rise and the extension of the U.S.-China truce."
+    "caption": "The Nasdaq Composite rose 0.63%, amid headlines highlighting global rate concerns and inflation worries as broader market factors."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       305.92999267578125,
       307.5,
       308.989990234375,
-      311.8299865722656
+      311.5
     ],
     "caption": ""
   },
@@ -101,11 +101,26 @@
       458.760009765625,
       458.9100036621094,
       460.2099914550781,
-      464.2900085449219
+      466.6300048828125
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "3ba6be8dcd1c",
+      "publishedAt": "2026-12-24T22:00:00Z",
+      "section": "hourly",
+      "label": "U.S. Markets",
+      "title": "Wall Street Ends Christmas Eve Higher on Trade Optimism",
+      "body": "U.S. stocks ended higher on Christmas Eve, with trade optimism and gains in megacap shares supporting the market, according to The Detroit News. The move extends a recent advance and shows how expectations around trade can influence investor sentiment alongside the performance of large technology companies. For markets, a broad rise can support confidence in equities; for businesses, changing expectations about trade may affect how investors assess operating conditions and future earnings. The report, however, does not detail which trade developments drove optimism or how widely gains were shared across sectors. The session’s advance provides a snapshot of holiday-period trading, but does not establish whether the factors behind it will persist.",
+      "uncertainty": "It is not yet clear whether trade optimism and megacap gains will continue to support U.S. stocks in subsequent sessions.",
+      "sources": [
+        {
+          "name": "Google News: Wall Street ends higher on Christmas Eve on trade optimism, ",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkxJWEZ2Z2ZjVHdRM1pGMU5VbVhad0x2Z3BqQy1sQi1Od0ZhX0xmbGRHVnlKS19fVm5HWmV6Z3VFbVFDYUg4eTF1U0dxLW8yN0RySllUNm9iX1pkeUNUWlp0MkRfMkRkdWtnOHFMVTIwUnVxNFRzb2ZQYXJpQ2t5czRWRk5QcmhxVUlDOHhnRGxwS2VTOEJRR2xJVXdra3VlUEdRVFZpczNtRGJ4NHBWa2pCSG1QX3I2N0lmRDZrd3F6eEdHUURfdEY5OWRPMWVJ?oc=5"
+        }
+      ]
+    },
     {
       "id": "f3ecb32deb59",
       "publishedAt": "2026-12-24T17:00:00Z",
