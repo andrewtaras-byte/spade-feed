@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:28:11Z",
+  "generatedAt": "2026-12-25T17:43:39Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, with headlines pointing to a China truce lifting Wall Street and continued focus on AI investment and Federal Reserve rate expectations."
+    "caption": "The Nasdaq Composite rose 0.63%, amid headlines on AI and chip investment, concerns about an AI-heavy economy, and attention to Santa Claus rally hopes, Tesla deliveries and M&A votes."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,44 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "8ee421c1f854",
+      "publishedAt": "2026-12-25T17:00:00Z",
+      "section": "hourly",
+      "label": "Federal Reserve Outlook",
+      "title": "Rate Expectations Keep U.S. Markets Focused on Fed Policy",
+      "body": "Reports point to a late-year shift in U.S. rate expectations: one says early trading fell amid fears of Federal Reserve rate hikes; another describes a reversal in rate-cut expectations and a stronger dollar. Investors are also watching Federal Reserve minutes as U.S. stocks close a volatile year. Changing expectations matter because the anticipated policy path influences borrowing costs and the value investors place on future earnings, while currency moves can affect businesses with international exposure. The headlines provide limited detail on the underlying economic data or the scale of market moves, but together they show monetary policy remains a key near-term market focus.",
+      "uncertainty": "It remains unclear what the Federal Reserve minutes will reveal about the policy debate and whether rate concerns will persist.",
+      "sources": [
+        {
+          "name": "Google News: Markets decline in early trade amid rate hike fears by US Fe",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pjaEpoV2FUVzVvaHVONXRKRTRnaHhyM21KYkl3TmxjZE5ZRE1HZEs1Wkt5RnFHaWhhUDVyUzRSYTdSX0s3YzRRTS1LSGJDMU5HcWFHN1VBbXBLSGU4THpDY3J0NnFsLXI3LVE0SHpIVV8zOTl1aElXWmRXRTZkdHRZSDAzVEducExvS2VvTGhLX0FVQ1BaOGRFVER3Y3MxRlJXSno3WVpGY1hOX1VGQ1VtaHF0c0NFUnBQWWRma9IBxAFBVV95cUxOcGstZlh5ZUxqT3p5SkxLVldtQ1lHeWh1a2lNLTJHbTRCWVA5QUFjZXlROFhZMUZhanpuRVh0a2hxZzZ3TXJ5MnhzMzQ5eDZubkkzX3loTHpzZUtPM05Pc1BtSmVHbFJfdFhveWZXdTZOVDd1YzJuaWRUYUNkZ0l2UXFvdm5ZdmFmM1JWTHZuaEkycUVOUkZfYXk1elZ5QUlxRGtDdmFySl9FRExjTlF2NW9ZUlEtcmJaRFhYZVZKY3JDZlk3?oc=5"
+        },
+        {
+          "name": "Google News: Year-End FX Review: A Major Reversal in Rate Cut Expectation",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN25lNUlMOTljaV9OMnpLTF9McGdxR2NhUS1BOEdPYU55VnBtYVFhcHNvc3lqZmFEZ01sMHVlN2RZVDE2bnYxMlY4ZDRYY3pUSTlZMlp3VEE0WmppYWJISlFOd1lBRjdIcGZqOGJrR0Z5aHo5OXVIWlVXSFZjZnd2dkp0aXZtT1pkTFhRd0FobzMxd04z?oc=5"
+        },
+        {
+          "name": "Google News: Wall St Week Ahead Investors eye Fed minutes to close out vo",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb2F4QUNSV3UwbWx3RkhYVmlxcTltUVgwekJkb1lsS3k5M2pSS0x0dHNZazlsWXRMb191RlFrRjFpTG1pSExxVUxpdS1kcWE3R05DMFZhZEFuekYzSS0yaldEQUNCMVl3VnZsNUNmSDYyQ1MyWXVNamZNWmY3bW9CSzg2bEJFZEFpZ3FJVktLR2p6djZCcktNUnFkS1ZSRW1QQmdXRg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fc1e1f3120fd",
+      "publishedAt": "2026-12-25T17:00:00Z",
+      "section": "jpm",
+      "label": "Blockchain Payments",
+      "title": "JPMorgan Opens Kinexys Payments to Banks in Japan",
+      "body": "JPMorgan Chase has opened its Kinexys blockchain payments offering to banks in Japan, according to a report carried by Yahoo Finance. The headline does not identify participating institutions or describe the payment types and operating terms involved. The development matters because access by banks would extend the service’s reach into Japan and could make blockchain-based payment infrastructure one of the options institutions assess for their operations. The available report summary provides no transaction volumes, pricing or implementation details, so the scale and commercial effect cannot yet be assessed. It also does not explain how the offering connects with existing payment systems or whether participation is available to all Japanese banks.",
+      "uncertainty": "It is not yet known which Japanese banks will participate, when access begins, or what transaction scope and commercial terms will apply.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Ba",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjVWRl9oWndMRThMY0NmV09YZHNhZVN0N0dBbWdkNXZCaERlM2hFTXJLQXVsUGpXNHQ0Y3ZSN0tEUzgzdWdkZjNrbFlEdGJ0UE03N011WHZNZzZpU2Q1clpsUDdvblBabUVhMHNCSzJzTmhGM1ZkXzBRai0xZFIydFJUN2FDVW5mS0dTM3JVM2JIZTVxT1MzX2hNTUJfZw?oc=5"
+        }
+      ]
+    },
     {
       "id": "4322db049896",
       "publishedAt": "2026-12-25T10:00:00Z",
