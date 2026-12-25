@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:51:59Z",
+  "generatedAt": "2026-12-25T03:04:40Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, amid headlines highlighting global rate concerns and inflation worries as broader market factors."
+    "caption": "The Nasdaq Composite rose 0.63%, while headlines highlighted differing expectations for Federal Reserve rate hikes and cuts without establishing a direct cause."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "a859c8a4283b",
+      "publishedAt": "2026-12-25T03:00:00Z",
+      "section": "hourly",
+      "label": "Rates and Equities",
+      "title": "Rate Expectations and Divergent Stock Moves Shape U.S. Markets",
+      "body": "U.S. markets are being shaped by interest-rate expectations alongside uneven stock performance. A report says Wall Street expects the Federal Reserve to raise rates twice more beginning in January, while the average 30-year mortgage rate edged up to 7.21% this week, a reported obstacle for homebuyers. Borrowing costs keep monetary policy relevant to housing and financing decisions as well as financial markets. In the latest session described, all three major U.S. stock indexes closed higher, but memory-chip shares fell late while China-related stocks rose broadly. The combination shows broad index gains alongside significant sector-level moves. The reports do not establish the reasons for the divergent share-price movements.",
+      "uncertainty": "It is not yet known whether the Federal Reserve will make the expected rate increases or how they may affect markets and borrowing costs.",
+      "sources": [
+        {
+          "name": "Google News: Wall Street Expects Fed to Raise Rates Twice More Starting J",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkxBYkFEN1JzWmtjY2ZDajVFalpyTGNFaFNwd3dIWUJMRkRBeG4zbTVOR0NMVFVTdWpIcGZDdURrTnpNYVE5cFBFd2dGbTh2dGRhWlZyXzJDdWx5QldCQmN4RmlVUWV5YVYtZVowTDhUM1hlWFFYTVVHeTRjS1NvQk04ek9aS0ZLQ0UxOVZ3?oc=5"
+        },
+        {
+          "name": "Google News: Average US 30-year mortgage rate inches up to 7.21% this wee",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZENRcWxEQ1hOWmoycXlPUlhwcHdoWGZhT2Q5NkZKOGh1dC1GczVQUXVmenA3c0dmSUVldUZxelNGU1daOGIzd3RoeFo5U0JIazlOZ1NHZ3o3R2YzS2NLU0dvVnJpektfUEVZemVYWEhXYWwtZDljdUM0OThVcE5QY1Rn?oc=5"
+        },
+        {
+          "name": "Google News: All Three Major U.S. Stock Indexes Close Higher; Memory Chip",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVHpFc0hIalVkZGpvcHdRVE5uTVJDSnlfNnJ5ajY3djFGTWR6WlJmRVN4MWsyTFFXNVUxN1d1cEV4d0lmOXBxTnVvSm93cjhMcTBqRkIxTTRSYTVCWWhrNnZDN19yWWIzZGduTHhOTjRpT05feFE?oc=5"
+        }
+      ]
+    },
     {
       "id": "3ba6be8dcd1c",
       "publishedAt": "2026-12-24T22:00:00Z",
