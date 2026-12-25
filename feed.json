@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:04:40Z",
+  "generatedAt": "2026-12-25T10:28:11Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, while headlines highlighted differing expectations for Federal Reserve rate hikes and cuts without establishing a direct cause."
+    "caption": "The Nasdaq Composite rose 0.63%, with headlines pointing to a China truce lifting Wall Street and continued focus on AI investment and Federal Reserve rate expectations."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,71 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "4322db049896",
+      "publishedAt": "2026-12-25T10:00:00Z",
+      "section": "hourly",
+      "label": "U.S. Equities",
+      "title": "U.S. Equity Futures Rise as China Truce Lifts Sentiment",
+      "body": "U.S. equity futures pointed higher on Christmas Day, with the S&P 500 contract reported up 0.66% to 7,490.25, as a reported China truce lifted Wall Street sentiment. The move came while U.S. stock trading was paused for the Christmas holiday, leaving futures as an early indication of how investors may respond when regular markets reopen. For businesses and markets, the reaction matters because a change in trade-related sentiment can affect share prices and the conditions companies face. The futures gain therefore points to optimism around the reported truce, though it remains only a pre-reopening signal, not a confirmed move in cash trading.",
+      "uncertainty": "It is not yet known whether the futures advance will be sustained once U.S. cash markets reopen.",
+      "sources": [
+        {
+          "name": "Google News: S&P 500 Futures Rise 0.66% to 7,490.25 as China Truce Lifts ",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdjR0Y1Q4R0M0MjdHT1U5MVMxcjQzSDN4Mm1GVVFqZ1RySllObmRlX2RGN1pvV3MzZlQzQ1lIRUREUGNIQzF3QkhaZVdqTnI5eHJVTTVBTDNyRW9aRzUzODl1Vnp3VlNrQmZSSGJVcjRldkNLWFlkanduOVV4LS1NMFNfMGx2cW9pWlVGUWw3TXZONDZyS2UyMlFLQk14OTRHMU5jbTcxNUlKa2cwZmQ1enhKSU1jYnRjWXVaUzRhS1dfaXFJNEtrbXdjby0xNXZXaHMzc05OeEt4OGZ0V0VLSHVFMnFJY3NYeHY3VQ?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Market Holiday on Christmas: Dow, Nasdaq, S&P 500 P",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNREhVSFF1U3A1X0RQbmFyN0Z6SHVUVzlqbHJzY3VNaVRXNzFjalRvVmJ1OEVsUm1qQ3YwaWRHMnNKaUJQemkycjI1a09kbFZGeVVCeEhLV05VUWdMVVR3d1JObE1XZHp0UFRwQ0oxcXRrQVZhOXVHNV95dzZTSU9LeWE3TzR4cGZNanMzakVka1JBLU55Z1ByWnY0NzZ3TGtlU3dnaDRzeENza2ZNQXFsMnMtLW1zNXRwdHU2d3NlcHdzVXZ3a29LVHQ5dlZDX0EtQ2s1RzJnTVp0Y08wV3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f87ce77f1fb4",
+      "publishedAt": "2026-12-25T10:00:00Z",
+      "section": "ai",
+      "label": "AI Infrastructure",
+      "title": "AI Infrastructure Spending Shapes Corporate and Market Focus",
+      "body": "Recent reports point to continued investment in the infrastructure supporting artificial intelligence, while markets weigh the scale and returns of that buildout. Tekedia reports that SK Hynix has committed $10 billion to AI and semiconductor investment in 2027 as chip profits surge. Simply Wall St reports that data-centre sales account for 65% growth at Eaton, linking demand for infrastructure equipment to the expansion of data centres. These developments highlight how large companies are directing capital toward chips and data-centre capacity, even though the items provide little detail on how businesses are deploying AI in day-to-day operations. Market responses have been uneven. Tokenpost reports an AI-related selloff that an analyst attributed to growth concerns, despite data-centre demand outstripping supply. Scanx.trade reports Arm shares fell 9% as an AI safety debate affected semiconductor stocks. Together, the reports show that markets are assessing both the prospective demand created by AI investment and the risks around growth expectations and safety concerns. The investment cycle therefore matters to technology suppliers and to companies planning capacity, while share-price moves reflect uncertainty about how demand and risks will develop.",
+      "uncertainty": "The items do not establish how quickly businesses will turn infrastructure investment into operational AI use or whether demand will sustain current growth expectations.",
+      "sources": [
+        {
+          "name": "Google News: SK Hynix Commits $10bn to AI and Semiconductor Investments i",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTTBnbkx5R19lLXJmWlpmOEtLQ2h5R1E1UTNDN1N2UUVFYTJNOFBhczZ3WDNxOG55ejRwMWRxMXB6bUV1MnFyc0RicHBCbTBUVk5sVnE1b0pudW8yYklJeWVicUh1Zk5BajZwQ0dDZEc0ODUzcDN0S1RHUmFrS2tDRXE3TUZUTERPOXZrUzhIVXlyZTB4MWFleVAzNXctZ1BjSm1kN3Bia0hDYWhjRnMzSXdR?oc=5"
+        },
+        {
+          "name": "Google News: Eaton (ETN) Rides Export Controls To 65% Data Center Sales G",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFgtdkxNV3h0YUZ6b1Z1aC1aQ0tOcjd6ck84NV8zSmZvZjZKZjVkeFFBbjlreFh4THBZS3Eya2FxSFk0cWkxNjB1TWpTRzByYXVhQk1VeGd1YWVIZXRqV1I3MklMMkhlMG1FMGlnNFVxWVhpaURBV2lXQ21kaFdyaXhfOFZCYlF2UXRhRVZONW5QeDFmbWo4N0dzeEh6a2FWbnoxelV4OUt2cDR5QlpmYVhTOTFNWDVoRFhwU3VaZnNJUzRW0gHKAUFVX3lxTE40bnFOVjBUMENOdmRHeV80TTFNSlRlOTc4akRfYncxcjJVMmlkazR0My1NMjBwQlRrMHFGY2hrT2JQR1JRbW5OYjMwQmRObmd6am9WVV9fbmRJMnN1bmZJUzVZN25TZGZkTzlIaTBKZkJPdWlqME9tUHpPWHVfS1kxaXZQRUM0RlJtTVVSUFVKYmJXRVZRX2VkWGdMblViMy1LNlg3TTZaeDlObW5UTnZDbk5xZUdXU2ZiUndqcXZpME9mczZDTE8ydHc?oc=5"
+        },
+        {
+          "name": "Google News: AI selloff reflects growth fears as data center demand outst",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42ak05bW9lVEFwM21FUlZPdDJtV2VIQUNHSHVGanFja2JZTHdoVVVZa0Fra05Jc1VrZ001bG1ZTS1DcjBsVVBWYjlhMWVYQk5EeGRmXzkyWWk?oc=5"
+        },
+        {
+          "name": "Google News: Arm Holdings stock falls 9% as AI safety debate hits semicon",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzlHZnc2bjR2ZGNKNEVFcU5uc3JfRmhqTW5OV1d6WEFyWWh5UTZ3dkJMQmVpa29lLUVCUk5GdmlCd1VYV3c2VHBYTkplQi1tcThTRWZRbnk3SFRBWnhDYm5sMlUwa3ZjNU9yLVdHQWotVjdPQjY3Y3NCblVVaFRVa2p3allnMWVtMDRHZjlCRmdRWFJJZk82d1l2aEw3M0E4SnZBd2pTZms2LS12WmFlYWg0cmtmak0wX3A2anJWVjZxT1k?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f9627844caee",
+      "publishedAt": "2026-12-25T10:00:00Z",
+      "section": "msft",
+      "label": "AI Infrastructure",
+      "title": "Wayve Uses Azure and NVIDIA GPUs to Scale Autonomous-Driving AI",
+      "body": "Microsoft said Wayve is using Azure and NVIDIA GPUs to scale its work on embodied AI for autonomous driving. A related report says Wayve uses NVIDIA H100 GPUs on Azure for driving simulation, while its AI driver runs in the vehicle. The announcement links cloud computing resources with the development and testing of autonomous-driving systems. For businesses, it provides an example of how cloud platforms can support compute-intensive AI workloads beyond office software and online services. For technology markets, the item highlights Azure’s role in a specific customer use case involving AI and vehicle development. The available reports describe the technology’s use, but do not quantify the workload or its commercial contribution to Microsoft.",
+      "uncertainty": "The items do not specify the scale, commercial terms or expected Azure revenue associated with Wayve’s use of the platform.",
+      "sources": [
+        {
+          "name": "Google News: Wayve scales embodied AI for autonomous driving with Microso",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOHo2d0pfV3lzeEE5c1NiVWN0aDl1VlNDdms3eU9wOGxlSGZlazY0Q3FySm1CTTd6VUJrZUdtTmM1WVN5eDhkR1dYdWJVZ29RdkZCclFfWVNKSUxMemd1b3RyOGpid3J6WlI2cFF2SXdocnM3ZjVEeDZkLXNUb3lHeA?oc=5"
+        },
+        {
+          "name": "Google News: Wayve Uses Azure NVIDIA H100 GPUs for Driving Simulation, Wh",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmxWemdmc1FCVVFQREpRQl9UbUdkWTZEbE1ENE9iVk83MjNEZzlDcDFQdVlpTnBfdWpTVDZfblU5a0VZbE84MlpZcXI1eEdUc2dyT1V5MTVGdTNfR1otRENIaTVyTGk2TlhwUnNDSUxRRVE5aklGY2JLcmN0VFdrOEpual9IeVAxNVA0Mmg2Q0R0Tng0Ry1ldGtLMHZIWmtfdmdKZ3J6bk1nVEVwWEZLNG5IWVZqMXM1c1JLZUlpVTdDYk1DbWpSczZR?oc=5"
+        }
+      ]
+    },
     {
       "id": "a859c8a4283b",
       "publishedAt": "2026-12-25T03:00:00Z",
