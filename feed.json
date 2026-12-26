@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:58:36Z",
+  "generatedAt": "2026-12-26T09:55:15Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, but the provided headlines do not identify factors driving the move."
+    "caption": "The Nasdaq Composite rose 0.63%, while headlines highlighted Federal Reserve minutes, inflation, economic concerns, and risks to the bull market."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,86 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "775ac188349e",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "section": "hourly",
+      "label": "Federal Reserve",
+      "title": "Fed Minutes Put Inflation Fight in Focus",
+      "body": "Federal Reserve minutes drew attention during a holiday-shortened week, with coverage describing them as a source of insight into the central bank’s inflation fight. The report does not provide the minutes’ specific findings, but their focus matters because investors and businesses track the Fed’s assessment of inflation when forming expectations about monetary policy. Those expectations can affect market pricing and the financing environment facing companies and households. In this holiday-shortened period, attention to the minutes placed the Fed’s inflation assessment among the week’s key market concerns. The item reports no specific market reaction or economic data associated with the minutes.",
+      "uncertainty": "The available report does not specify which inflation concerns or policy disagreements the minutes highlighted, or how officials may respond as new data arrive.",
+      "sources": [
+        {
+          "name": "Google News: Federal Reserve minutes dominate a holiday-shortened week, p",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5f64e8c92af9",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption and Markets",
+      "title": "AI Adoption Broadens as Investors Weigh Revenue Against Costs",
+      "body": "Recent coverage shows artificial intelligence shaping both corporate opportunities and market debates, though the available reports focus more on sales and infrastructure than on companies’ internal uses. A TIKR report citing PNC says 6% of households pay for AI, a figure described as doubling every 11 months, and identifies Alphabet and Microsoft as companies with room to sell more services. On the infrastructure side, reports highlight rising shipments of AI systems by Supermicro and strong business for server suppliers HPE, Dell and Cisco. This points to a market in which demand may benefit equipment makers as well as AI service providers. The market response is not uniform: coverage says Apple’s shares rose 27% in 2026, attributing the gain in part to restraint in AI investment, while another report describes cash-flow concerns around the cost of AI growth. Straive’s AI-services revenue reportedly grew even as its profit declined. Together, these reports indicate that investors are assessing not only demand and adoption, but also whether AI-related spending can translate into sustainable earnings and cash flow.",
+      "uncertainty": "It remains unclear whether household demand and corporate spending on AI will generate durable profits that justify the investment costs.",
+      "sources": [
+        {
+          "name": "Google News: 6% of Households Pay for AI, PNC Says. That’s “Doubling Ever",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZkVUakQyZkdXTV9uYmdQNU1HN2cwS21oTF9RcXVlUUMyTlZCaUxVVVBaWjQ0RzZxakxTMk9ITkNsS2lTS3hoY2hMOGRkOFJXSHlPX05aZFlOVnNWRS12b0RQenczX2gwMEp3bVBLdy1HMmp2OERNQmtJWFBNVldJWkFZUzVpVS1VeXBHT1o5M1k4WHZsb3dfdm42VTEzak9JQl9NWnNWbm5nb3dSUXpucV9FVzBhRDRuYzk5cGVacTV3OF95b3dwTlM5aDgtNnFhUDhEQjRUb3lUX1dPVjE0?oc=5"
+        },
+        {
+          "name": "Google News: Apple Shares Rise 27% This Year... Thanks to \"Restraint in A",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jUThFcV81VzlKaUNFRHJ5RUVZNTI3SkxpU0ZlRXFyajk3MUZzWG84c0FqaHFwSm5YVWt0d29JUzhHeEhKejNNbFBpYlMzOVR4S3pQMW9BRFozVlVKX3U3VHVNd1Q?oc=5"
+        },
+        {
+          "name": "Google News: Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUXBEM24tVmhqRHVjTnRhVU1falBieEFBMmR5ek0tNTlWNHJ1eEgtc3UzWFBOWnJJd2Y1elVUdnRNWHM5R0ZwbWl0RklwTkxBckxHT1ZDUVlTU3lxVE9FTmVYRm1vREN0aUVuQXhyTUxURDhPcEtkUldQZ1lmX2lkaV9hQlAxcmo2SzFhNWVnOHYySXFBR0hVbkNueGxNUU1rSU9ZOTltVGNHblZZU2FKRFAzT0ZOOXJFNmhMdkxzdEhUaENtSDRYVDRDOElvWW9LamE5OFpXWWgxQWRtM0VlTE1rcG5LVmFqTGRVVkNVNA?oc=5"
+        },
+        {
+          "name": "Google News: Supermicro Is Shipping More AI Systems Than Ever. Could Its ",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGwtc09PMDNoWWd5WDVoWmlTZExrZmFPbWI3NjFLYlc3NE9pakVSREdJckZreGV4Wk03YVFjeUloNHJvNWgtamJQU1pGSnc2b1FjNmhuZHp6Y09nMDNzMkVieTM1aGlna2NJUHhpUWRzblR1MG1GamFqZmYtc0VNeWRkNEVMM2xvZC1vbzZNNDVxcXNnbTlwaDRfZHdkR3pQRTlROWl2VXIyTXFMcWtJcnNRS2NGZw?oc=5"
+        },
+        {
+          "name": "Google News: [2026 Stock Market Record] October International Edition | T",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrenRUcHh2T0NTYWs1YjBQRkx1aHFSWGc5b1Q1UTFhdy1pcDhMcWZTOWlaMHJwbmRQV1JLam9KazRkaU1PaHN6aUtqMVl0R1VMY0ctbnFaYVNOeXlFZkxKLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9eaf16dab436",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "section": "jpm",
+      "label": "Bank Capital",
+      "title": "Federal Reserve Reportedly Spares JPMorgan From a Capital Increase",
+      "body": "A report says the Federal Reserve did not require JPMorgan Chase or Bank of America to raise capital. The item offers no detail on the decision, including the banks’ applicable requirements or the regulator’s reasoning, so its scope cannot be assessed from the available information. For markets, capital rules matter because they affect how much loss-absorbing funding large banks must maintain; for banks and their customers, that can shape the resources available for lending and other activities. The reported outcome indicates no additional capital increase for JPMorgan in this instance, but does not establish a broader change in regulatory policy or the bank’s capital position. The headline alone does not support conclusions about JPMorgan’s future capacity or risk.",
+      "uncertainty": "The available item does not specify the Fed’s rationale, the relevant capital requirements, or whether the decision changes any broader regulatory framework.",
+      "sources": [
+        {
+          "name": "Google News: Fed spares JPMorgan and Bank of America a capital increase -",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnRyRXNJcnJNSXlrRkh1Z1RhalRDZ0NkOEpLWk5WVHhGWkpGWHpRTV8wY2hSVzBiZWVaekowMmxsRzM4OHhfMnlPd0VvRVBvWUhVUEV2TGtVcmRjcUJFcGlOUDZCZEhkLVVjU21VM1J3RTdDdVRIdG9pZnlicTdoektxU0k3TzZod1h2MVExa0k3aDBlVDdB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f07acbb0c2ce",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "section": "msft",
+      "label": "Product Update",
+      "title": "Microsoft Copilot Reportedly Adds PowerPoint-to-Video Capability",
+      "body": "Microsoft’s Copilot is reported to be gaining a PowerPoint feature that turns slide presentations into narrated videos using Clipchamp. The reports identify the function but provide no operating or performance evidence. For businesses, the change matters because it brings presentation production into a familiar office workflow and may reduce the separate steps involved in creating video versions of existing material. It also extends Copilot’s role beyond drafting or editing documents toward producing a different content format, potentially relevant to how organizations evaluate productivity software and employee workflows. However, the headlines do not establish how widely the feature will be available, which licenses will include it, or whether businesses will adopt it. The development is therefore a product update with possible workflow implications, rather than demonstrated evidence of cost savings or commercial uptake.",
+      "uncertainty": "It is not yet clear when or how broadly the feature will roll out, which licenses will include it, or how businesses will use it.",
+      "sources": [
+        {
+          "name": "Google News: PowerPoint Copilot to Turn Slides Into Narrated Videos Using",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaHpQSHAzLWRmTGlxUHozNHFPRHFjeGlvMXRjR1BKMmxDM0gyLXBaWW4xN043ZVhoTExjVlcyeGZHWWUxWUVKa25ocm1zUVhvSXoyTVhaYWw0TklzVjdJMWF4OVhKOEM3TE5jYTJPYkdQeGtmRjB0QUdrcGJZSlV5bG9tcW1nY09GR0swMDg3djBSX3JQT3IxaHhZY3RreC05UTRxcG9oWnV5eDNWNm9pQmM2a01ZUlEwbEhISzNNTjNfalVyN19VeDNDSklJenZORnc?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft wants Copilot to turn your boring PowerPoint slide",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVGSkpKaURidE54Ui1GZmJ3TjEzNHdQR1BNaW5qdi1IRHloVFB3SDRzQjM5WmJXdHFSWXZqX3FkU1Q4anRONmFpN1NHcThFRWZvOXRIeUZGd1gtZll1Sks2c28tUWdMc21tM3ExN1BKQXJZaXpSWFEyWXZwLWhjb2hYUk1XQVF4ZUFfLXlwR0xFMXpCOWdRazl1YkdzU2JHbDRRc2s4ZE9SWVFVaGQtYw?oc=5"
+        }
+      ]
+    },
     {
       "id": "9b8540809310",
       "publishedAt": "2026-12-26T02:00:00Z",
