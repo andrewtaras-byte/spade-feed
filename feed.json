@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:52:37Z",
+  "generatedAt": "2026-12-26T02:58:36Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, with headlines citing a rebound in technology shares as a factor supporting US stocks."
+    "caption": "The Nasdaq Composite rose 0.63%, but the provided headlines do not identify factors driving the move."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,21 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "9b8540809310",
+      "publishedAt": "2026-12-26T02:00:00Z",
+      "section": "hourly",
+      "label": "Chip Investment",
+      "title": "Samsung Chipmaking Plan Renews AI Investment Focus",
+      "body": "A report says Samsung’s $130 billion chipmaking plan has renewed optimism around artificial intelligence. The plan puts semiconductor investment back in focus as businesses and investors assess capacity for AI-related activity. For U.S. markets and companies, it matters because expectations about AI demand and chip spending can shape sentiment toward technology and semiconductor firms and influence future investment decisions across the sector. The source frames the plan as a reason for fresh AI optimism, linking industrial investment with expectations for the technology. This makes the development relevant to investors watching the durability of AI-related investment.",
+      "uncertainty": "The available report does not specify where or when the investment will occur, or how much capacity it will add.",
+      "sources": [
+        {
+          "name": "Google News: Samsung's $130 billion chipmaking plan fuels fresh AI optimi",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbWFNRDUwYmlqYmJELWN3NF9yUFM1ZTJjdjVGRkJvODBKcXVoWUZLeXdVbGphdEpfXzR1LS1VRElFNF9tNmtKbThRSVpGSDVXeEtvNDA5cVFrdktJelh2Rk9PSmVCNkNLcHY3NFBJQTNlWUlIT3pROGJGRWVrd2ZBRWZlYUJmN3JOSmRhS29tMThWYXZzd1ZlQlZsMWx3VVJHRXJ3?oc=5"
+        }
+      ]
+    },
     {
       "id": "8ee421c1f854",
       "publishedAt": "2026-12-25T17:00:00Z",
