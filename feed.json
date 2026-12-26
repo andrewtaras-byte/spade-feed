@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:55:15Z",
+  "generatedAt": "2026-12-26T16:23:09Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, while headlines highlighted Federal Reserve minutes, inflation, economic concerns, and risks to the bull market."
+    "caption": "The Nasdaq Composite rose 0.63%; the provided headlines do not identify a clear factor driving the move."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,25 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "36809cc95b06",
+      "publishedAt": "2026-12-26T16:00:00Z",
+      "section": "hourly",
+      "label": "Currency Markets",
+      "title": "Dollar’s Eight-Week Winning Streak Ends",
+      "body": "The U.S. dollar’s eight-week winning streak has ended, while a year-end gain that would make this its strongest annual performance since 2022 remains possible, according to the reports. The change marks a break in recent currency momentum, but the headlines do not identify a cause or quantify the move. Dollar movements can affect the value of overseas sales and purchases for U.S. businesses, as well as investors’ comparisons of assets across currencies, making the shift relevant beyond foreign-exchange trading. For markets, the immediate signal is a pause in the dollar’s run, not evidence in these reports of a sustained reversal.",
+      "uncertainty": "The reports do not specify what drove the dollar’s reversal or whether the move will persist.",
+      "sources": [
+        {
+          "name": "Google News: The U.S. Dollar’s 8-Week Winning Streak Just Ended. Its Best",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NbU42d2g2TTc2dDBQRHkwN3NmY3FFcHNtN3JieHZMM1R6MG91X3FDcmlTNzlxeWlSaHNnMS1JNFppQVpPWmtDcEZhSzBiZGNaejhpTV9zUndnMnh5UWhKSlJqdEhIUnVzN0ZobGpmZUJaOVhKbUE?oc=5"
+        },
+        {
+          "name": "Google News: The U.S. Dollar's 8-Week Winning Streak Just Ended. Its Best",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTZ2VFNLWnd4MDZJQVVoYjV0TFl6dXlJTGRBNXk1Z1VDcEFIcFI0NXhWNl9VTVFlSDFxOEMyaXlQYWJIZDJ2TmFQck9JZVJ3UGwwazROYU14WDd6N3VJWDd5SmJuOExVSDFHa1pxUGF5dnZkZFdxT0cteTlYRk5LUEV5N2l3Y0JBSDI2cXhwSWlKTDctVlU5ZXFrcnB1V1dIemotX0NiOUhlaUo3SlVJeDZLMTdVZkE4UTlhSkt2ZnpRbTQ1UGg1bEt5ODllam9tNURJQ3JR?oc=5"
+        }
+      ]
+    },
     {
       "id": "775ac188349e",
       "publishedAt": "2026-12-26T09:00:00Z",
