@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:23:09Z",
+  "generatedAt": "2026-12-26T20:52:14Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%; the provided headlines do not identify a clear factor driving the move."
+    "caption": "The Nasdaq Composite is up 0.63% as investors weigh Fed minutes, inflation concerns and warnings about margin debt."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,25 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "23c0e01321ff",
+      "publishedAt": "2026-12-26T20:00:00Z",
+      "section": "hourly",
+      "label": "Inflation and Fed",
+      "title": "Fed Minutes and Corporate Pricing in Focus for U.S. Markets",
+      "body": "Investors are watching for the Federal Reserve’s meeting minutes, which are expected to provide insight into its inflation fight, while reports point to U.S. companies continuing to raise prices. The pricing pattern matters because persistent increases could make inflation harder to bring down and complicate the Fed’s policy choices. For financial markets, the minutes may shape how investors assess the outlook for interest rates; for businesses, prolonged inflation pressure could mean continued uncertainty around borrowing costs and pricing decisions. The coverage describes these issues as central to the holiday-shortened week, placing the coming policy disclosure alongside questions about companies’ willingness to keep increasing prices. A clearer account of officials’ discussion could matter to rate-sensitive assets and firms planning around funding and prices.",
+      "uncertainty": "It remains unknown what the minutes will reveal about officials’ assessment and whether corporate price increases are broad and persistent.",
+      "sources": [
+        {
+          "name": "Google News: Fed minutes dominate holiday-shortened week, providing insig",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXZfaWZsbEp5LUpBQmdoS0NfUEZkQ0dxdFJtejMxN0FEQ1NwLWZ5VV9OVzUybFdHT2NoMnNFSlMzZU5UOEJiWUFzYTFXWVJEUk45a05Ka0gzTUFkbG0yek9DVmhLbmxZbmlGOHNnOFJhcDVTQmNPNU91T1p4eFFZZHNkSlZqNUpNTGF5UzBTbUZiUHBUalpoaFAtQ2sza0Q4M2FLRkVrSmN5U01CRmV3TUwxeE55cGZ5LXRlQnNBR3h3NVNsUmNweUx0clo1andyaHpF?oc=5"
+        },
+        {
+          "name": "Google News: U.S. Companies Grow Unfazed by Price Hikes, Posing New Chall",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzemhiNzdMUEFLWjNsMlhCQlFsMURqUVlsVFc0WjJsaGo0TDBULXBNY0RjQ2hkRk1odi05dkpZVW41ekoyQW9JTWRDQ0tYUEs4STA4czdwdXlCb2Zxb2Izc0tVOUN2T2RESEY0S0dn?oc=5"
+        }
+      ]
+    },
     {
       "id": "36809cc95b06",
       "publishedAt": "2026-12-26T16:00:00Z",
