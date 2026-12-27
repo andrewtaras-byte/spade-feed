@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:12:10Z",
+  "generatedAt": "2026-12-27T14:33:15Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, while markets focus on Federal Reserve minutes for insight into the inflation fight during a holiday-shortened week."
+    "caption": "The Nasdaq Composite rose 0.63%, with headlines highlighting investor attention to Fed minutes, advanced chip-export restrictions and broader U.S. economic data."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "d6034f4b4a3b",
+      "publishedAt": "2026-12-27T14:00:00Z",
+      "section": "hourly",
+      "label": "Markets",
+      "title": "Fed Minutes and Treasury Debt Sale in Focus for U.S. Markets",
+      "body": "Wall Street ended a second straight week higher, according to reports, although U.S. stocks have had a volatile year and investors are watching to see whether the seasonal rally continues. Attention now turns to minutes from the Federal Reserve’s December meeting, which may provide further detail on policymakers’ assessment of the economy and monetary policy. Separately, the U.S. government is scheduled to sell $139 billion of debt on Monday. Together, the Fed record and the planned debt sale put monetary policy and government borrowing in focus as investors assess market conditions at year-end. The developments matter because they provide new information for investors weighing the outlook for financial markets.",
+      "uncertainty": "It remains unknown what the minutes will signal about the Fed’s policy outlook or how investors will respond to Monday’s debt sale.",
+      "sources": [
+        {
+          "name": "Google News: Wall St Week Ahead-Investors eye Fed minutes to close out vo",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcHpGLUstNzMxZnVwNnZDOUZGSkxBLTRfMk8xVW9iWUVqMlBjQzVXUXZRU2VyY0duOUJGeDItaDNmNjJuUGFGOTd0T3NkeVBOV3FFOWJzeU5EZnVsMC1wbXB0VDBXYlotZEFVajU2SHVGcVRuaXk0dEY2Q2ZNd0M3QWlRa3A3a0VlSkQySXVyM2tuTnhkVVRCODRweG5LRVpqVEVab0tYTXViVVh6YW1FQUFKcHRrWWt1LUprcWtDM0YxNjg2amdvLTctNWltZ9IB0wFBVV95cUxOdFd5MzN3ZjBhTE5oTVVLdDUtZ1UwS3N2YXFNd3lXaV95WldHOUg5aGs2cnlXU0E1MGREa3ZpdlBXRXZMcmgwX2VDekVqcllrY3labkRwWWpMX3Z4bFIwUzRqMzRwUUZBdFdwVkQtbmNRU3lqaE1SSG9UejA0UXFaZmRXNjNMeWwxNlh3Y1c2TzVzVkJhR01vMjZPcXZtRTlCTEt1NGNNdXI0WW5Fd3N3Y1pfQmcxeE1wOEhJWU1LRTJIV2M2d0dLdWV2NUxZaHlzUEpr?oc=5"
+        },
+        {
+          "name": "Google News: US stock markets this week: Wall Street ends 2nd straight we",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5"
+        },
+        {
+          "name": "Google News: The US government is selling $139 billion of debt Monday. Wh",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPbkd4ZFQycWh1QVVOa0dDd2lScndwSVZnTnF0a2ZpNHEzSWVod29iN0tqTk9mRHM3NmhZX0dfVUU4ZHprZU9PWnN1Sk9Gc3NZY0EwYkRIekJmNlVMajdXZXJzclpmQVdZUjJma0RZRHdQXzRSc1d4dkN5SzIwTXgxbXdrSlVVWFVkZE1Bb0UyUVdSOGNmQWZkZDFKeGN5SEV1enVScVhUajdEd1YxUGx1TGFkaE03aUljM3Q4ZW1MZEVvLW9uQVRqZUlRb1F3R3FuR2lkOWZaZk9icG1QZ2VVSnZHZlEzdU9iVmZQQWlyS1Vxb3JPSXBPNjJNUXN2YWhYa2tIXzZKUEtjelNxb2h5VklRUUtLNHowaEZrNG9VdVVKXzdmVl9tNThwTTAtSnB0NXJF0gG4AkFVX3lxTFBwR1duakhRLVpSczl6REFlQ2lrMU10XzF5aFJtMXZEczdGOWhGOWJieWwzeXlWQTdpVTJQRWRRcUNLcVk5MmxIUC1CYnd4X3p5bnhWZEFYUkFtLTlDMU9zWGRVYmtyek13LS1hUXN4ZGVHbHNPb3VzYW9XSHBWTnA0Y2FaTXkxeGp6bW1QZkpMTlBfSUVzWWt2UEtRZ3dEc1BLM0hSUWNiVFA4N21zdlItMmpuWTN2ZFdKWjgxeXo5cDNuamJ2OEl0STRnYlgyR19qWDNPTFhjVEY3TE5yT2FFejVPVFJXbV9rZ0R6cnFOazF0TXYtSjBhR1h3WnBJWkRsdUl4Q0J4LUZlU0FfSVg5WFN3b19pMW9tdi1uNnBpWlJGNVNhNkpCemo0UFlIZHU4WkVKSUd4Tg?oc=5"
+        }
+      ]
+    },
     {
       "id": "d6e45fc2ea24",
       "publishedAt": "2026-12-27T07:00:00Z",
