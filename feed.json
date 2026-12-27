@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:44:46Z",
+  "generatedAt": "2026-12-27T23:50:51Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63% in its latest daily session; headlines flag AI-bubble concerns and broader market risks but do not identify a specific cause for the move."
+    "caption": "The Nasdaq Composite rose 0.63% as headlines described largely steady stock futures and markets awaiting Fed minutes ahead of the final 2026 trading week."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,33 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "abb9490b03cc",
+      "publishedAt": "2026-12-27T23:00:00Z",
+      "section": "hourly",
+      "label": "Market Outlook",
+      "title": "U.S. Futures Await Fed Minutes as Final 2026 Trading Week Begins",
+      "body": "Reports offered a mixed picture of U.S. stock futures ahead of the final trading week of 2026: CNBC described them as little changed, while Barron’s reported that futures were falling. Markets are also looking to the Federal Reserve’s meeting minutes for clues about interest-rate policy, including possible rate-hike signals. Those details matter because they may clarify the policy outlook that investors are weighing as trading resumes. The available reports provide no futures levels or explanation for the differing descriptions, so they indicate a cautious, event-focused start to the week rather than a clear direction for U.S. markets.",
+      "uncertainty": "The futures’ direction and what the Fed minutes will indicate about interest rates are not yet known.",
+      "sources": [
+        {
+          "name": "Google News: Stock futures were little changed ahead of final trading wee",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5"
+        },
+        {
+          "name": "Google News: Stock Futures Are Falling Heading Into Close of 2026 - Barro",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sVXBHX2dXRTdiZGdmOGdfb01JTEcySnVkRUhobVl4cnU4eUNBTEpaWkdkcHlZa2RtV1M4d2J4SXBGdmNsNlN5R1JtRUI2U3FMUXVLbGdvbVBzeHY4VFBhbF96VlBCMnFQTkphN1c4MnE1MWFTa0pKMVBR?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Futures Hold Steady as Markets Await Fed Minutes - ",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3eUpNYlRoU2UwakdtOF9jQnJjVGpFazdDR0E0aFFuY2YySnVkbVpTSzdDMnJjdllBV0RrazE1Ykg2cmRGSHVSSE5OblpGakdubEF3TEdkdExwSjRTanFrNnhTUU96dw?oc=5"
+        },
+        {
+          "name": "Google News: US markets eye Fed minutes as rate hike clues sought - China",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1hkOTVralg3Um8yUWJwYWZGVFpnSlJKMGstYWN4YnlMaFVld0NMUTBBRjVwX0tWdnJwY1FqRC1JNTdQRGw2YWpKalFSR2hWLXV4akVFSlZ0SFVSOHctcU9pbXVocXFPanhYLUNhSGYwVUJaSmNxVml3WlExdnRWUlYwSGpSVGRtNmxkX0FMakZNWVVs?oc=5"
+        }
+      ]
+    },
     {
       "id": "3d301644401a",
       "publishedAt": "2026-12-27T19:00:00Z",
