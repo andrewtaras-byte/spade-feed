@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:45:29Z",
+  "generatedAt": "2026-12-27T07:12:10Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%; the supplied headlines identify no clear immediate driver, focusing instead on AI-related investments, Federal Reserve minutes and broader market commentary."
+    "caption": "The Nasdaq Composite rose 0.63%, while markets focus on Federal Reserve minutes for insight into the inflation fight during a holiday-shortened week."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,98 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "d6e45fc2ea24",
+      "publishedAt": "2026-12-27T07:00:00Z",
+      "section": "hourly",
+      "label": "Fed Policy",
+      "title": "Federal Reserve Minutes Set to Focus U.S. Markets",
+      "body": "Federal Reserve minutes are set to be the main U.S. market event in a holiday-shortened trading week, with investors looking for details on policymakers’ assessment of inflation and the course of the fight against it. The focus follows reports of a Santa rally beginning in New York stocks and a weekly advance for the Dow, while the Nasdaq also rose. The minutes matter because they may clarify how officials view inflation risks and policy decisions, information that can influence expectations across financial markets and business financing conditions. With fewer trading sessions, the release may attract particular attention as investors assess the year-end market direction.",
+      "uncertainty": "It is not yet known what the minutes will reveal about policymakers’ views or how markets will respond.",
+      "sources": [
+        {
+          "name": "Google News: Federal Reserve minutes dominate a holiday-shortened week, p",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMGRKc1VJSUVLY1FRc2psX2FQSVV3QXJWN3hmV0ZnRlcwVkdfRWd1TGpqOHZ3RDBLdmh1ZXRqWFg1N3NlU3ZkNkpoWk9DVldrakxuM0s5T1pjZ0Y1VWZUV0g3d0ZZcHRJU29uWkFPTnQ5SWpJYlA5X3RLemdwVDZob1FrblYwbENFa3ZIX0ZhS19sam1DX1RJNWNOM19iVnRtajk0ZVJTbmJfekJnQkhkQXF3RDNkZF9NZk54T3ltQnZhZ1hCRGx0RW9zN2Y5Rzh1Q2xTaGdldjlaa1AwU05PQkVTUDN3U25weldtaWp3?oc=5"
+        },
+        {
+          "name": "Google News: New York stock market kicks off Santa rally, focus turns to ",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zN1lUN29pQUtOMzU3UlY2WFVrOUo5MUU2Z29IR19QLXBXY2pneERVWl9HVUNnVVJsVHlMekpJUElrTS1PU1FRcmlYbG9yU0RXaHRMZmZ2U0JfRWluTDZ5Rk53?oc=5"
+        },
+        {
+          "name": "Google News: Fed Minutes to Lead Holiday-Shortened Week for U.S. Markets ",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41cXktODlrVko4UElLUndZQk1kYTRUeVgybl9kbUZkeUNyc0NhbS1qc0tPR2U2Nl90OHBPeXBMWmhQZUd2ankxZUhyLTZqelRjTWlrTGFWQ3NJUQ?oc=5"
+        },
+        {
+          "name": "Google News: US Stock Market Weekly: Dow Gains 1.95%, Nasdaq Rises - HDFC",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWpVOHFwZkZnQ3RzU3YwbkRBaFUtbjlsZ2VfaTBwTUcxa2hpWDg0UWVBSHZwRVVEVWl4NUFOLU93ZWtrTXRIYTRXQUVmTjZxSmVzZXg5dE82Ukw0QlVyODh0RjRscE9qTjRQS0R3VHVzTy1aQktLZHRBUWdGYnV0b19NRGNqMUhET2xJRFY1WXE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "703ed8c6e3af",
+      "publishedAt": "2026-12-27T07:00:00Z",
+      "section": "ai",
+      "label": "AI Investment",
+      "title": "AI Spending Raises the Stakes for Corporate Returns",
+      "body": "Recent coverage points to a shift in corporate AI strategy from adoption toward measurable results. New Year messages from business group chiefs put AI back in focus and frame the next challenge as producing outcomes, according to News1. A separate report citing a JPMorgan estimate says six technology giants are expected to spend about $930 billion in cash on AI through 2028. At the same time, International Business Times highlights data-centre costs and debt as financial pressures that could reshape the AI business. Markets are already showing exposure to related infrastructure: Chosunbiz reported that memory-chip stocks were among the gainers in a session when global shares diverged. Together, these developments make AI a question of capital allocation as well as technology adoption. For large companies, the scale of planned spending raises the importance of converting investment into business results, while financing needs and infrastructure costs remain relevant to the economics of expansion. For markets, the spending plans and chip gains indicate that AI investment is connected to both corporate funding decisions and demand for supporting hardware, although the reports do not establish a direct cause for individual share moves.",
+      "uncertainty": "It is not yet clear whether large companies will turn their AI spending into measurable business results or how data-centre financing costs will affect those investments.",
+      "sources": [
+        {
+          "name": "Google News: Business Group Chiefs' New Year Messages Put 'AI' in Focus A",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rMDZrbTZUTmktMUxpdHR4eHZUT1BLMWtxM20tR0JoQ09jNGQ1cXhheTE5ZG1IajhxMTZna2ZqbzFRdVlFekVfazMydU55anJkdkoxdENR?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan estimates six tech giants will spend about $930 bil",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6TktxY1ZyRjRDcWtmYVBfQXpEbGJZZ09ENno1UmQ4WHdfaXFzZWd5RVhJcmRRb2tEbWhLem9Rd0hybm1samRhaUF1YnlKSjBFNGk4MWtzbU52bGFKQ3hGR0VTTkFVaURfVEwweXpoMU52OWZXTWRXVA?oc=5"
+        },
+        {
+          "name": "Google News: Data Centers and Debt: The Financial Cost Threatening to Res",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zR0pxVWFvcG9zbmVzdmVXSlM3aFF0ZG52N19lYlVrS3lHWTdjYUVFSzhtWXpBcldCQ0EydkJWbXQ4VklzSGhkc192V1VMbnJZSUpta3NGRjBxYUNKWlo5SU1QXzd0dTBNU2JSU0NZeU1feDg?oc=5"
+        },
+        {
+          "name": "Google News: Moderna and memory chips lead gains as global stocks diverge",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTZKM1ZSRFVEbE1Mck82ZHdkaFVNN1hjQi1LaXZXRklOVjY1aGlkb0tjX09ySFpkVHFnLVVuRWNWZkRGRy1ESnhocXBfT2Z6eEtyZjJPUEpwLXZCdEFaNTNybTE3bm5nMk94dllMcUFVOEZwbnVqcGhCTjdOOXBfbk8wRkZoZ2JJ0gGcAUFVX3lxTE1mY0lqYlBXbEFnR0FWYk9pQWdUa3JmYzZPbkZaWDc2VkhXdUxidVpINEEtYkp2NEdIZnozUmlucUhfOV92UVQ4Wnp2RXlraDczaFVyYUZ4TVJOOUpueENzU0xQbmdmXzlmNUlYcWFra0FYNGZlVHJmWHBXSlFMOEQyTE9iVVVPTDdIN2lMM1pIM0t1S1FCRmVyRnpCSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d56d0d91d6bd",
+      "publishedAt": "2026-12-27T07:00:00Z",
+      "section": "jpm",
+      "label": "AI governance",
+      "title": "Chase Limits AI Agent Access as It Works on Safety",
+      "body": "Reports say Chris Stang, identified as Chase’s Infatuation founder, uses an AI agent daily, while the bank limits agents’ access to accounts; a separate report says he is working to make agents “safe” for Chase. The coverage highlights a practical issue for banks: AI tools may be useful in financial activity, but granting software account access raises questions about control and safe deployment. For JPMorgan Chase, the decisions on the pace and scope of access can shape how it introduces AI agents, while also offering a point of reference for businesses assessing similar tools. The reports describe access as limited and safety as a work in progress. They do not establish broader deployment or quantify any operational or financial effects.",
+      "uncertainty": "The reports do not specify what account permissions Chase may ultimately grant to AI agents or when any broader access may occur.",
+      "sources": [
+        {
+          "name": "Google News: Chase’s Chris Stang uses an AI agent daily while the bank li",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZkp3eElXTGxTMXVjOWg2cU9iQkFTMmhXTXJmRTBoY2U1MHNrSmUtNUJLN28zOUNuRi00UUxPdTBzNnk0TVk1LTlrNnRaNlFuYW9nYkxmSjl4TWlod183T1htcjFZWmY4UTY4QTBUUm5YeUwxbVZKS2s3b0o?oc=5"
+        },
+        {
+          "name": "Google News: The Infatuation founder has survived 3 innovation waves. Now",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2RPNUlXV3NESHA2bmhXTzdub2xWSGwtNERpQnRXbENtbW91VU1zNmFXUFZvNGZ0SFRhbkhlZU05OWlBRzNrbmdDbktkZkxiWEpwcF9OS3hxUHNsSGdDbmVOcE1uUnhWY0ZWSFdsakdVblNjVWlHdG9GLWhIREhhZ1RUeVcxNkU5d2lSYUI0Z3ZUYVU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "30fac97e9730",
+      "publishedAt": "2026-12-27T07:00:00Z",
+      "section": "msft",
+      "label": "AI Spending Controls",
+      "title": "Microsoft Previews Copilot Spending Controls for Organizations",
+      "body": "Microsoft is previewing tracking and spending controls for Copilot, with reports indicating that organizations need separate tenant spending policies. The development places budget governance alongside the deployment of generative AI tools: businesses evaluating Copilot must consider not only access and licensing, but also how usage is monitored and spending is managed. Separate policies could add an administrative task for organizations overseeing multiple AI services and budgets. The reports contrast Microsoft’s approach with Amazon Web Services’ ability to block Bedrock requests, highlighting that providers are offering different mechanisms to manage AI consumption. For businesses, spending controls and usage visibility can inform procurement, internal oversight and decisions about broader adoption. The preview therefore concerns both product administration and the management of potential AI-service costs.",
+      "uncertainty": "It is not yet clear when the preview will become generally available or what specific limits and billing options it will support.",
+      "sources": [
+        {
+          "name": "Google News: AWS Can Block Bedrock Requests; Microsoft Copilot Preview Re",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZE9PYkVJOG5VTVpYZFpKeTFrbDhXWllzWl9LSFFCWkxhRk1fUW51VXRKOFdXR0NPTHNycFM3aDUxb0pBeENRZFZxQ1Qxb044QkdVMkZENGpMMDQwMkxVVWlVazlzSjFQTkZVOWhvVjJJUm9Hd3ZRNWtRU1RhX19ybHlXeVNWdmliLTNFMjg3YXdubWNseHhPQktwYlcwWEVKNTBmT3pJek50NGRmNmxPVmlTNloxTjB5dkRmQy0zbGlianZScVVmSGZnWUVQb25pSlV3?oc=5"
+        },
+        {
+          "name": "Google News: AWS limits launch spend blocking to Bedrock accounts; Micros",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMEw4ZDFLUnBtX3N6eHc5Nk5rSFk0ODMxMWZaU1BWN3J5Tl80eXhSTFI4XzI3dFNDRVVwUVZmSUFXWUc5ODQ5V0xxdU1iR05fV2tvajAzbFdBSERDSWlQQ19fVDJjT0JRZGNVOGtOeEZ2Njh3UEJ4Nm5sbG9NM3NrMnpGNGZXNnM2VFdFdnJfc3l2S3dYSDJ0UERCSnRBWXVHRURIUmIwbmZVWmpHUDJN?oc=5"
+        }
+      ]
+    },
     {
       "id": "23c0e01321ff",
       "publishedAt": "2026-12-26T20:00:00Z",
