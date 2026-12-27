@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:33:15Z",
+  "generatedAt": "2026-12-27T19:44:46Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, with headlines highlighting investor attention to Fed minutes, advanced chip-export restrictions and broader U.S. economic data."
+    "caption": "The Nasdaq Composite rose 0.63% in its latest daily session; headlines flag AI-bubble concerns and broader market risks but do not identify a specific cause for the move."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,21 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "3d301644401a",
+      "publishedAt": "2026-12-27T19:00:00Z",
+      "section": "hourly",
+      "label": "Business Pricing",
+      "title": "Federal Reserve Survey Highlights Limited Pass-Through of Tariff Refunds",
+      "body": "A report citing a Federal Reserve survey says only 16% of firms are passing tariff refunds to customers. The finding puts businesses’ handling of tariff-related refunds in focus. Whether firms pass refunds on or retain them can affect customer costs and company finances, making the issue relevant to assessments of pricing behavior. However, the report does not establish that firms’ decisions have changed overall inflation, consumer spending or corporate earnings. It is a limited indicator of how some businesses are handling refunds, rather than a complete account of how tariffs are affecting prices or firms across the U.S. economy.",
+      "uncertainty": "The available item does not specify the survey’s coverage, the size of the refunds, or how firms that do not pass them on are using the funds.",
+      "sources": [
+        {
+          "name": "Google News: Fed survey: just 16% of firms are passing tariff refunds to ",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW10bTR3WW9vSW16WlM3RnpTR1NEOEEwdEZrQjBPQmE4ZXpJUXYxUVgwZWVHR3c1NTcweThueFBEVTA4MlQwTnRDRFZnaEh6RGlESmRqZUZfUGptVGgxTV9MRW5kYy1EMHJkMGR0bGQ3U1E3Z0otYjJ5aWc0VElmVEJLU2hibWxqTnNiUVBkem5haUduNnVwcGRiQUdfV1BVVWFr?oc=5"
+        }
+      ]
+    },
     {
       "id": "d6034f4b4a3b",
       "publishedAt": "2026-12-27T14:00:00Z",
