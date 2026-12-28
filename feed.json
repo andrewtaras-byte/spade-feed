@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:50:51Z",
+  "generatedAt": "2026-12-28T06:26:20Z",
   "nasdaq": {
     "values": [
       25366.08984375,
@@ -33,7 +33,7 @@
       25028.9609375,
       25187.150390625
     ],
-    "caption": "The Nasdaq Composite rose 0.63% as headlines described largely steady stock futures and markets awaiting Fed minutes ahead of the final 2026 trading week."
+    "caption": "The Nasdaq Composite rose 0.63%, while headlines cited chip worries alongside falling Nasdaq futures."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,98 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "f04585382a73",
+      "publishedAt": "2026-12-28T06:00:00Z",
+      "section": "hourly",
+      "label": "U.S. Markets",
+      "title": "U.S. Futures Weaken as Investors Weigh Chip Concerns and Fed Minutes",
+      "body": "U.S. stock futures were lower after a three-day market break, with one report attributing the decline to concerns in the chip sector. Asian markets were also set for a cautious start, while reports said U.S. chip controls on Beijing weighed on Hong Kong shares. The developments matter because chip policy and sector prospects can affect expectations for technology companies and cross-border business exposure, though the reports do not quantify any effect on U.S. firms. Investors are also watching Federal Reserve meeting minutes expected to provide insight into the central bank’s inflation fight. That information may shape market views on interest rates, which influence financing costs and business investment.",
+      "uncertainty": "It remains unclear whether the weakness in futures will persist in regular trading or what the Federal Reserve minutes will reveal about its inflation assessment.",
+      "sources": [
+        {
+          "name": "Google News: US Stock Market After 3-Days Break: Dow, S&P 500, Nasdaq Fut",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQm1fczZPNTdHTWVyYXZJZHlSX3lDNl9JWW1zRUxuVVVLZG1mdTFiT2pSRGttQ2lMOTRXYk5WUUVqempWVExtZVhNZ05QbGZSdkNfV0ZXc2JKcmkzVmhSNDZvQ3Jfak5UUUNjd3BwSG0wa05qU0V3ZDJqekx2ZmpVaW9OZWZRNnpDUnROYkotd0F4RTZzR0pCZ201TFNteldjR3hDYnFzMG9GeDBmVm9FenhoNmdSVXVITkNBMmFDdmFsWUY2SHdFLURaaXJmb2M0bFlfSS1vNVI5X2s?oc=5"
+        },
+        {
+          "name": "Google News: US chip controls on Beijing sink Hong Kong stocks and upend ",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc0plWElhTUJOSnU2N0FJLUZxMjR1a0ZmOVFsSTdvVTFydExhbWtaLWN1ZWRGNDcwd3huTkFVcTlFb01TYnRGOXNaX1FRVjhNOXNXaDloNVY5X21xOWV4dGdNMGN4NDVrNE5NV3BGX1cwLVJpX0E0am5RdmNsYU5XbTFrN3RMS1E4NVVoRGVsSXprM0d2MUdrdHdtcmNRSTdkODY1eHFSMkF0RWl0dGgtSXBzbmFzSXNrdXJGWDYxbHBxSjJoT043WVo0WDdaamFScG5JWE9MT2lpd9IB2gFBVV95cUxQc0plWElhTUJOSnU2N0FJLUZxMjR1a0ZmOVFsSTdvVTFydExhbWtaLWN1ZWRGNDcwd3huTkFVcTlFb01TYnRGOXNaX1FRVjhNOXNXaDloNVY5X21xOWV4dGdNMGN4NDVrNE5NV3BGX1cwLVJpX0E0am5RdmNsYU5XbTFrN3RMS1E4NVVoRGVsSXprM0d2MUdrdHdtcmNRSTdkODY1eHFSMkF0RWl0dGgtSXBzbmFzSXNrdXJGWDYxbHBxSjJoT043WVo0WDdaamFScG5JWE9MT2lpdw?oc=5"
+        },
+        {
+          "name": "Google News: Federal Reserve minutes dominate a holiday-shortened week, p",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVlFWUEJ3cHNCOXB5dEZ2WnFER0ExSkQxMjhUVVhkR2diM0lwNkNfLXc5YmhOVDYtQTFmSktvV1JEWWcxWVFSNmp6b1N4d2wxbkFPZjhBVEU5X2N0UXFaMkg2UGFubmpsVXBMVkhOTUQtRGlIS2hjUzRNV05Wa3kzZTlBbGxPSUtPZGlkTnNZSE1lTTlSeUFJTHJrODk5cjhLYS1yWHRQLW1XQk1pa2hLNi1FWkxGWC01Y0pRNmE2VHVYTm92LXNSZFNWNDQ1VF9nS3JhQnU5Qjg2VDBldVplVmtGdXQ0ZDBJVWZDa2hPbDF2X3BqaXNkcldNNUZLaGd3OFhaTm8td2dodzVSeUJUaHNIX1VON055Ny1feHdXRGxsYUF0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ffb5607ef21c",
+      "publishedAt": "2026-12-28T06:00:00Z",
+      "section": "ai",
+      "label": "AI Markets",
+      "title": "AI Commercialisation and Infrastructure Costs Shape Market Focus",
+      "body": "Recent coverage suggests that attention is shifting from the promise of artificial intelligence to whether companies can turn it into revenue and sustain the investment required to support it. A report frames Microsoft’s $360 AI proposition as facing a commercial test, while another says investors are increasingly focused on AI monetisation. Twilio’s AI opportunity is also highlighted, although its stock is reported to be down. At the infrastructure level, coverage points to Oracle’s Gulf data-centre plans encountering new export curbs and to higher interest-rate pressure on Equinix and other data-centre names. These developments show why AI affects businesses beyond software: expansion plans depend on access to computing infrastructure, financing and markets for the resulting services. For markets, the mix of potential revenue and substantial infrastructure demands is contributing to scrutiny of AI-related companies and spending. Headlines also describe concern about tumbling stocks in Asia’s AI sector and a possible cooling in data-centre expenditure, suggesting that enthusiasm is being weighed against execution, regulatory and financing risks.",
+      "uncertainty": "The available reports do not establish how much revenue AI products will generate or whether planned infrastructure spending will translate into sustained returns.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft's $360 AI proposition faces an uncomfortable test ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUW5xZ3RGT3FjeEZTWlRldjd4NGtReEQxNjNFNlRSM2RuWWpaQWdJNVQ0c3ZEZ0oyLXAybGFhdmE1dS1qXy05TEhmVE4tejhwVWllMmMzbWVmNGtrQUVka1RaYWx2U21BMjVJVTRsQURZRVpoWXdIcjJ3WnJpS1p0eC1NRlNQWUhZcXF6MWtlbnNwaHltMzBjQjJzVG5nR1dx?oc=5"
+        },
+        {
+          "name": "Google News: Twilio: The Stock Is Down, But Its AI Opportunity Is Expandi",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnlJYUlYY05CeEM2QWtBaDFrXzFwRmhTM0FMbFBUZFY3OHJVZWNaT2FLR0NKS3hKVTNwYzU2Q1JveDRZR0d5ZkI2dmhHUzZfSDl0bXV4bnJSTmlOWWQxcXBtLUQ1SnVWRzVIRHlMS1Bsb19jYWN6V3R6SjhLRTBLeFo0RE10dzA4eXhWSkF0NGtabEhvWnZhcUdB?oc=5"
+        },
+        {
+          "name": "Google News: Equinix Stock And Other AI Data Center Names Facing Higher R",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOThTLW1zRTVja2pkaTRoTC1pMW9rTEVOS2JhRnVxNTBzRFhURmVwQWhTNTc3eGdVVTFndlhMV0p2bnI3QWlydm1BZnlkRDdZT3RJVmltcUtfSlJoN1UxV19wMFMwMGdlZXRkVnJfUHlpUlNNOTFvdnE3R0pwN3dILUFRUDdZLUo0Z2FZMkRiYjdTbXlyNk9J?oc=5"
+        },
+        {
+          "name": "Google News: Investors are increasingly turning their attention to AI mon",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFVHWmh2Umx2aDZNczVQaTJVd3JxbFBOUTJYVUU1aDhHbzNDOEVzUE1ia2J6LWNuSkh2VWJsUHI2cjFlaERNSElpY3VWRGdIQWluVVVxMWFhOWZXR1NCdVJsRUlYU284MHA2U0hoNFRSbkZzYm1UTldaMGJWU2JKLVY4QVlSQ1FEYXdxRTlZRk9NbnBqRElLX3hDVnU1TDZjZnpLR2Z0Q1VQS0pBYUdkag?oc=5"
+        },
+        {
+          "name": "Google News: Oracle (ORCL) Gulf AI Data Center Plans Run Into New Export ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0FxWnVWYy15ZzhPNHdMZ01ieFUtQmt5VXMweVZnVlI1Qm5OQzVqcWVMZ25oVFNacUpRTVRscWVRMTcwMGNWSExkSWdPOW1FNVpxQWx6bmdMRmp0b3dxOG05U3p3bVBHcmw2amRtQzJCcWdhSHhERlc2NHE1dGVhUUxoVG1yUE1hMW45X3l4cFBzV2lRd3N1Q3hqWE9zbU9SRW9ZREtub19yNkcwY2ZnWjdMY3JxQlQ4Y0dSRXY3blbSAcYBQVVfeXFMUDhMUFZaSWRsTFdKUHBXa3Uxb3djTjF0d2FvWjFkVFl2RndxbWM1RXhJcnFzNmtvaVBlaC1aOEZPN1R3QjE1S1dQQXlfV0tfQVpRTFE1eUtGUGNFSE9IemUybzNhTzZsMVpSbjlDV2ZkMTVTRHFqd0lWalRVR0s4a2pFWVN2Y09TdWFPajRkdWFtV3A0bjBvelhwUWxXVXF0NUtPTzZGemlRdy1reDJKRzJCU21KYktIYnpLd0ZySUFLMkdyRGJB?oc=5"
+        },
+        {
+          "name": "Google News: Investors brace for a wild 2027 as US curbs and tumbling sto",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3B3WEdVTS1menpmZ3VoNVo2QnZuZV9WTlpYdGZmVi04YkR5OUFMUXlqMHNoMHFVNnRHcTkwVDFoRWUzTDFMSUVac2NzV1h0YUhvaF9QWDF4OERwVTFpNEdKZFRIVXFBSUZMTDVOMzh1RGpyOXNVOWdiTzVWQjBWOGw5ajVDSk9tb2RBYkpmcFV1cElJc24wVDN4T2xwb2RUenNSSE5iRTZFQ0VWX0hv?oc=5"
+        },
+        {
+          "name": "Google News: Lazard warns AI data-center spending may cool i... - Pluang",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYW1ZTmN5Y3ZYencxUjRKT2QzaldDVENscllpN3pJOHl4T1BySFV2UUhBMWZENEs5V1ZONER1UzE4YWY5Q3BLR0xWX3NUcHU3b2EySDVNSkk3cFVTaDd6NVdaUExsbjNXMTZsMzZvNF9OUVZybmtfeWY3SDRVM3IwM1hoU3hyRzk1dDVxZXdpeFc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f6893033bfb7",
+      "publishedAt": "2026-12-28T06:00:00Z",
+      "section": "jpm",
+      "label": "Corporate Lending",
+      "title": "JPMorgan Chase Provides Klabin With $100 Million Pre-Export Loan",
+      "body": "JPMorgan Chase has provided Brazilian packaging maker Klabin with a $100 million pre-export loan, according to a report by Lesprom Network. The transaction places the bank in a financing role for a company in Brazil’s packaging sector and links its credit activity to export-related business. Pre-export lending matters to companies because it can provide financing before export sales are completed, while giving lenders exposure to commercial borrowers and trade activity. The report identifies the loan amount and its pre-export classification, but does not describe the facility’s duration, pricing, collateral or specific use of proceeds. The deal is a concrete example of corporate financing, rather than evidence of a broader change in JPMorgan Chase’s lending strategy.",
+      "uncertainty": "The report does not specify the loan’s duration, pricing, collateral or intended use of proceeds.",
+      "sources": [
+        {
+          "name": "Google News: Brazilian packaging maker Klabin takes $100 million pre-expo",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUmlvQ0ZFTnRxUXRHSE5YOGFHZTc1blUwdzM1NUVpWVROWElwd3dzMHdidl9oYlhFMkp6aDUzNWJrUGE4V1VBT2M5akh5V0JSVE9kYkVEcUNFMDR5NVh3a29JWlF2QmU3MWF2aFZYTjU4TVExdmZPYWRWeGo1aG5kSzlRbVM5MDd5RmN1NlY1TUFoNzd4bkJsZlE5ZUVvY3Y1WlFoSkhTMmVPbWZpYWJCWmZtYUM5WFpqSVNGWW5ZVGRjYy1N?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a39b8527a8a0",
+      "publishedAt": "2026-12-28T06:00:00Z",
+      "section": "msft",
+      "label": "Cloud spending",
+      "title": "Microsoft’s Azure Growth Faces a Test of Capital Returns",
+      "body": "Microsoft’s stock is reported to be down 1.3% in 2026 even as Azure growth reached 48%, according to TIKR. Its analysis frames the company’s January results as a test of whether spending on capital expenditure is producing sufficient returns. The contrast puts attention on the economics of cloud and AI investment: strong demand growth can support revenue, but investors also need evidence that infrastructure spending can translate into returns. For Microsoft, the report makes the coming results relevant not only for its own valuation but also as a signal of how markets are assessing large technology companies’ infrastructure spending. The headline does not provide the spending figures or the underlying calculation for either performance measure.",
+      "uncertainty": "It remains unknown whether Microsoft’s January results will show that its capital expenditure is generating sufficient returns.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. Jan",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVnhvOWxaSG1RYUN3VGxrT2xvbHY1TVAwcndYMkhvbnpFdjdudGJpbVdCZWY4TEN0LW1CU0xONTY5bWFTdDJuYTVPb1dZMm1WejQxTHFESzlKWVh5RGhDTHQ4Umo2RFoySjlQRk1fZTY0dlhrTExLMWZDWE1Na3JlYlFsZ2pUMUJHdy1wYmwxdGx5cU80ZzBCZ0VvdHh2Y2RsUG94bmltVklfRGxZc2NTMGdhYkxIMVU?oc=5"
+        }
+      ]
+    },
     {
       "id": "abb9490b03cc",
       "publishedAt": "2026-12-27T23:00:00Z",
