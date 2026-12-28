@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-28T06:26:20Z",
+  "generatedAt": "2026-12-28T17:46:05Z",
   "nasdaq": {
     "values": [
-      25366.08984375,
       25136.26953125,
       24509.759765625,
       24328.380859375,
@@ -31,13 +30,13 @@
       25017.279296875,
       24745.98046875,
       25028.9609375,
-      25187.150390625
+      25187.150390625,
+      24998.591796875
     ],
-    "caption": "The Nasdaq Composite rose 0.63%, while headlines cited chip worries alongside falling Nasdaq futures."
+    "caption": "The Nasdaq Composite fell 0.75%, with headlines citing U.S. strikes on Cuba, a pullback in big tech stocks and a China chip bill as market pressures."
   },
   "jpm": {
     "values": [
-      342.82000732421875,
       346.19000244140625,
       338.2099914550781,
       329.9599914550781,
@@ -66,13 +65,13 @@
       305.92999267578125,
       307.5,
       308.989990234375,
-      311.5
+      311.5,
+      311.25
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      523.0,
       523.8800048828125,
       517.989990234375,
       506.239990234375,
@@ -101,11 +100,35 @@
       458.760009765625,
       458.9100036621094,
       460.2099914550781,
-      466.6300048828125
+      466.6300048828125,
+      464.8800048828125
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "4d06fa676f6c",
+      "publishedAt": "2026-12-28T17:00:00Z",
+      "section": "hourly",
+      "label": "Market Reaction",
+      "title": "U.S. Stocks Decline as Cuba Strikes and Chip Policy Rattle Markets",
+      "body": "U.S. stocks declined as reports of U.S. strikes on Cuba and a China-related chip bill unsettled investors, with a pullback in large technology shares adding pressure, according to market reports. The move extended beyond U.S. equities: a separate Reuters report said the Cuba attack pressured world stocks and lifted the dollar. The combination matters because geopolitical risk and uncertainty over technology trade policy can shift demand across equities and currencies, while weakness in large technology stocks can weigh on major indexes. The reports describe a market reaction, but do not establish how long it will last or how broadly the policy debate may affect companies.",
+      "uncertainty": "It is not yet clear how long the market response will last or what effects the chip-policy debate may have on companies.",
+      "sources": [
+        {
+          "name": "Google News: Wall St falls as China chip bill, Cuba strikes rattle market",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+        },
+        {
+          "name": "Google News: US attack on Cuba pressures world stocks, lifts dollar - Reu",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+        },
+        {
+          "name": "Google News: U.S. stocks fall following U.S. strikes on Cuba, pullback in",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORXNEUXZ4WVpENVVYX1kxbTVrR3lfOEJJNVA0WDFXb3JNUk9oUmMzby1yWmRkbDJhbjRxTTNGbmxnNS1iVGNzc215cWhvZmVZUFBzX0RjcGRqMTVWLW10WjdNRGFUUUV6UWppRnFHMkR3QTA1X2ZleGZMYTJRZlVMN0I1R0hjNXQyTy1TNi16SHg5ck5yY2w0dDRGYS1NUEh4N2tRZUdOdkt5c2ZqOENWR2JWSmJtZXc1UjdGdlQybVFfaEszOFVGNDVxWlhSS2lZamF4WXRVckw?oc=5"
+        }
+      ]
+    },
     {
       "id": "f04585382a73",
       "publishedAt": "2026-12-28T06:00:00Z",
