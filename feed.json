@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:46:05Z",
+  "generatedAt": "2026-12-29T01:52:17Z",
   "nasdaq": {
     "values": [
       25136.26953125,
@@ -31,12 +31,13 @@
       24745.98046875,
       25028.9609375,
       25187.150390625,
-      24998.591796875
+      25090.630859375
     ],
-    "caption": "The Nasdaq Composite fell 0.75%, with headlines citing U.S. strikes on Cuba, a pullback in big tech stocks and a China chip bill as market pressures."
+    "caption": "The Nasdaq Composite is down 0.38%, with headlines citing China tensions, strikes on Cuba and a U.S. chip export ban as pressures on stocks."
   },
   "jpm": {
     "values": [
+      342.82000732421875,
       346.19000244140625,
       338.2099914550781,
       329.9599914550781,
@@ -65,13 +66,13 @@
       305.92999267578125,
       307.5,
       308.989990234375,
-      311.5,
-      311.25
+      311.5
     ],
     "caption": ""
   },
   "msft": {
     "values": [
+      523.0,
       523.8800048828125,
       517.989990234375,
       506.239990234375,
@@ -100,12 +101,34 @@
       458.760009765625,
       458.9100036621094,
       460.2099914550781,
-      466.6300048828125,
-      464.8800048828125
+      466.6300048828125
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "fdde37eafbe7",
+      "publishedAt": "2026-12-29T01:00:00Z",
+      "section": "hourly",
+      "label": "Market Risk",
+      "title": "Geopolitical Tensions and Chip Curbs Weigh on U.S. Markets",
+      "body": "U.S. equity markets weakened as reports of U.S. airstrikes on Cuba and tighter semiconductor restrictions involving China weighed on sentiment. Reports said the S&P 500 and Nasdaq ended lower, while U.S. stock futures remained subdued; Asian shares, however, were reported higher amid hopes that Cuba-related tensions might be brief. The divergent moves show how geopolitical risk and technology-trade policy can shift expectations across markets. For U.S. businesses, restrictions affecting chips may add uncertainty around technology supply and cross-border commerce. The market response to the Cuba developments also reflects concern about the duration and wider consequences of the conflict. These developments are market drivers, rather than evidence of a reported change in underlying economic data.",
+      "uncertainty": "It is not yet known how long the Cuba-related tensions will last or how the semiconductor restrictions may affect markets and businesses.",
+      "sources": [
+        {
+          "name": "Google News: S&P 500, Nasdaq end lower as China tensions weigh; KOSPI rec",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXptY2d5UW8wNGVJZzVXdGtCci1kV2ozZVBkbXVERlJiRjR6WFZkSXMyTWt5UkxIUUZ1Sm5Sei1QcEpCWUlTZU9ub0tIdTdkek9zYWwyVXJ0RUF6dFhtZy1RT3RlQTg4R3BIR280WktSQlhyOG50OUd3SURIcW1qUENRV2RYa0ZlMnU4a1U4R19yODFrc1hBTFRXbWVMcExIMXFlRXZDeU5lbGxRSjF5UHo4SndITXhKM1ZibTdUQlZfMU9XbUNYVjJjWkdvaEdyYlI2elZnT0tzSzA?oc=5"
+        },
+        {
+          "name": "Google News: U.S. stock futures subdued as Cuba strikes, AI chip curbs we",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVIyZ0FERHN2VkpYUnUyUENzc0Jfb2VTdnlBaVpqb3RYTFJfU201aW5TeWF3OVF2TmJQc0FNOVh0dmdxSjVSbGtFN3h4aU1RaFhPQnVCRnhLRTNnUGRBVEVCTjdfdEs0RkZ1R3U3NzJIS1U2MzB3SldITmNiT2dFZndiWmxqT0N4TGRLWGFhZWJmdWM1ekZFMklkWnNBNWdFUWF4NVhJRlJHckFNN09uLWVXSGthdEgt?oc=5"
+        },
+        {
+          "name": "Google News: Global Market Today: Asian shares gain on hopes Cuba tension",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOd0pueGFaUTBNeFk4U0QtVHc1LWttWFZ1X2xuVzk3X0xoN1U2eFdoNXJJZzloYlJQaUJHX0F5Rmk1Q1I1aFJsSm44NW5jTFBfb3p2cTRMUHZMR0UzYkZsTmRSRFl3aTVVVExSOVFiZ19jTHVhZHk0eHVTSGVhT0RsWC1zZ25xYnNaeDdVVy1PcXM5R2VUVHczZGhMSEV5cGxpVEp2anNwaWU1R1p6TUJVejFUSjdYY0ladF9GbmlZTVlycWk5RGpYVi00RE5NLWlyLVptZGhJMWpCS09mVktwVUQ4YllrZ9IB6wFBVV95cUxNWGcwMm5vTktyQjBpSVZwcFNOT2hOVmJlV3pOcWVjQ1djVUlicHF0RUNtcURxSnJSOW4wVWdsbkN0MVdwUElEWno3SEFwbzdZQTdCVVkxTFRiS1MyVDRVdTMtZlFlTEhnTlVqTDFQSmFkcGJ4clFIX2pBeTJjbk00MWJGV25xVlByamRPTUpTUy1MMWlDUVNOWFVGNVlyOTdBS1pYOUh5WUtkM3JveGZPcUttWGNxbkN1bGUyQjRzeThNZXd2dVlCV295ZTZTTWFrTE10eTRKak9uWHVUM2JhaWwyc2VGTzdfbXNr?oc=5"
+        }
+      ]
+    },
     {
       "id": "4d06fa676f6c",
       "publishedAt": "2026-12-28T17:00:00Z",
@@ -3707,113 +3730,6 @@
         {
           "name": "Google News: Is AI Making iPhones More Expensive? Micron Among Big Winner",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFp2TEJ4cGwtLUhPWkFJTGJvTXlrblIxOXpuMDliR20tZ2NhTGVWUW5GeHdSRExqUzI0QV9nR1pKYnpEdFViMHBBaHlJdFluMHdOWXlGN2FRQ3ZYZVItX0FidWVucDh1dHFXQVhveUNKWVc5Y2pLQVl2UU5MdW1WMHVzcmRqNFQ3S3VHZkRnci1PLWtoNjZtTldVZUxpWWhtWWx3NUZjRzNydGVrRzJPU21QYjA1WnQyWDk2bW5qU29sZm5tTExYRw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f2fe5650c1a6",
-      "publishedAt": "2026-11-29T00:00:00Z",
-      "section": "hourly",
-      "label": "Technology Shares",
-      "title": "Nvidia Shares Record Sharp November Decline",
-      "body": "Nvidia shares fell 26% in November, their steepest monthly decline since April 2022, according to two reports in the supplied items. One report frames the move as a reassessment of the company’s valuation, while the other confirms the size and historical comparison. The decline matters because sharp changes in a company’s share price affect its market valuation and can influence investor sentiment. For businesses and market participants, the episode also highlights the importance of how investors value the company’s shares. The reports do not provide underlying financial results or explain the factors behind the month’s fall, so they establish a significant market move but not a definitive account of its cause.",
-      "uncertainty": "The available reports do not establish what drove the decline or whether the valuation reassessment will continue.",
-      "sources": [
-        {
-          "name": "Google News: Nvidia Shares Fall 26% in November as Valuation Faces Reasse",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5weTVJOVhFdmY3dDVEa09FRFZ0WnlPYWxJTjFldmdPOW1OY3NHWlM1elpXaF96MW50WUZZakxMRldFZGVkMEhKZnlGT1pWck1JS29SVGRWZFllUQ?oc=5"
-        },
-        {
-          "name": "Google News: Nvidia stock drops 26% in November, worst month since April ",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnFDZUtQSk9XSF9qaVNwVklDUElNLUdwTjY0T3NGZXRHNnJkWk9iMkktUGdxYmttTTdhb1BRZFNkZm9lM3pvLXFNTENFbzBNcEFkTER2bTVWa1pZSWtLSWozY1FDb3VMS2JpQWxBNkgyMEMzWndaWDQyb1JzQ0hOSDZPcUIxVlBIT0dENHJmREVndzhj?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d97209d6ab2f",
-      "publishedAt": "2026-11-28T19:00:00Z",
-      "section": "hourly",
-      "label": "Equity Markets",
-      "title": "Technology Share Weakness Puts Rates and Market Outlook in Focus",
-      "body": "U.S. markets are facing pressure from an AI-stock sell-off, while the Nasdaq has turned negative for the year, according to recent reports. The retreat matters beyond technology shares: HousingWire says the sell-off is complicating the outlook for the 10-year Treasury yield and mortgage rates, which affect borrowing costs for households and businesses. The available headlines do not quantify the stock declines or any change in yields or mortgage pricing, leaving the scale of the impact unclear. Investors are also watching upcoming U.S. jobs, manufacturing and services reports, alongside Salesforce and Marvell earnings, for further signals about economic activity and corporate demand.",
-      "uncertainty": "It is not yet clear how long the technology-share weakness will last or how it will affect Treasury yields and mortgage rates.",
-      "sources": [
-        {
-          "name": "Google News: AI stock sell-off complicates mortgage rates and 10-year yie",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUY1RyT0gtY042a3ZrWmNqR1FrY0xENlI1QnFHcVBIYVVyWUpwVGVkWWloOHk1b0N4eUxiSU5iQmNtZWFqajhvSkVwOHl1THR0ekJCRUdpRFh3TU01aUxCT1lXSGJQb0tWZ0FiSzB1SVhZQzJTTUpR?oc=5"
-        },
-        {
-          "name": "Google News: Nasdaq Turns Red For The Year - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaUhWLVdDQi05aHVLU1hiMkdFRnIyYmNObm9fNV93R3Z5ZEt1b0QzTHdUSmVJOWZaNGlheDdnckJWNWNKcW5zNkMtOUJHWmg3Q1hNUkFyTUwxSFNlMUVacV95dGllbkM1MlUxV2FlUVl3YmRMdXpjdWxWemV1Zw?oc=5"
-        },
-        {
-          "name": "Google News: US markets week ahead: Investors eye jobs data, manufacturin",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdlhVdXJuSHJlZ2JaVzRZVWlPUHE3UFNmQVpTcVc5a2ZfYk5FcnpUN1pmczU3MVJlcjhTVVphc3p3OUwxY2stWmpmaXN1VWxhbnZqcDFhR2pOQWdHV2RYR1dkUmFtNDZZbks1VE1ncWhiN3h6RXB0ejJHVG1RbkVSMzEzSG5BT19vQXlRc3JnU2t0WHNMMWJTZDUyRExFZ1paRVY4VHhkSFdYYWphRUFjNEZPdV9tUjd5SUVOLVc5T19xbEJYMks3NHJlbWV3c1FLZF9KdDl1V2UwcDd0U3VUNlZPZ0hWc3FYQUxIbVllZmExNjUtRl9nMm9CVDNXZ183YUMyZdIBigJBVV95cUxNendkaUpxVjN2clktSHkxYktoOXhpa2FvWUhSS1gxbG9xeFdLZjJMcFQ0Y3AxUlE3VzFGU3NNVE5ERUZJOXBqR0ZyR1pHelJiMEI3V2FhT1BJczFsdF9DWVdEbWhzOEE0Q2JENlN1T0lHaUE4ckg3dFBvSlVvdFpUWkJSbmFfWHR1Zi1HN2Q2cFAyejRXX1VvV1FVYl8zM21HV2FYOHhFRmJlSXUtUTFtZjVJaE9DQldSUzZIMDFjNkg1aHBSVTliZHRxMVhGZUwwODF1blJlLWpZc1ZEcE42bEYwZkktV0xZbU83VGtOTnZFNzJ0bVlXeDA1Zk8zMDJUM2JmWFVxeFkzZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0bf22dc8f56a",
-      "publishedAt": "2026-11-28T19:00:00Z",
-      "section": "ai",
-      "label": "AI Investment",
-      "title": "AI Infrastructure Spending Reshapes Corporate Costs and Market Sentiment",
-      "body": "Recent coverage points to a widening AI infrastructure build-out by large technology companies, with spending on data centers and AI-related capacity drawing investor attention. A report says cloud companies’ revenue growth may outpace their investment growth in 2027, while other coverage highlights Alphabet’s heavy AI spending and the potential growth from AI chip sales. Data-center expansion is also affecting businesses beyond technology: one report says electricians are being drawn from other crews by data centers offering substantially higher pay. Markets are responding unevenly to the investment cycle. Alphabet shares were reported near a one-year low amid spending concerns, and Meta shares were reported 23% below their peak as its $145 billion AI commitment tested investor patience. At the same time, AI-related stocks have featured in both reports of a technology sell-off and coverage of a market rally. The developments matter because companies are committing capital and competing for labor to build AI capacity, while investors weigh those costs against prospective revenue and chip demand.",
-      "uncertainty": "It is not yet clear whether AI-related revenue growth will keep pace with infrastructure spending or how consistently that spending will translate into business returns.",
-      "sources": [
-        {
-          "name": "Google News: Cloud giants' revenue growth may outpace investment growth i",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN19vWHR0X1FCVWc2Q1BBakNQRHRxcFJ6S05rT0o3WUtpX1REcmFETjFFSmY3WGNBeVRReU95UWdMRlgxbXZfa2p5NXpiUFhVNlVYb010dzljdXpIYmRRNjllZDZ3b09SSkh1Nk1DYWpVT3hyY2dIM2VUal9SOVNKaVlyTFFONVRZdjc2ZHNBSm9yLWxSOXdkTUkyM05KMjRPQWR4bUI3eUZNaUxEU0M2WlZNMlREOWI1VzRRMXY5MThEQWp5NnR1TUZyMGVYN1VBQ0J5NWd1M3RpMllXdXlvbGNjN0HSAeQBQVVfeXFMTTdfb1h0dF9RQlVnNkNQQWpDUER0cXBSektOa09KN1lLaV9URHJhRE4xRUpmN1hjQXlUUXlPeVFnTEZYMW12X2tqeTV6YlBYVTZVWG9NdHc5Y3V6SGJkUTY5ZWQ2d29PUkpIdTZNQ2FqVU94cmNnSDNlVGpfUjlTSmlZckxRTjVUWXY3NmRzQUpvci1sUjl3ZE1JMjNOSjI0T0FkeG1CN3lGTWlMRFNDNlpWTTJURDliNVc0UTF2OTE4REFqeTZ0dU1GcjBlWDdVQUNCeTVndTN0aTJZV3V5b2xjYzdB?oc=5"
-        },
-        {
-          "name": "Google News: Alphabet stock dips near 1-year low amid heavy AI spending b",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNnJpV3JValJFWGdrOGEzTWM2M0NOS0RpZUNheDU5eEIweE0taXNDaUpManJQcDQ1d1NESHZJV0xGWjI3MWY3bjRieEhUeEJuTERYcHdlbHRudkRWM2JqRTdHN1A5M29Pc3l0SkpKaGlvRmhqM000MmUwa0tab2VBTUNtTzBGb0NLend3Z0ZPY2QtT3NtRV9UZUxvMXFkQQ?oc=5"
-        },
-        {
-          "name": "Google News: Meta Shares Sink 23% From Peak as $145 Billion AI Bet Tests ",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kdjFnQXFaWWQwdmFOMUpXRmcwbkhxZnRSZHhqZFNMUm92UVVSUktFbzk1SjF3U2hhb1otOENUbHNWU3BjbHFsZnozYUxIQTROUlNpamxhcmN0eEluMVkxcWJCTDdyQ2hybE1VRHpxem1nNE1FNFE?oc=5"
-        },
-        {
-          "name": "Google News: Electricians Lose Crews to Data Centers Paying ‘Triple’ - Fo",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbFgtSlhqd0pZUEQwdUVjYTlheEcxYVhqODk2S0ZEa2tfZUFLM2NldVJkQjcyc0pWT0NGZURra21md1VTUmp2anFxTzNDTVBNNmk4TTBNRVpiMnFuUkFZNjJfZ0dITjBlakkzbEZleF9adVpxRnhSdWZLT0lZRnlsdXhDZVgyMzFL?oc=5"
-        },
-        {
-          "name": "Google News: US Stock Market Enters Correction as Technology Stocks Fall ",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcEF0MElWSS04Y0ZvQ1h3MDlmUjdHTm5RN2N3M1RDWlhjdjVXcUxraVhjblZmTW9wX3JzdzU2c19LVEdqQ3I5RG5FWUp4d01VUzRJLVJrQnBPaEt5OUJ3czVXMzRGTXBzOS1Zc3VURjhzV0hIWFA5d3RZVmNMWVc0STQ2SjRJelk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3ce79dce82cb",
-      "publishedAt": "2026-11-28T19:00:00Z",
-      "section": "jpm",
-      "label": "Loan Portfolio Sales",
-      "title": "JPMorgan and Citi Reportedly Seek Investors for Loan-Book Slices",
-      "body": "Crypto Briefing reports that JPMorgan and Citi are seeking outside investors for portions of what it describes as their “AI loan books.” The item gives no information about the loans, portfolio size, or whether any transactions have been completed, so it supports only that the banks are shopping slices, not that they have sold them. If confirmed, transfers of loan exposure could matter to banks and investors by changing who holds associated credit risk and by signaling investor interest in this lending category. The report does not explain what “AI” denotes here, limiting assessment of the assets and the potential implications for either bank.",
-      "uncertainty": "It remains unclear what “AI loan books” refers to, how much exposure is involved, and whether either bank will complete a sale.",
-      "sources": [
-        {
-          "name": "Google News: JPMorgan and Citi shop slices of their AI loan books to outs",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LOEdUVEJiSmtfbldBNHc3QTJ0YW96SnJCTURDNm5PODd5Z3g2QjdIZWVYeHJGUkhYR1FUSDNnQzFlVl8zZVVqem5DQ3ZiVnhvWHg0cU1jUm9CWFlzQVBDYzR6M3NiZUM5WFpVS1VpOA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d33d6cefa067",
-      "publishedAt": "2026-11-28T19:00:00Z",
-      "section": "msft",
-      "label": "AI Infrastructure",
-      "title": "Microsoft Makes Azure AI Gateway Generally Available as a Standalone Service",
-      "body": "Microsoft has made Azure AI Gateway generally available as a standalone service, according to InfoQ. A separate report describes the release as including spending controls whose operation depends on traffic routing. The change matters to organizations deploying AI through Azure because a standalone gateway and routing-linked controls can form part of how they manage service access and spending. For businesses, the key point is that spending control is not described as independent of deployment design: traffic routing is relevant to how the controls work. This makes the announcement relevant to technology procurement and operational planning. The available reports establish the service’s general availability, but provide no pricing, detailed product specifications or adoption data, so its commercial effect cannot be assessed from these reports.",
-      "uncertainty": "The available reports do not establish the service’s pricing, the precise operation of its spending controls, or the extent of customer adoption.",
-      "sources": [
-        {
-          "name": "Google News: Azure AI Gateway Reaches General Availability as a Standalon",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRWdBSWlhMEkxMFFieFdQZmFhbno4VG9lSFhVODN0ZjhXYVpNR0pJZk5JUlZudlVndEVVWjZHOUpaYmhpTlNxNGlRZnBJSTRUU2ZNZFJhbXB5d1cyNzZFd0xCY21Mdw?oc=5"
-        },
-        {
-          "name": "Google News: Microsoft releases standalone AI Gateway with spending contr",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHBMNVZCVVZ1SVNaeC1ZQWQwemxKQlhpelFWWkFYQVZSa3dfc056OWdoOXhIaGlZLWpoWlpHd3BSMmxqLXRiX3VlRzAxTkc0ckUwVVhXeFZuT1lGSWd3YXVQd1pVak9TLVdaWnRQR0Jrd196bVd6ZlQ5bFRQV2t5TWp2NE1hVFQzSGx5MG4xbktmNEo0UDM5QmxaZGZja3NBSldLRFZaOHBYR0JXa0RoRTRGN2s5aVlMVmFCZTJScU1YZkQ0V0Jv?oc=5"
         }
       ]
     }
