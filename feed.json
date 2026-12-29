@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:58:49Z",
+  "generatedAt": "2026-12-29T23:35:26Z",
   "nasdaq": {
     "values": [
       24509.759765625,
@@ -31,9 +31,9 @@
       25028.9609375,
       25187.150390625,
       25090.630859375,
-      24976.173828125
+      24936.33203125
     ],
-    "caption": "The Nasdaq Composite fell 0.46% as declines in big tech, AI-related jitters and rising yields weighed on risk appetite."
+    "caption": "The Nasdaq Composite fell 0.61% as a technology sell-off led by Micron and rising Treasury yields weighed on shares."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       308.989990234375,
       311.5,
       311.4200134277344,
-      311.2850036621094
+      311.19000244140625
     ],
     "caption": ""
   },
@@ -101,11 +101,30 @@
       460.2099914550781,
       466.6300048828125,
       463.7300109863281,
-      459.94500732421875
+      461.8399963378906
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "4270a076df8e",
+      "publishedAt": "2026-12-29T23:00:00Z",
+      "section": "hourly",
+      "label": "Market close",
+      "title": "U.S. Equities Fall for a Second Day as Yields Rise and AI Concerns Weigh",
+      "body": "U.S. equities ended lower for a second consecutive session on Dec. 29, as weakness in technology shares and renewed concerns about artificial intelligence weighed on the market. Treasury yields also moved higher, adding to investor caution, according to Reuters. Reports identified Micron among the technology names under pressure, while the major U.S. stock indexes closed down. The combination matters because higher yields and uncertainty about AI-related prospects can influence how investors assess share values and the outlook for technology businesses. It leaves markets responding both to company-specific developments and to movements in yields and confidence in the sector.",
+      "uncertainty": "The reports do not establish whether the technology pullback will persist or whether concerns about AI-related prospects will ease.",
+      "sources": [
+        {
+          "name": "Google News: Equities end lower as AI worries, rising yields stir caution",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
+        },
+        {
+          "name": "Google News: Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads T",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5"
+        }
+      ]
+    },
     {
       "id": "aff89c66a614",
       "publishedAt": "2026-12-29T09:00:00Z",
