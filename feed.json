@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:35:26Z",
+  "generatedAt": "2026-12-30T06:20:57Z",
   "nasdaq": {
     "values": [
       24509.759765625,
@@ -31,9 +31,9 @@
       25028.9609375,
       25187.150390625,
       25090.630859375,
-      24936.33203125
+      24936.330078125
     ],
-    "caption": "The Nasdaq Composite fell 0.61% as a technology sell-off led by Micron and rising Treasury yields weighed on shares."
+    "caption": "The Nasdaq Composite fell 0.61% amid a pullback in major technology stocks and a 10-year Treasury yield reaching 5.06% ahead of Fed minutes."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,75 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "807311670f68",
+      "publishedAt": "2026-12-30T06:00:00Z",
+      "section": "hourly",
+      "label": "Financial Markets",
+      "title": "U.S. Markets Weigh Treasury Yields and Upcoming Fed Minutes",
+      "body": "U.S. markets are being shaped by pressure on technology shares, rising Treasury yields and anticipation of the Federal Reserve’s meeting minutes. Reports indicate that U.S. stocks fell as a pullback in major technology shares weighed on Wall Street, while another report linked the decline to the 10-year Treasury yield reaching 5.06%. In premarket trading, U.S. stock futures edged higher as investors awaited the minutes. The mixed moves show markets balancing recent equity weakness against the prospect of new information on central-bank deliberations. The release matters because investors are looking for clues about the Fed’s policy outlook, which can influence trading in stocks and bonds.",
+      "uncertainty": "It is not yet known what the minutes will reveal about policymakers’ outlook or whether their release will alter the direction of U.S. stocks and Treasury yields.",
+      "sources": [
+        {
+          "name": "Google News: U.S. stock futures tick higher ahead of Fed minutes - Invest",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5"
+        },
+        {
+          "name": "Google News: US Stocks Fall as 10-Year Yield Hits 5.06% Before Fed Minute",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEFScm1yREptNzFRVV9oWXhnZGxKSjkxREtaamxuTHBsSGVCMVJ0Y3k1T2IyZUVNOXh1Z1pLV1I1SUxfbm45dTUwVnA1dW0tSURNdU5ZR3gyaW9YVUVFWUQzYVhkOVFSVzhzanlQcjY3c0dnbU1iSmd6S0lKUW1kZGw0TGpPN1Jfc3MwNXMxZ1o3cG41Ulg5NUYzRHRUVTJHOVFN?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2ee13e391f1d",
+      "publishedAt": "2026-12-30T06:00:00Z",
+      "section": "ai",
+      "label": "AI investment",
+      "title": "AI Spending Shifts Toward Business Returns and Broadens Market Attention",
+      "body": "Recent coverage points to a change in how businesses and investors assess artificial intelligence. One report frames AI’s commercial opportunity as extending beyond cost reduction to new revenue, markets and products, while another says Wall Street is shifting its focus toward savings. Together, these themes suggest that companies are being judged not only on how much they spend on AI, but also on whether its use can improve operations or support new business. Meta’s AI spending has also drawn attention to the accounting treatment of chip costs, highlighting scrutiny of the scale and financial reporting of major technology investments. Market interest is spreading beyond leading chipmakers: a report says shares of Sterlite Tech and HFCL rallied 475% in 2026 amid massive AI spending, and coverage has identified Meta, Oracle and Alphabet as other ways to gain exposure to the sector. The developments matter because AI investment can affect corporate costs, product plans and demand across technology suppliers, while investors look for evidence that spending is translating into measurable business outcomes.",
+      "uncertainty": "The available reports do not establish how consistently AI investments are producing durable cost savings or new revenue for large companies.",
+      "sources": [
+        {
+          "name": "Google News: AI's bigger business opportunity: new revenue, markets and p",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZXdrcmRVN2YxWVdNaHc2YXZ2Yjl0UzZvZUZkRVdyTUxsOFhnYTRwaGxhQ055TWZqT3FtOVVNX2hIOWV6LU9fVUc3MUZpcHEwRHItRzFJRFZuUjcxUlBBUmF0eEpFOTljcGp6X3NRU3VsZVA4T0hIcmFPbTk0T01kcHZYMTJpVWR0VExCT0ozMDVDLWhURGZuckh4MXdjWVk3RU82V2pPT3poWmtkZzI1dHFoOTRiMmptTU1pMW1hdlk5azRvNFUwaTVB0gHKAUFVX3lxTE5ld2tyZFU3ZjFZV01odzZhdnZiOXRTNm9lRmRFV3JNTGw4WGdhNHBobGFDTnlNZmpPcW05VU1faEg5ZXotT19VRzcxRmlwcTBEci1HMUlEVm5SNzFSUEFSYXR4SkU5OWNwanpfc1FTdWxlUDhPSEhyYU9tOTRPTWRwdlgxMmlVZHRUTEJPSjMwNUMtaFREZm5ySHgxd2NZWTdFTzZXak9Pemhaa2RnMjV0cWg5NGIyam1NTWkxbWF2WTlrNG80VTBpNUE?oc=5"
+        },
+        {
+          "name": "Google News: Wall Street Shifts AI Investment Focus to Cost Savings - 조선일",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3pReEFvdG5XZE1lVHBOalgtd3FLLUxmYVYyQ0lHaGtiLTExS21SV1l1V3Z2NW40S1VERkVXYk5TSE9BVS1ZdGVhTGZMUzlfb2ItYTNLNmdoZjIxVUNzSFR2ZDJEd1h2eUtHUWgtZHJsRGxmWTFrSXNKUUlPcUUwdFVsNTJ0UlBT?oc=5"
+        },
+        {
+          "name": "Google News: Meta's AI Spending Spree Meets a $36 Billion Chip-Accounting",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qQWNYSGVUSFZlUFRKcnNuOVVVU0NDWVhDeGp0YnZyZnJIME1SdlVBVE9oVnNXQkV5Q0FPeHdHeTFmaDlmWmczMzgxZ09iSXg5a1BjLUlGcjd2bVM1UktybE9TR01SSExhR3hBLVdBbEd0X2M5M2c?oc=5"
+        },
+        {
+          "name": "Google News: Massive AI spending sends Sterlite Tech, HFCL stock rallying",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbGxUN1FnQzZycnVKdS1TTUVrY0RxeldSVUZ1S2FBWWZmV1I2Q2p2aVN2bGRsMW80NUVTNlc4MzBFME5SODZfWGtVM3RFbG8ydnpSa0l4dUlWMld6NVNZTHJkeWpBandxSnFPbHNpaU9nalUwSTMwR0F1TjdMLWVqMUprcDU5NXk4TlhDRWhYTmIzMUpuM3RHelBDc3kyMW11c1RhLXpoTklOanNOXzcta1ppVWVpR09kNUltSlctTkJsTnNrOUswV0NjYWZ0VXJCU05tb05Xa3loWGJ0LVc3VTFnWEdoMU9UZERVTGRXVFU4amVLWk9tSzRXcW9VX3RhaEHSAYcCQVVfeXFMTm9GN1A2MHVVTHRjc3RXNkRFejZVb2ZoTDQ3ZkdaN2F4VWsyWTZVQnpwOGpHcHl1UU1PXzlvYXFJNGJ1Y0s5aFNoby1oRzgxVkgyVVFYamx2dlg3Y1lyd1hJR3RfOEVwRkxvMzA4djdRa3p2eWR2ZXJQbEk5MFBnMEhVNTN1V3E1THoxUmFKcV80TzV5UzZhTDBqZmsxT0tuYlMzOVRfdUt3ZnFyTXRjeUtQWFpSd0NyenJFX2VVbjJGck94Mjc2TVY1dG90bklfY0ktYWtyTjFjOGhLV2dOQjZlZDBZY1RuNncxMTJpOFpKLUdISkxIYUpid1I3VGx4T1BfOFdGck0?oc=5"
+        },
+        {
+          "name": "Google News: Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI B",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkRuVTNEWU1VMGQxblBCcE5LblQ4eU9mVk02M0pPWkdLTDYzMGFYbGdkZEFKdy1RaE5YVFFsOWRmTGxfNTFaZGtHcnIwa0JrN3d6c1Q4OUNvRzJLVlpLTEt5elNaM18xOHZoOVdrM2pPLVVQRGNlalctdEN3ek1RenI4QTZ6OUVzTXBETEpaQlJtelNaUG1jTDMteUU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "68ee237571d2",
+      "publishedAt": "2026-12-30T06:00:00Z",
+      "section": "jpm",
+      "label": "Cross-Border Payments",
+      "title": "JPMorgan’s Role in Syria’s Financial Reconnection",
+      "body": "Available reports say JPMorgan Chase facilitated a $747 million payment to Syria and has helped the country reconnect with global finance in areas including oil and telecommunications. The reports do not provide a detailed account of the payment or identify its participants. The development is relevant to businesses because cross-border payments are part of the banking infrastructure used to settle international activity; access to such services can affect organizations’ ability to transact across borders. This coverage draws attention to JPMorgan’s role in financial connectivity involving Syria, while the headlines alone do not establish the scale of wider commercial effects or whether further transactions are planned.",
+      "uncertainty": "The reports do not specify the payment’s participants, purpose or transaction arrangements.",
+      "sources": [
+        {
+          "name": "Google News: From oil to telecoms, JPMorgan helps Syria reconnect with gl",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXJPa3BkSENDNEU3RDVKTHhzTVZZNVBTU0NiaExubXN2RHRVMlluYTBtaG5ZSW1HQkRpd05wUWI5V0J2Umc0NGlsUUpLMDFfb2NtT09VNHdKUWRoaUtMUjlBd2Z5a19xTGlOZFZmREgzdG5TdWlubVJkd1pJTlV6MWhQMFg0b1pPZGFfSURFamh1a3lud24zeEgtYnF5dGJhcktFTktR?oc=5"
+        },
+        {
+          "name": "Google News: JPMorgan Facilitates $747M Payment to Syria: A Milestone for",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GWGlxdzZMRmNRZ25HeUJUX0pWTEdTemhDQWtndXJhbW1nbU5jcDBaUFloY0RaWkx3N2luUUNsODAyM0loX0ZneHNXVDRLYUhLelNQMk4xZk45QzlFT2pRT1A5ckVOalc1dkRZSnZlUjN2SUExUHpBZ0Z3?oc=5"
+        }
+      ]
+    },
     {
       "id": "4270a076df8e",
       "publishedAt": "2026-12-29T23:00:00Z",
@@ -3695,33 +3764,6 @@
         {
           "name": "Google News: Amazon unveils AI-powered word processor, spreadsheet apps t",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9f0e3d394bd7",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "section": "hourly",
-      "label": "Market Focus",
-      "title": "U.S. Futures Extend Rebound Ahead of Jobs Report",
-      "body": "U.S. stock futures rose as markets extended a rebound from the prior week, with technology shares among the areas in focus. The move comes before the November nonfarm payrolls report, which several market previews identify as a central event for the week; a separate outlook also points to Nvidia chief executive testimony as a potential market catalyst. Gold advanced as risk appetite recovered, with the move also coming ahead of the employment release. Together, these developments put attention on whether the jobs data and technology-related news support the recent equity recovery or alter market positioning. Employment conditions can influence expectations about the economy and policy, while shifts in technology shares can affect broader equity sentiment.",
-      "uncertainty": "The payroll figures, their market impact and the effect of the testimony remain unknown.",
-      "sources": [
-        {
-          "name": "Google News: Gold Advances as Risk Appetite Recovers Ahead of US Jobs Dat",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5"
-        },
-        {
-          "name": "Google News: Dow Jones and Nasdaq Futures Extend Rebound Ahead of Novembe",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEJuaHZ2WGZydjZlcy00VG5HR0o0a25FT3NfU0dQVC1fMExfSmphb0xia296eHFLcGR1UDZZb0w1RUlmWHEya3lMUnFQaGdKbTQ4ejkxSUlhUUl5eWtKeTAwZU96N2wtZ0I0Ull0VG5WMGxMU1dpYUdGTklXSF9BN0ZlMFJqbVNCOVRlZmwzZ1BMazd4RDVXU2tSZ29vc3M1OUtxb0pnWmNtbXJvRXVZbXhLY1RCQQ?oc=5"
-        },
-        {
-          "name": "Google News: Dow Jones, Nasdaq aim to build on last week's bounce - These",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVNQcDZOUjUybjZzRE96eXdabkhGd1dOb1FtaGJKVnVNQVNWTVUweVlnVm5RSFJva1ZuSmNZWDM4OW9vTHRMNVFRU2NQbWMzYnZGNThXZXZObXlqMmE4c0ZiWlNHWTNwVmt1LWNLNXpGV3U0UkNtRFlFYWdQNXJNTFE0NHo0UzRhbHhaVFJZOWh0WHM3R0VRTmF5MnZLWmxrbVBaWHdkVURQQWVwTm0zWTc2dThpeUVWeFpKeWdEVDRqaUNObGVsd2xlaVNUN2lvbENxMGJ1Um9Ud9IB3wFBVV95cUxPVG5XdEdPczBzS1JpN041NGRlX1dRdE5obEZxWEpCTmVNcUZ3STh1NkNhYndtaDFES2Fta25EOUNyT2I0YkVsOXQzc2tBREs2eEFGdmlHczJSNjUwZ1RJSzV0TThYVlBtcFJfTUlHaFNvVVJSUWVETXB0WG41Xzg5Ty0xZWZTQkZ4WlZ1NWlYOXo1TVg2bU9EZ0ZYaTZFV2EzYnAwOElnUjFpeFFUb3JPcmpqdjI4QXpYNUlEclF1czhRaHZjV3dYVVdST0owMDNmYlFENUlnUUQyTTRaUk5B?oc=5"
-        },
-        {
-          "name": "Google News: Nvidia CEO testimony and US jobs data set market tone for we",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTJOMVpjN3p1RDE1MUZVbkJnalJuNjF4TDcxM3ZzLS10TlFfUTV1bHpEejN5MGJWSmZCNXBZbGRZTWlIVUdRZjl0X1c0S3E5WmlrUnpSd1NEQ0tNYkFmLWVVb2JBVE5qNExKQVFBalhTQkJIS3FoY1VMU0R0X3NfRnJXV2g5M2ozSG1uWkpNa0lwazF4cUlheG91a0RCVTdYZm5SSF9OV1VkZ09z?oc=5"
         }
       ]
     }
