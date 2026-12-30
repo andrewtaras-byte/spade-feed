@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-30T06:20:57Z",
+  "generatedAt": "2026-12-30T15:06:45Z",
   "nasdaq": {
     "values": [
-      24509.759765625,
       24328.380859375,
       24429.880859375,
       23879.19921875,
@@ -31,13 +30,13 @@
       25028.9609375,
       25187.150390625,
       25090.630859375,
-      24936.330078125
+      24936.330078125,
+      24949.89453125
     ],
-    "caption": "The Nasdaq Composite fell 0.61% amid a pullback in major technology stocks and a 10-year Treasury yield reaching 5.06% ahead of Fed minutes."
+    "caption": "The Nasdaq Composite was nearly unchanged, up 0.05%, amid mixed trading ahead of Fed minutes and headlines citing an AI recovery and Cuba jitters."
   },
   "jpm": {
     "values": [
-      338.2099914550781,
       329.9599914550781,
       324.1099853515625,
       320.2200012207031,
@@ -66,13 +65,13 @@
       308.989990234375,
       311.5,
       311.4200134277344,
-      311.19000244140625
+      311.19000244140625,
+      310.7099914550781
     ],
     "caption": ""
   },
   "msft": {
     "values": [
-      517.989990234375,
       506.239990234375,
       508.2900085449219,
       498.29998779296875,
@@ -101,11 +100,58 @@
       460.2099914550781,
       466.6300048828125,
       463.7300109863281,
-      461.8399963378906
+      461.8399963378906,
+      465.0
     ],
     "caption": ""
   },
   "entries": [
+    {
+      "id": "9f7aac373a9e",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "section": "hourly",
+      "label": "Economic Data and Fed",
+      "title": "U.S. Markets Weigh November Data Ahead of Fed Minutes",
+      "body": "U.S. economic indicators released by the Bureau of Labor Statistics showed the Consumer Price Index and producer prices each fell 0.1% in November, while payroll employment declined by 6,000 on a preliminary basis and unemployment stood at 4.0%. The figures offer investors fresh signals on inflation and labor-market conditions, which inform expectations for interest rates and business costs. Markets were mixed ahead of the Federal Reserve’s minutes: reports described U.S. stocks and Treasurys as mixed, while the dollar hovered near a 22-month high. The minutes may provide further detail on policymakers’ thinking, making them relevant to expectations for the policy path and financial conditions facing businesses.",
+      "uncertainty": "It is not yet known what the minutes will reveal about policymakers’ views or whether the preliminary employment decline will persist in later data.",
+      "sources": [
+        {
+          "name": "Bureau of Labor Statistics: Major Economic Indicators Latest Numbers",
+          "url": "https://www.bls.gov/bls/"
+        },
+        {
+          "name": "Google News: U.S. stocks and Treasurys mixed ahead of the release of Fed ",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3JEY2hUMUY2S25WVldXTzhLZHQ1Q2Y4SG1pT0FjUVpYN2ZUaldjSnBfczZNLVltbTY5TGxaWkJzSm9zVHg4MU12dWRpblQ0Q19nNm1LZkpqU2tSTnptMW5rYXNScXkydk1hX2EwM0VadUFmVk1Wd1VTSHNWeWpaMzI4M2RnVWdTT2N2cG8yS3g4SzFjdTZxNFAtM0tBTE1FRUJzZ2dfdXNBOEFtMVE?oc=5"
+        },
+        {
+          "name": "Google News: Stronger dollar hovers near 22-month high ahead of Fed minut",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ea75e408a57a",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "section": "msft",
+      "label": "Cloud Hardware",
+      "title": "Microsoft Previews High-Core-Count Azure HDv2 Hardware",
+      "body": "Microsoft’s Azure HDv2 preview features a server node based on AMD EPYC 9006 hardware, with reports describing more than 500 cores and 3.8 terabytes of RAM. The configuration was highlighted in coverage of SC26 and represents a substantial compute and memory capacity in a single node. For businesses, such infrastructure may be relevant to workloads that require large amounts of processing power and memory; for Microsoft, the preview provides a concrete example of the hardware underpinning Azure’s cloud offering. The development matters to cloud markets because computing capacity is one element customers may assess when choosing services for demanding workloads. The reports describe preview hardware, not a generally available Azure service.",
+      "uncertainty": "The available reports do not establish when HDv2 will become generally available, its pricing, or its performance in customer workloads.",
+      "sources": [
+        {
+          "name": "Google News: Azure HDv2 Preview: AMD Zen 6 Compute Node Packs Over 500 Co",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVHNsdjVTeEFjTWl1X0FXd0ZOYTVlVXJCSndBbmV2bU9kdTRYM01BcURqZUpiWjd3RGR2bno1WDdtQ291ZUxWRTQzTmJybGM2NzctNGJvamZjbUpYLU5DaGJsOTlDNVRFQ0o0enVlUWlWN3NqMzg0cXpwVXVXVHlQb0NmVEpVN2ViUXpxR21LUDNHYVBWV0pzZ3gwdWhNUW1kcWJWUnViVWpHUUEwMDFPdVh3c3h2MzNQaUE?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft's Azure HDv2 node shows AMD EPYC 9006 hardware wit",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGxEUXZ6ZGZLcEZxbndxUmZsVVBneWptMUZWcUlfWklsTGQydHdDekJxaTB4WEZ0TzNYMkFiNTdNX3lja1hoNVhFcXIzTWc2ZDY2V1JsQWNtcHZKcGVsbDNqeWJhcTl6d0F4RjNLVGFzTXkzakQzdHBadEZDSHZUdjFRRmw4dnEwcHh6Ti1VLVNXUG1QTWtIVC1mYVdJRm5nZC1ld3ItZloyaDdZR3ZzUTFZZw?oc=5"
+        },
+        {
+          "name": "Google News: Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node - Se",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2FCUjdlMkwycXoyU2pSS2UtZU85NGxEVnMtM25fcWxZN3Y5bzlOckJUS2NuaFJhYnE5U25vcHg0cWdxQ0tONkhCZXgtRG1hN3Z6WU53VEZmX250QTNfUG43X05aVjhxc2pWNUZQelBIS1ctbkdQeGxBOU1SZ1Z5dDR5S0l1a2xNTUlrTW5n?oc=5"
+        }
+      ]
+    },
     {
       "id": "807311670f68",
       "publishedAt": "2026-12-30T06:00:00Z",
@@ -3695,75 +3741,6 @@
         {
           "name": "Google News: JPMorgan Puts $10 Billion Into UK Defense Financing - Finimi",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTm1kZjdnMzJ5dkduTXJhakQ1STM5M1J6cDdVUjEzdnZCTEM4OUktN29ENHBNWFFkeWQ1bElfLUhvblI2c3N3VEZIZkppakdEZHVWYWNYN1lrdUVTSmk4YWNtQnFxNl9yc2czV1ZfTVVrdGR2Q2pMdmZVeTNFLXRxMTFLbml4UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "692c4b4a1819",
-      "publishedAt": "2026-11-30T08:00:00Z",
-      "section": "hourly",
-      "label": "Markets and Rates",
-      "title": "Dollar Strength and Fed Rate Bets Shape U.S. Market Trading",
-      "body": "Market reports put the U.S. dollar near a 20-month high, citing an AI stock rally and expectations of a hawkish Federal Reserve. Other reports describe a technology rebound led by chip stocks and rising U.S. stock futures, with the Nasdaq leading gains. Together, the headlines show equity optimism and expectations of tighter monetary policy influencing markets at the same time. A firm dollar and higher expected rates matter because they affect currency values, borrowing costs and how investors price stocks and other assets. Businesses with cross-border sales or financing may also face changing conditions as currencies and rates move. The reports identify market drivers but provide limited detail on their effects on U.S. economic activity.",
-      "uncertainty": "It is not yet clear whether the market moves will persist or translate into broader changes in U.S. business and economic activity.",
-      "sources": [
-        {
-          "name": "Google News: Dollar hovers near 20-month high on AI rally, hawkish Fed be",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSllFUDkxSlNSaFl4VjFUM3FSUGtZWEhINlkxazQ5ZTlna3FuUUNaR1JoMmFoSFlrZTUyOWNsUmU1RWFHS3RpV1pmRlFERjBIU2xfM1puUzRlQ3BELVEybHlMNWNfMURGNGMtVXY4M2p0bG90REc3UVlRN0pmdWpselplS25pc1NOTEo5STdoSG5va3huVFJBYVkzb21RSUNwTFEzSmlIYzZ1Tkh4MFFuVg?oc=5"
-        },
-        {
-          "name": "Google News: Global markets rally on tech rebound amid chip stock gains -",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzB5RkVzRHZvdHJZdUk5V1dWc08yRkYwQnlUeHB3RVJfMnJUc2pJZkxfa01BRmtSdTdHOFN6aG9nUVlodm9raFpLSTBjalJNTGpILUlrWW03b2tqczRFczI0SGN6RnBQZjlBcllZS2FiYUlDeVY3Tk04S253ZFlob3lHN1VOWWZSVzJfZE1YVHh6amU5dzBwWXFqQkNiczlH?oc=5"
-        },
-        {
-          "name": "Google News: US Stock Futures Rise as Nasdaq Leads Gains Aft - businessne",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVVfSzlKWFNHUTlraXdmdm02aDllbmY4NGhRemhLQkVvelVjOU5TXzZURE9JTnlqWk51NGpPVE83UWdUOGIzZ2lHR2U5Y201NlRxQ2UyZkg4MlBuQjhCOWF5MC1kUEd4S1pVOU1lTlNsaUNpcUFUNzBibWJVS1VVWnBhWTlwQkZNanlJUXk4UWtpTXNTTExvcGZsOEVEUHRZbm16SzlmNlhfSW41RTJEX05B?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "da8d8bc9480f",
-      "publishedAt": "2026-11-30T08:00:00Z",
-      "section": "ai",
-      "label": "AI and Markets",
-      "title": "AI Investment Faces Greater Scrutiny as Markets Weigh Costs and Returns",
-      "body": "Recent reports point to a shift in the AI market discussion from investment and infrastructure demand toward the question of returns. Demand for AI servers associated with Nvidia and AMD is putting supplier Wiwynn in focus, while concern about the scale of AI spending has been linked to a retreat in U.S. stocks. The contrast highlights how corporate adoption can support demand for computing equipment while also raising questions about the cost and payoff of deployment. In China, Baidu is weighing its first cash dividend as technology companies face pressure to demonstrate returns from AI investment. Separately, large funds are increasing scrutiny of investments amid uncertainty about AI, suggesting that capital providers are assessing exposure more cautiously. Together, the reports show that AI-related activity is affecting both business spending decisions and market sentiment: infrastructure demand remains a market theme, but spending without clear returns may be a source of concern. These developments matter to businesses because access to capital and confidence in expected payback can influence the pace and terms of AI investment.",
-      "uncertainty": "It is not yet known whether AI spending will produce returns sufficient to justify the investment or ease investor concerns.",
-      "sources": [
-        {
-          "name": "Google News: Baidu weighs first cash dividend as China’s tech giants face",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekhSM1FPRXktd25EUG1Qd3h2b0M1dzVETXZRajNnLUNzaV81Nk1VZXlmOGZHN3NzSlN4cVRTSVFwcGo2OHVteFJ4LUs5NHc3Si15dXNiZ3hIVjhBOXF4RlVkUndGOUYtUFZuVEJOMWJsbjV3R1Q2Mm1vM0xWUDVNRVdIcjJpNU5BN0trcHpZNDRKRmRubnIzM19YQXRuVUV2aUNUTzhwUVlJYjR0RTJTbVdzN2lLSm5MWXfSAboBQVVfeXFMTkFWb0t0WFFPZUFGZFNweUFFZmRXR3R4NmlGWlVtQkZrQUpyNGdoWmFPcVlBMkdSUkh2aENGV0dhVGd1U2ptTHlQRHNoWURkQWJzcDNES0NRcjUwNWY0LWpMQWFyaVJrRGFQcHNWNTFKUDZac1FmOTNMN21yT3N4VTRCTHlfWUsxakpERHZpaUVNZ0pSRUtuaksyekJ1RDhvbGpzR2lDbXBYTlh4STdTaXBva2JKZVVud29n?oc=5"
-        },
-        {
-          "name": "Google News: US stocks retreat as AI spending raises investor concerns - ",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV0MxMnVFZU5LdFF4N1VXYWZmMUhKVWE4OXd4VWR3ZFM2dkh5UjBnckM3dHNrLWVJM0FSM2MwZTViamRMUWVqMDNoYUlRVEJiWmNnWC1keUwxQ2hhUXRtRGVLUnA0ZXlGNGlVajAxTi03a195T0twSWM3ckIzRE9aRTFqSjlxSGN1QWRFc1JHeHV6cWJ3QUt1dWxTbw?oc=5"
-        },
-        {
-          "name": "Google News: Nvidia And AMD AI Server Demand Puts Wiwynn Stock In Focus -",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1BGUkcyUHVTb09yeGhxNmYtNXhhRUlKV0gzZ01XTV9ZMzRKRjlMWXF5SGZtS0tiUzdmWU1TUVdLUkM3ZlFNMWNhVTlXQmxsUFR5eXYxaHFLS043WUwyTkNtMjJsWERBQTRqQnB6ZUxCakRaTV9HOHFpUzNfQldPRWNwRlBvRjhqdXZHWjhpX1MtMmp6Q3RnVmFzZXNMZ3RpWlVGM3E1MFlaME9teU9rcGhUUE9sOTZRZnJKWHlacUVDZ9IBxwFBVV95cUxNTFZOOW5CcDBkSXlzcVdNWlc3NXpvZzVhOVJDbVJvWGR3dHRoam1QdzRnUW52N0lhRy1kNTNkTEdPbGxCajhVSU04QnZVZWNKdTMtVDYtaWpSY0t0cUdwRUpXaXZJZjNnVTJsNl9yMDBzc3d3LXlGYWptejNwZEdPazhuVDBvYmRScnlCZjFDTUR3Sm1QcDBKVUNuaUNMcFNKNDdidHpCcjBxTnE4cUNaUS1iUzlTVGFERDZOZXdaNjNRVHNYSVE0?oc=5"
-        },
-        {
-          "name": "Google News: Mega funds step up scrutiny of investments amid growing unce",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaU5kdEtJdkJTWUhlUzVRV0dHSDdzaGxOTmQwSWpjOEx5SlVJSmZWU1ZyNUd5SVJ1NHA0eEp4WTBqNktFU0I2QU1QcWd5MHI3YWpxTjRVTEZhcm9xMkpVQTcxSUwzX1E5QmlGWGpaNEJzcDQxTldhSXY4dHdsLUctV0o0X2taSmZmUWRyNkFjSk56UVJhWWxiYWJCek9TZmRRYTFqaHVsYVRqejFEbEpQVDZCSVI3VlJ6ZTFlUWdEZXNERUd4Y3FacXhsdk8tRVpPZTJrLWFpV2w4YUhqUlgwckdNN1pWOHFJd1FwaXozelA1bDhNdmpXa285MNIBgAJBVV95cUxPY2NDd2hwdnRoa25JcHhIYXB0aUNJSGZSVUgyekRyZDNONE9mak1VNTRzSjBUcmFvVVUtS2t4M2JWQ0FUSmUwRzNmZnI5dVNGNjQ3NmcxMnZvTWY2S2pmZTB5QUlzTmdLVHk0QlRPNlJ2blFlTzBwSGEzVExSYkpFTHlCel9KQ00xaFduMl9VaDRfMzBWRWtLdGxSZzJyREdzcm1jeUNCU3VlT1Q1MUQwREJ0cXFqSndBRnpBaTNjekJBYWR2SUVaQTZETzhjZ1ExWW02ejRBMnVSRldramRZc1hZSEs3eWtZZ2htWUJjX2NJWVV6aGxWWXJSc1pyZE5q?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6c0f3c058f74",
-      "publishedAt": "2026-11-30T08:00:00Z",
-      "section": "msft",
-      "label": "Productivity Software",
-      "title": "Amazon Enters the AI-Powered Productivity Software Market",
-      "body": "Amazon has unveiled AI-powered word-processing and spreadsheet applications, with related reporting describing a suite that also includes documents, spreadsheets and slides. The reports frame the launch as a challenge to Microsoft 365 and Google Docs, placing Amazon in competition with established productivity platforms. For Microsoft, the development adds a prominent technology company to the contest over business software and AI-assisted work tools. For organizations, another potential suite could expand the range of products considered for creating and handling office documents, although the supplied reports do not establish how the apps compare with Microsoft’s offerings. The announcement matters because productivity software is an important area where technology providers seek business users, and competition may influence future product choices.",
-      "uncertainty": "The reports provided do not specify the apps’ pricing, availability, detailed capabilities or level of customer adoption.",
-      "sources": [
-        {
-          "name": "Google News: Amazon takes on Microsoft 365 and Google Docs with its own A",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0swc0dQdmNiYkIxR0ZGME9kUjRvTUtGMk4tSXp3QmlYU1NvekdMZEZKc1FoSERTb0xMZU1hSDBEQV9KcXp5RTFDRUE3aTRHTS1mcGNiSFVKd3piVVhyMWt3ZDhoX0tIbjBOVDdZeTYzcFNfeGxoSmlsRFJUcE1SMVlacm50VFhVT0kycDRuS3hQWmwzc2I2NzV1TndYV3gyWFNlVVNHWURVLTNXd2ptenBIdkxRb1o5ZUl5U1BLdnVCYzBzVDZR?oc=5"
-        },
-        {
-          "name": "Google News: Amazon unveils AI-powered word processor, spreadsheet apps t",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5"
         }
       ]
     }
