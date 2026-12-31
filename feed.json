@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:40:27Z",
+  "generatedAt": "2026-12-31T10:50:54Z",
   "nasdaq": {
     "values": [
       24328.380859375,
@@ -31,9 +31,9 @@
       25187.150390625,
       25090.630859375,
       24936.330078125,
-      24729.818359375
+      24729.8203125
     ],
-    "caption": "The Nasdaq Composite fell 0.83%, amid coverage highlighting Federal Reserve officials’ view that further rate increases may be needed as inflation remains elevated."
+    "caption": "The Nasdaq Composite fell 0.83%, amid reports of falling U.S. stock futures and Federal Reserve minutes hinting at further rate hikes."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,67 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "64cdba665460",
+      "publishedAt": "2026-12-31T10:00:00Z",
+      "section": "ai",
+      "label": "AI Adoption",
+      "title": "AI Enters Sales Operations as Markets Scrutinize Returns",
+      "body": "An account of South Korea’s Dongwon Systems describes an AI sales manager, Shin Dain, credited with more than ₩500 million in revenue over four months, as the company applies AI to packaging sales. The example extends the AI adoption story from technology suppliers to commercial operations, where the relevant test is whether tools can support measurable sales activity. For businesses, that kind of deployment may matter because operating uses can provide a different route to value than selling computing hardware or services. But the headline does not explain how revenue was measured, what costs were incurred, or how much of the result is attributable to the AI system. Market coverage also reflects unresolved pressure points: one report says stocks settled lower as AI worries weighed on sentiment, while other headlines raise questions about power supply for data centers and whether AI-related spending converts into profits. Taken together, the reports show both a commercial application and scrutiny of returns and infrastructure.",
+      "uncertainty": "It is not yet clear how much of Dongwon Systems’ reported revenue is attributable to the AI sales manager or whether the result can be sustained.",
+      "sources": [
+        {
+          "name": "Google News: South Korea's Dongwon Systems \"Hires\" AI Sales Manager Shin ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEcTFVMm1DdjZlTWg0VTJHVV9JZDJtc2tLdHJ4MkJVMjlGSUZ4cklra1RIeTJONzNqQXF3ZVM0cXpWd0Z5OXBjRHU2NXlCbG5Dd0NCb2pxTE13bV9iUFFPazd5d2hlSFpWQ3UtLXl0cVdkSmE0OGc?oc=5"
+        },
+        {
+          "name": "Google News: Stocks Settle Lower as AI Worries Dampen Market Sentiment - ",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFVYRGNpZjFMUTF1R2txX1o5Q05JZHlvTVRKYTE5NE1xRVltd2M1TThoR0o1VTU5RmR2WGp4N1lDZkpSVFRha1NUWkkxUE9uSjBWUTBWdEthYTViYm5nQ2thVzZLQ0huYmZXZXo3OXVUNDl3bTk2V1NWNFJBcktSc3NoQmZoN2w2V3VmWkR1R2RHcnRWd0F6WEN1Ql9HNVhkVUdj?oc=5"
+        },
+        {
+          "name": "Google News: VanEck Sees AI Data-Center Power Crunch Next Year, Flags Sto",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94eWN5d0hvR3dMTlBSbThIekRiVFNTTXNFMF9BcTBrQXB0WGJ3WV9rQUoydG9qeXg5MGFGQnhQaml1VzZHQ2tCekdSZE9kTEx1US1zcg?oc=5"
+        },
+        {
+          "name": "Google News: The $350 Billion Question: Which AI Stocks Will Actually Con",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56YTI3OWI3Z3BtaE9FQnJMSy10LUJxLWhlaFZ3bGtJTFBEa2NJbUIzZ3pkaHdsbWNIQzZ1RTdjLTlGNTNwTng5Q2J1VXdoRlRVTjRZbEo4MnlWR2ZhdFBYb0kxanNVY1V0cXNaZ2gwRzhxX2FPZmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "16803ebfe6ab",
+      "publishedAt": "2026-12-31T10:00:00Z",
+      "section": "jpm",
+      "label": "Credit Agreement",
+      "title": "Energy Recovery Amends Credit Agreement With JPMorgan",
+      "body": "Energy Recovery, Inc. has entered into a fourth amendment to its credit agreement with JPMorgan Chase Bank. The amendment pauses key covenant tests through June 2027, according to the published summaries. For companies, changes to covenant testing can affect compliance with financing conditions and give lenders a different timetable for evaluating a borrower’s position. The change is therefore relevant beyond the two contracting parties to businesses monitoring credit availability and lending terms. The summaries do not identify the amount of the facility or the particular covenant tests affected. They also do not describe other changes to the agreement. This is a borrower-specific financing amendment, not evidence of a change to JPMorgan’s own financing conditions.",
+      "uncertainty": "The available reports do not specify which covenant tests were paused or whether other agreement terms changed.",
+      "sources": [
+        {
+          "name": "Google News: Energy Recovery Amends JPMorgan Credit Agreement, Pausing Ke",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZEVKeGswRVBsbkZRb3hGSXVYYTdTX0ttS2NhUS1vT2RZNXYwcW1SZGg5WVNJbUlDMjA3V0ttY3cyYmxsbm0tMnM2czZRaTQwdDhwemVXd3UyWWFuVnVuLWlvUzlzVHlsVkxyZ2NHX2JlTy1rXzV0Q3pOei03U1VvMXNpRWg3OE1lU1U1bGZYUGU2VDhjWFpydXNmcjlldWpxM1RKVXNwQzUzeTJTUHJuZW9OS0c4X2RDYXR0ajZwREUyQXVXbXNHYUhIWGdkOEoxUkNPOHhnUWw3azZEeERfdUVmejVSVXhveU80?oc=5"
+        },
+        {
+          "name": "Google News: Energy Recovery, Inc. Enters Into Fourth Amendment To Credit",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc1pmRkwxMzhwLWJkXy12ZFI4SG5LMEE5ejExbDVwZ2Mwekd1QXozQmlLdlY1S0s0NVp2anFiUDVmUk54VURZTXFZVW1GQXpKbURIeGpGY2R6WnhMWkVwOG8xUy1UaXdzQXB0NXpZRUROei1LMHd6djZZbmtVTUJCd3M5TDVwZFBqZ1otSWVfZVYyTFFqTjQxSXNNZURXVHh5aVkza1g5OE5jRUZ1QTdwNHZmeXRrTVVCZ2FFdEpSX3FNS2JSSURkZ1lqdTROQjQwM2VmbnY3cUdvZVluQ2N5S1BMN0Q?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "78fd98771c40",
+      "publishedAt": "2026-12-31T10:00:00Z",
+      "section": "msft",
+      "label": "Cloud and AI",
+      "title": "Microsoft Azure Revenue and Copilot Use Reported Higher",
+      "body": "TradingView reported that Microsoft’s Azure revenue increased and that Copilot users more than doubled; it also said analyst Ives maintained his price target. The source summary gives no revenue growth rate, user count, measurement period or target value. The reported trends matter because Azure is a cloud business and Copilot is an AI product: stronger revenue and wider use, if sustained, could be relevant to assessments of demand for Microsoft’s cloud and AI offerings, as well as business adoption of AI software. The item provides no underlying financial results or methodology, so the claims should be read as a brief report rather than a detailed update. It does not establish how these developments affected Microsoft’s market value.",
+      "uncertainty": "The source does not specify the figures, measurement period or details behind the reported Azure growth and increase in Copilot users.",
+      "sources": [
+        {
+          "name": "Google News: Key facts: Microsoft Azure revenue rose; Copilot users more ",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNEpFLUhJTjJMdHJPMEZDcjEya29TV3NxLTZCeGxLUDh2blBmOW5yZHhXYkttUmc4bWh0V2VheFhKajFLZTB2ODlCcEV5b3A3TWZZa1BCSFFsME1STlAxNkJ3UnZMV1l0WHdpbVlOeHV1N3ZtTEdtaXRrV0E0YzhmeHQyUUcxRHRPRlZOVzdCZGZyWE1KaWV0MUJQQ2wxV1RySG8yNVAzOWZWYkptNkFmWHFIeWxqb2otUFdCanBxdHZPOFFWejhDcnMtalB5SGMzVGN5TFZrWlhQVjQ4Sm5YU0V2cw?oc=5"
+        }
+      ]
+    },
     {
       "id": "9f7aac373a9e",
       "publishedAt": "2026-12-30T15:00:00Z",
