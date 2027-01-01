@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:32:54Z",
+  "generatedAt": "2027-01-01T08:16:16Z",
   "nasdaq": {
     "values": [
       24429.880859375,
@@ -31,9 +31,9 @@
       25090.630859375,
       24936.330078125,
       24729.8203125,
-      24493.16796875
+      24493.169921875
     ],
-    "caption": "The Nasdaq Composite fell 0.96% as U.S. stocks recorded a fourth straight loss, with oil prices surging and Treasury yields ticking higher."
+    "caption": "The Nasdaq Composite fell 0.96%, amid a reported year-end market sell-off and news that major U.S. stock indices recorded their lowest annual gains in four years."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,98 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "10b511e87c60",
+      "publishedAt": "2027-01-01T08:00:00Z",
+      "section": "hourly",
+      "label": "Oil and Rates",
+      "title": "Oil-price Concerns Add to U.S. Market and Inflation Risks",
+      "body": "Reports on the latest U.S. market moves point to oil-price risk and its possible inflation consequences. One report said U.S. stocks fell as concerns about a potential Iran strike lifted oil prices nearly 6%; another linked an oil surge to expectations of possible Federal Reserve rate increases early in 2027. The developments matter because higher oil prices can intensify inflation concerns, while expectations of tighter monetary policy can affect financial-market pricing and business borrowing conditions. The market reaction therefore reflects not only geopolitical uncertainty but also concern that energy costs could complicate the outlook for interest rates. These reports describe risks and expectations, not confirmed policy decisions.",
+      "uncertainty": "It is not yet known whether oil prices will remain elevated or whether the Federal Reserve will raise rates in early 2027.",
+      "sources": [
+        {
+          "name": "Google News: U.S. Stocks Fall as Iran Strike Concerns Lift Oil Nearly 6% ",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFFrQkdxeml4NEVkV1VuY2J2MW5UOUVJX18zQjVac2d2ZDVMeE95aXI0TG5QajJGSzRfc0tKX3VaQ1VvaXRyN1VtRmZoU1BHelYycHM2a1lYU3VtZFZwMklIV1BNN2J4YVdwazI3akhacGxtMV9saXNjYU1Fd09fR0NPdnQ4SlM0T2VpMHRuV21TX0V0RjgxUHNTeXAyb2dLZ1ZiWW5SOHQ?oc=5"
+        },
+        {
+          "name": "Google News: Fed rate hikes likely in early 2027 as oil surge fuels infla",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2722ca25b025",
+      "publishedAt": "2027-01-01T08:00:00Z",
+      "section": "ai",
+      "label": "AI Investment",
+      "title": "AI Adoption Delivers Productivity Gains, but Returns Remain Unclear",
+      "body": "Recent coverage suggests corporate AI adoption is producing uneven results: reports say AI is boosting productivity, but not yet lifting sales or profit. Enterprise AI spending is nevertheless reshaping competition, with Oracle cited for a $90 billion AI buildout that reportedly accompanied $24.4 billion in cash use and 21,000 job cuts during 2026. Such investment illustrates the scale of infrastructure commitments large companies are making, while highlighting the cost and execution burden of converting AI capacity into commercial returns. Market attention is shifting accordingly: one report says the Federal Reserve now lists a pullback in AI spending as an economic risk, alongside a report that Nvidia shares are down 27%. This links the fortunes of AI-related equities to continued corporate spending, rather than productivity claims alone. For businesses, productivity gains may improve operations, but the reported absence of corresponding sales and profit growth raises questions about whether current investments can earn adequate returns. Together, these reports put evidence of monetization and the durability of infrastructure demand at the centre of the market discussion.",
+      "uncertainty": "It is not yet known whether productivity gains and enterprise spending will translate into sustained sales growth and profits.",
+      "sources": [
+        {
+          "name": "Google News: AI Boosts Productivity but Fails to Lift Sales and Profit - ",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanpBWmlPZ1ZreEFnXzZkenRORVRkaF84eE5ObzdRRnhUZmVEdmtjZ3I4TzhfdFBETHYzTUFpd2R4Q1hneC1ydTl4OHMtOVVhdi15SFhzZTN5eW55T004ZFFPM3BSVzgwWEhBYmJSRlZ4VG5pdzJZcVZldlRLYUJUZnFtWXlMdkM5?oc=5"
+        },
+        {
+          "name": "Google News: The Fed Now Lists an AI Spending Pullback as a Risk to the E",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmc2LU5zYkg5b3pWTkRCQ1FlQWxFUWE3SVFhVEdtU1FwSlBNczNtdUw0a2N0NU1uNk9Lb0JiX2ZGRDZ1RTdCM0Zzd2VndjdBVVVzNDR1QzkydDQzUFpCT2tORWtFd0tvZENnRXJOOTV6aDBaeWVYVHpCUjRtempQOV9wQWRlWkQwOWJEcW84YmRKWGhS?oc=5"
+        },
+        {
+          "name": "Google News: Anthropic outpaces OpenAI in Q3 revenue as enterprise AI spe",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbzdZX3d0YWV5WHVZR1diUFgyemt6YjNWbkpyS0xwQUtHWUZyM3dPYThLeGZjYXBKcTZUb01lUUlqVmVzNzhHQ2xOZzdKaDJ4Ny0tXzJxY0ZNVU1iWFFKT0MxN0tqT1ZJVkV6UC1PS1RNY0Y1N1dibngtR19SQjRSZWt0aUlUc2kwYko5X0o2elBOUDhMRm5mWUhfZ1Q1b1Z2VlJnaEJXOUlxVGkyWDBnSkNJR3hXRklDRG8tWFNLMm5FZUoyTnJZR0FwRXkxSmc?oc=5"
+        },
+        {
+          "name": "Google News: Oracle Cut 21,000 Jobs in 2026 as Its $90 Billion AI Buildou",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhWWRrYThfam1PMlBnckxuOE5NTUtkM05JNmkyeXhtcUxOdTRuemM4dVp1ZlNUUU1DMThhdVRHTFBOZkxxa0ZnTHdYUXhvY0dRd1lDai12UGhxOGhJVjRUQy14aEJYRkNaYWlzYlhSNE5uT0tqQWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "470710f90445",
+      "publishedAt": "2027-01-01T08:00:00Z",
+      "section": "jpm",
+      "label": "Structured Notes",
+      "title": "JPMorgan Chase Filings Cover Notes Linked to Equity Indices",
+      "body": "JPMorgan Chase appeared in a series of year-end securities filing notices covering structured notes linked to equity benchmarks and other indices. The reported products include a note tied to the S&P 500 with a 75% barrier and a 2032 maturity; five-year notes linked to the S&P 500 and Russell 2000; notes linked to three indices described as principal-protected; and products referencing the Nasdaq-100 Tech and Russell 2000, or the J.P. Morgan Multi-Asset Index, with maturities in 2030 and 2034, respectively. The filings matter to markets and businesses because they show JPMorgan offering market-linked instruments with different benchmarks, time horizons and payoff features. Those differences shape the exposure investors and product distributors take on. The available summaries establish the products’ broad structure, but not their complete contractual terms.",
+      "uncertainty": "The full payoff terms and conditions for the notes are not provided in the available summaries.",
+      "sources": [
+        {
+          "name": "Google News: JP Morgan Chase & (JPM): Structured note tied to S&P 500 wit",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUWpmUzBsVlJ3VlY4Z2gyRno3QVptRVA5eGlJQmNDQW1lZWN2QXBSTWJoLXpuU2M2OHpJaEE0Mkp5bmNXdVNKZzdGa0QzTmY1ZWdyN2F2X003SHpETFN2SDQxS1E3alk4WndkbmhTbEVoWGxZWmpUN0psMXJqdVZ0TUgxNGNFMWhQMW5Z?oc=5"
+        },
+        {
+          "name": "Google News: JP Morgan Chase & (JPM): JPMorgan notes tied to S&P 500 and ",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXFWNzRuX3FwbGxUTXFnRzR1Z280Z1BkU1M1QmlUT1pzUnNxczhpamxjLWJfd1JmZE9LSkZETG1OVzRlR1MzbTZLR3Q3czU4d0dmOGJGVVVNYVRVZGVzNG1yck1xUkIzVXU4LUlxbkhKZW1LZTR6dnZJaEk1SXlRc1R3OFY2V2VmMHBZ?oc=5"
+        },
+        {
+          "name": "Google News: JP Morgan Chase & (JPM): Structured notes tied to J.P. Morga",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlZiT0YycWRfUG9HTy1JNEJXaHpSMTJ3VVliX0JjUmM1bGJMWU9WWGxuUE1RcW9EcE8wN09KWmNqYkpZQlF1TlpXR1IwVE8zNUg2NGx0ajY2TjdyZlpHeDZKRFAtZWhac3BZaHpYR3RQNnUwU2otbkctMTlwcUpFcWhORDVFbnp4a1Uxd0ln?oc=5"
+        },
+        {
+          "name": "Google News: JP Morgan Chase & (JPM): JPMorgan notes tied to three indice",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHNEQUZQYUsydjljZGJkc0xuVW1mYVZLVjFEODAzdHNVal85Y0RmOW1lODQycEstYzNnc2lSend1cFNJbjkyS1RhTmRIYzRYSFNqT3Z1TWQxd3JvM0lZbEp3VGYwT2xiWmYtVXFjSGtwaU9pS0ZnZW5HVzNUUlhkdVlqSFFJSEt2Z2pR?oc=5"
+        },
+        {
+          "name": "Google News: JP Morgan Chase & (JPM): JPMorgan notes tied to Nasdaq-100 T",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREFLdXBlOHB5Y21vZ3RieGVqbXhFV3h2M09GNjZEcHRnTFRJcnFLbExWWmxQRnpPZHZONXp3dWNmOVFNTmQ3dW1RUThhdHJhREcwRTAzVXg5NjJQbFpMZjFmeURrU2o5VUUzVzVmVDVKUHhMVlc1dWx4OXA1eW52WnpDTlpDY0ZzNFN3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "431e51e38f14",
+      "publishedAt": "2027-01-01T08:00:00Z",
+      "section": "msft",
+      "label": "Enterprise AI",
+      "title": "Microsoft Executive Acknowledges Early Copilot in Excel Shortcomings",
+      "body": "A Windows Latest report says a senior Microsoft executive acknowledged that Copilot in Excel “was not great” at first, while businesses were paying $30 a month for it. The report places the product’s early struggles alongside its price, making the episode relevant to companies weighing whether workplace AI tools provide enough practical value to justify recurring software costs. For Microsoft, the account concerns the execution of a commercial AI product, rather than a new financial result or product launch. It also highlights why user experience can matter alongside AI capabilities when businesses decide whether to adopt or continue paying for such tools. The report provides limited detail about the executive’s comments and the product’s later development.",
+      "uncertainty": "It is not yet known from the available report how the product’s performance changed after the acknowledged early struggles.",
+      "sources": [
+        {
+          "name": "Google News: \"I'll frankly admit the product was not great\": A top Micros",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOSDlwTmk1eGxYdWNVd244OVVDLWh0d1NrcWUySnJnUTFYa1U5d19XdGxXa1c2WE9zS0gxdDNuYmJncVZ1ZXlSU054OGpfS0RRcnRMQ3FmMjFqWjJHVzZtd08wT2t5VnNIVDhCQnlRamNHcnhWWFNqRmg2Ml90a1dYaGd6aW5xaU9mb1hzS1B1QXhwR2xyZC1pa2ZXeEF5bVBtTDRaTzFFSEc5YTRhbHVIMkFIUl9yUUJhWmVOSjY5dTZkY0R2TUNpcHJ0OHRtVTY5NWpCUUtZaTU1aWIzUEVaUUR5MXF5cTBnYkdLdXdkblNOX3N2bWdzaFNITjdiMzVxWHJyaWV5Ulhra053NUJzRnRR?oc=5"
+        }
+      ]
+    },
     {
       "id": "2c222bfd8061",
       "publishedAt": "2026-12-31T18:00:00Z",
