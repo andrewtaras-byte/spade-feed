@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:43:35Z",
+  "generatedAt": "2027-01-01T00:32:54Z",
   "nasdaq": {
     "values": [
       24429.880859375,
@@ -31,9 +31,9 @@
       25090.630859375,
       24936.330078125,
       24729.8203125,
-      24376.353515625
+      24493.16796875
     ],
-    "caption": "The Nasdaq Composite fell 1.43% amid broader US stock declines and concerns over sticky inflation and expected Federal Reserve rate hikes."
+    "caption": "The Nasdaq Composite fell 0.96% as U.S. stocks recorded a fourth straight loss, with oil prices surging and Treasury yields ticking higher."
   },
   "jpm": {
     "values": [
@@ -66,7 +66,7 @@
       311.4200134277344,
       311.19000244140625,
       308.2200012207031,
-      304.81878662109375
+      305.2900085449219
     ],
     "caption": ""
   },
@@ -101,7 +101,7 @@
       463.7300109863281,
       461.8399963378906,
       462.1700134277344,
-      455.43499755859375
+      457.30999755859375
     ],
     "caption": ""
   },
