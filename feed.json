@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:45:41Z",
+  "generatedAt": "2027-01-01T22:44:28Z",
   "nasdaq": {
     "values": [
       24429.880859375,
@@ -33,7 +33,7 @@
       24729.8203125,
       24493.169921875
     ],
-    "caption": "The Nasdaq Composite fell 0.96%, while headlines highlighted inflation fears and rising Treasury yields, recession concerns, and broader financial-market risks."
+    "caption": "The Nasdaq Composite is down 0.96%, as headlines flag stock-market risk and jobs data as potential influences on U.S. stocks."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,37 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "7647750f87cb",
+      "publishedAt": "2027-01-01T22:00:00Z",
+      "section": "hourly",
+      "label": "U.S. Markets",
+      "title": "U.S. Markets Close 2026 Under Pressure as Yields and Mortgage Rates Rise",
+      "body": "Reports on the close of 2026 describe a difficult finish for U.S. markets: Wall Street stocks fell for a third straight session, and the S&P 500 recorded four consecutive monthly declines, a pattern not seen since 1941. Oil prices rose and Treasury yields moved higher. Separately, the average 30-year U.S. mortgage rate reached 7.25%, its highest level in six weeks. Labor-market reporting was mixed: initial jobless claims rose to 188,000, while layoffs were still described as low. The combination matters because share prices and yields affect financing conditions, while mortgage rates influence housing affordability; upcoming jobs information could also affect how markets assess economic momentum.",
+      "uncertainty": "The available reports do not establish whether higher yields and weaker stock performance will persist or what the next jobs data will show.",
+      "sources": [
+        {
+          "name": "Google News: Wall Street’s losses mount in final stretch of 2026 as U.S. ",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVG5RUl9QV3JpbkNPVF8xNmUwN01WUkI1YWJ0cl85elE2RVV4T21tQlEtZERNWmtpRE9WWkYyR3ZEcWZ2aHFoZk9VWGtVQ0pScHdPMnAxWFhOSENxRk9jYU1DVWVvaWtWbUtZTF9DclYwVThRWWZvbDhWUXJDQkg3M0RiZlZldFVZQ2FWYXlUTXBLYms1dm9sTUhYS09VdVk0UmJvWkQ5dTVya0I5bEtMWjhvYmlJMW1maEVTWEl6c0Z5dw?oc=5"
+        },
+        {
+          "name": "Google News: The S&P 500 Just Fell 4 Months in a Row to End the Year. Tha",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5"
+        },
+        {
+          "name": "Google News: Markets slide, oil prices soar and Treasury yields tick high",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeXAyQzFwVkdtSnJQa2c0M0E1YWhfdU54TVl5WWlsVlBOZjR1cjFzbm9QUFFIalQxdDE5VFlVS2t0eXk5LTRLZXpJR245OExDWGVMbndwUmtYUlVrUnJsY2VKdWRJUkpYR2JFRFVUVm5Pa1RSYWRJZGpMblloTzVLeFNLM3M5LUNqQmdPRHZfT25nbWhVRDc2OHVnVVlUTDA2V1lZUldCcVktSDlVdjREQ2xZeV92b19xQTZxOEtJeThTU04ycTd4dUkyUEM3Tmw0R3dKckFUN0gwcXc2MmdQZVFRWHdKWUk?oc=5"
+        },
+        {
+          "name": "Google News: Average US 30-year mortgage rate rises to 7.25%, the highest",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZExZZERLdGNEV1NNTjJJT2lTTVlVakprUVdZSFVBNHo1VFg0WXAxSmg4c0xqdjJzeHpZSFlhMjNYSDJvN0NaOU4wUVlEN2FnUVlKc3dDajBHamZZVFU0Z1hhRnZPbTBoUEllbXhFTjV3WWZ2T3gyS0dUeGMwN1I0M09MYURFeHh4U05FSm1TN1NXelgtbFk4VDlfWjM3aUJEbk5GaURoSHNwVl9RVzN6MTg0c3djQjFsTHJtejliZjZHNlp4Z2tCelQ4TnY5TUc3VVlxaThPSEhmS24yTjliYjBkb2t0cmlHZGl0ai1rTQ?oc=5"
+        },
+        {
+          "name": "Google News: US jobless claims rise to 188,000, but layoffs remain low: W",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZTVtTng1OEZncXNqR2Rwb0hqZ00zYV9PeFR2Um4zNjFBSTNfSDRxZWlzV1I3UkhpaE1OUTVpX2FBYWxUejNYVzJPSzRnUmp1NVM1MkNiQ1FtT0huOXpQYXR1aW4xeFBuRW04LUF5NVh5V2JIdS0wdlVnRGE5YzFrTVJnbmdfRDNGU2tKME5CNzdRODJZNGJCN3V4WjJIa0ZwVEpibzNHdnd4clptZTNnR2w2ZWpzMTZjTVZXaW9VM3NPQ3hXV2ltNU84TDNHWEladzZyX2N3eEdkM3pzNVprRW9XONIB6AFBVV95cUxPdXBMMFJQT3A0Unl4bHp6TEtMZlBUZUN3YTQzcUxtZDVBRU5LdG1EUUxSajF1N1JQaUpWWThSTnJsVGVDa2tUTEQ4TjlzYVljZVJydEx0ZTRqSEFfMWVsMnhGSzlfSndCbjZXSTU5clFsZ2tmMGlYRWkybnVjUC0zVF81dTJtYWlBOEdoMGk1YnhzVmU2bTlSUy1UV0dVMkZGVHIzbmJfUFBGbjhkS1BBUG9yZ1RRdXRacThISHdNZjA5MXZodDJHSzRzakw5ck1ySEYwV2NpR0tGalRlQ29EeVZLNFloNEZI?oc=5"
+        }
+      ]
+    },
     {
       "id": "ff12e6c5e509",
       "publishedAt": "2027-01-01T16:00:00Z",
