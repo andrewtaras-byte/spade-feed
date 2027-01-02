@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:28:32Z",
+  "generatedAt": "2027-01-02T11:28:26Z",
   "nasdaq": {
     "values": [
       24429.880859375,
@@ -33,7 +33,7 @@
       24729.8203125,
       24493.169921875
     ],
-    "caption": "The Nasdaq Composite fell 0.96%; headlines cited escalating Iran-related tensions, higher oil prices and falling bitcoin, but did not establish a direct cause."
+    "caption": "The Nasdaq Composite fell 0.96% in its latest daily session; headlines cited a technology rebound and dollar pressure on AI businesses but did not establish either as the cause."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,94 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "878af3b5af89",
+      "publishedAt": "2027-01-02T11:00:00Z",
+      "section": "hourly",
+      "label": "Monetary Policy",
+      "title": "Federal Reserve Rate Increase Puts Policy Back in Focus",
+      "body": "The Federal Reserve has raised interest rates for the first time since 2023, according to ABC News. The change puts monetary policy at the center of market attention because rates influence borrowing costs for households and companies and affect how investors value financial assets. Businesses may therefore reassess financing decisions, while markets will look for clues about the Fed’s inflation priorities and subsequent policy steps. A separate ABC News report says minutes from the Fed are set to dominate a holiday-shortened week, offering further insight into its inflation fight. The rate move and the forthcoming minutes make the Fed’s policy direction a key near-term factor for economic and market decisions.",
+      "uncertainty": "The reports do not specify the size of the rate increase, the Fed’s rationale, or whether further moves are planned.",
+      "sources": [
+        {
+          "name": "Google News: Federal Reserve raises interest rates for the 1st time since",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5"
+        },
+        {
+          "name": "Google News: Federal Reserve minutes dominate a holiday-shortened week, p",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDdJOE0wdGVfTXpTUnR1OVRZMnRMaElZLUVMUW1SajNiYk1wV1J3Mm5XcUJIeWNHWWdvRE5ZR3B5VlpydXg4WXVXU3ZlTWZCYUNURFVMZE5ocDR6ZmlOOG93NVExVVNGNWVPNHl3ZDVRaFRHbXJqYUM1NDRqR2FidGJ5MFlJaUZ4RWowTHA0TjVjUENZOWlpX2NMTTlLMHhwR2xxdGRaOXFCY0pnSFZ5VmZHN3jSAboBQVVfeXFMTV9YTzk0SVlLYXhDRmE3M1B2VFQ2RG9rS2pIXzNtdUdaTmVEMXNON3JEYVpPT3ExbUNsSllsc3drdVBxWEp0Wm9SSE16eVY3ZkpuSkd4VkI0UzRhTHVFWkpmWmhWTkVEdUJBT0hPdElGaWpyeTk0ZFFVTU80THBJMDl2NTd2cmhZenpteFJzVWFkNnBTLUV3eno1N3FLV2NjMnVLaFRhWExxOVFGOTV6UFBEMlNfQ01wc0J3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "823947461764",
+      "publishedAt": "2027-01-02T11:00:00Z",
+      "section": "ai",
+      "label": "AI Investment",
+      "title": "AI Adoption Expands as Spending and Returns Face Scrutiny",
+      "body": "Recent coverage presents artificial intelligence as both an expanding investment priority and a test of corporate financial returns. Alphabet entered 2027 with negative cash flow and rising AI spending, according to JournalArta, while India’s Reserve Bank is recruiting a Chief AI Officer on a market-linked salary. These developments indicate that AI is influencing spending decisions at a major technology company and prompting dedicated leadership roles at a financial institution, although the reports do not describe specific applications. The wider expansion is not without hurdles: Chosunbiz reports that China’s AI and robotics boom faces profitability and adoption challenges, and BeInCrypto cites a warning that several headwinds could slow the AI spending boom in 2027. Market coverage also points to uneven outcomes. TradingKey says Palantir’s revenue nearly doubled, but its stock did not extend its previous strong performance in 2026; another TradingKey headline reports sell-offs in CoreWeave and Oracle shares while raising debt risk as a question. For businesses and markets, the reports highlight the importance of balancing investment and infrastructure needs against adoption, financing and the ability to generate returns.",
+      "uncertainty": "The available reports do not establish whether AI spending will produce durable profits or how the cited adoption and financing challenges will affect future market performance.",
+      "sources": [
+        {
+          "name": "Google News: Alphabet Entered 2027 With Negative Cash Flow and Rising AI ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLUdyd2xNOGYwZ0lWVWJ0eXl6T21YWXd1cldiUmhwZ1FyMWtBdEZZYzdWQWxnZjFCU3JzQmN1UUhORzc3dzViRzYxSVYwTHlUbzEtb3JOVDZMOWdReWtScjdfaUZZalZyNzVfYTdON0JpaHlfZlFLSEFCdWR2UEtrdVk2dnNtN3hwTVpEdUhjNTBnTFQzZXV5Q0xPd3ZLbEd3UEZHT0hBcGtWdnM?oc=5"
+        },
+        {
+          "name": "Google News: RBI hiring Chief AI Officer with market-linked salary - Tech",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTZsR0pBcFJzZE5NYmtKT3daai1sTWl5NWxUbFJFSjB5dFc0VzZTZ0doQXU5X3l6Y0xobWdrZjQ2QnBWd2hFcThQS0Y4WHk1QjRqbFRKTExwcWNLWDZiU21IbjMwUjRWaUlCdVJUaDNRV2xaVlBWRDYxR1lSRll3SGcxSW9xRlNtQU9jaDY1bjRSOEZ5?oc=5"
+        },
+        {
+          "name": "Google News: China's AI and robotics boom faces profitability and adoptio",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVnppX2VuZ0tCcjNLY1cyNFlpQlVxWjNEaVplNlpueEt2U1czLVdrMTZCcFNiWV9RU0Jfck81R2hwQkxoTUxwYjd1ajRFVGF6WUJqdXZ5RHNQV29VTGpHbUE3bldFWGZkZGFadkFOQzhCOEhSOW5uak1aVFBmMVVrZGp5N3JfYXFu0gGcAUFVX3lxTE50cFVEUXI4UXN2RUdub3loQkVMWm9DSjU3TWJ3TnpiekVVU3ZiZHhhNU5VWUlTZm0yYXJIOGlHUTBRRDY0Z0Z2OF9PMHBHQWVYZUwxVEpITUxwT01ZZG84OWVrM0diNS1TTFhnQjhnYzJHSFFaV0MzTWFaT04zTHN5aGdMbWVoaTBZLU5nS0hQMzBJbnlGdzM4WnJReQ?oc=5"
+        },
+        {
+          "name": "Google News: 3 Headwinds Could Slow the AI Spending Boom in 2027, Apollo ",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKMmxwX0Y2WVRyeEhfbThpa2pyMWtvR0lhZ2tjeWx4RG92dEtCSTV1dzdkWllCc3NyOHA3RGVteWtJR3MxUWlLcUQweXh6Z3dyTEtLeWpCMUNJbUpiRjVLUktGanNYaWJ6a1lTNTBkNA?oc=5"
+        },
+        {
+          "name": "Google News: Palantir Revenue Nearly Doubles: Why Has Its Stock Price Fai",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTENEUGk0c001NG5CYS1nVGJUMHFxaklReDRfN0ptQnhCS0luOHFFQnNLQXhqb0Q4ZkRRMFIyU2lXclhPYTNOcFRwc3o5NTNRc29CRndRMEpsTWs1WVBOdGszQkNMTnBDeWNaV2ZIaTktTmdRRFM4ZHFWeDdoUEkzeXIybjZzU3F2ejlKa3FVZXZ5bzlwcTdmNmNjeUQ3WjFvSUZYTGxYcHJrblFyUTVqdS00Szhvck5OVDNOR0Jtd2g4UDlqeUpyQVp3U2M5Y09PNHN2YXJoTzZ1dWUtZHc?oc=5"
+        },
+        {
+          "name": "Google News: CoreWeave and Oracle Shares Sell Off: Are AI Infrastructure ",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRmV2MlNjenVadVhGNzVYR0l3MnlELXhOanRTSHlDcmkwZGd2cmd5RmdkZzBSWHpIeFVTRzVuSkljZXJfZ3EzYlRSa2dsQmF4WUZWZ0o1ekQyT2dTUmhYc2UyY0Z1aDRyaWctX1FXTUtFYWdsOTMzcHhSb3gxdENLTjNBRzZpQUNUSDVXaHU5eXppUUszRXNla3RaQUVDM0hBWDUwS1U5MnBZUmtOWnlCOHBZMzVPcWRjOFJpczNFQXNzQTFUX051TWsweWZyZk0xejg0N0pGRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3de14f5c65b0",
+      "publishedAt": "2027-01-02T11:00:00Z",
+      "section": "jpm",
+      "label": "Executive Hiring",
+      "title": "JPMorgan Adds Senior Executive as It Expands Canadian Equities Business",
+      "body": "EnergyNow reports that JPMorgan hired a senior executive from the Canada Pension Plan Investment Board as the bank expands its Canadian equities business. The report links the appointment with that expansion, making it a sign of added senior-level capacity in the market segment. This is relevant to investors and companies because changes in a bank’s equities operations can affect how it organizes its presence and services in a market. However, the supplied item gives no details about the executive’s responsibilities, the size of the team, or the activities JPMorgan plans to add. It therefore establishes the appointment and expansion direction, but not the operational changes or their likely reach. The development is a business update rather than a reported change to market conditions or financial results.",
+      "uncertainty": "The available report does not identify the executive or specify the position, timing, or planned scale of the Canadian equities expansion.",
+      "sources": [
+        {
+          "name": "Google News: JPMorgan Hires Senior CPPIB Executive as Bank Expands in Can",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEJ5M24tR0I0VjBYZmdBOTJzNWowUjlzX3ZwUVBSdFd4UGdPYnlkUEFIcHY5bk9RVnhVU2ZNNmN4SHB5UEd2YWMybndQM205OWZnME5TSkR3bVNDTXFneHlUVXk3dVJRcS1YLW4yY1g4NmZuMlQ1R1l1ak9uakJ0Y1VVdjhGMXpVYXFfSDEtcGtyWlNJXzVRXzAyeEtIRmxqX3lUTnBycw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7b275128dc06",
+      "publishedAt": "2027-01-02T11:00:00Z",
+      "section": "msft",
+      "label": "Linux Infrastructure",
+      "title": "Microsoft Expands Its Linux Maintainer Team for Hyper-V and Azure",
+      "body": "Phoronix reports that Microsoft has tripled the size of its Hyper-V and Azure Linux maintainer team. A separate Windows Forum item says Linux 7.5 adds four Microsoft engineers to the maintainer roster. The reports point to a larger Microsoft presence in maintaining Linux components associated with its virtualization and cloud platforms. For businesses running Linux workloads alongside Microsoft infrastructure, kernel-level maintenance can matter to compatibility, support and operational continuity; a larger engineering contribution may also signal continued work on those environments. The development is relevant to cloud and enterprise technology buyers because Linux support is part of the practical fit of Azure and Hyper-V. The reports do not quantify any product or customer impact. This is an engineering and ecosystem development, not a disclosed change to services or commercial terms.",
+      "uncertainty": "The reports do not establish what effect the expanded maintainer team will have on Linux support, Microsoft products or customers.",
+      "sources": [
+        {
+          "name": "Google News: Microsoft Triples The Size Of Their Hyper-V / Azure Linux Ma",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByem1BYlBwazFJTnN1Tm9Jc2FBVzZnVFRtc3RsWlF1ZGFUR3JEbUFFdzJKNlRiWnY2Umh4V1l2TUNyeEVQbktmT3VtVmU2XzhQTkFJd2gyckpJYk5pQ0VuQklLQWlPZjFtekE?oc=5"
+        },
+        {
+          "name": "Google News: Linux 7.5 Adds Four Microsoft Engineers to Hyper-V and Azure",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnphTjB0eGhCcVNIVTRoNy0xcFdsZm5JaXJodWxpMGFVTEY5d2xhRmpPemtib1pBaE5yd2ZBV1BvbWUwRElyRDAyWi1vOFBjb3VUTnk0cjZfTWJzVWFOU3ptRTRQa3FTR2hWRGFFM1ZWY1J0MDl6MXFnU1ZtazNPUllIOFg1WGdWS1FCUGs5RXpQRjNZZzQ2bW50WkZvdTBnaFdxOWhXT2JXV0pJbjJ5WUdmcndmZnc?oc=5"
+        }
+      ]
+    },
     {
       "id": "433823dfb4de",
       "publishedAt": "2027-01-02T03:00:00Z",
