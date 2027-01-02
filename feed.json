@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:44:28Z",
+  "generatedAt": "2027-01-02T03:28:32Z",
   "nasdaq": {
     "values": [
       24429.880859375,
@@ -33,7 +33,7 @@
       24729.8203125,
       24493.169921875
     ],
-    "caption": "The Nasdaq Composite is down 0.96%, as headlines flag stock-market risk and jobs data as potential influences on U.S. stocks."
+    "caption": "The Nasdaq Composite fell 0.96%; headlines cited escalating Iran-related tensions, higher oil prices and falling bitcoin, but did not establish a direct cause."
   },
   "jpm": {
     "values": [
@@ -106,6 +106,29 @@
     "caption": ""
   },
   "entries": [
+    {
+      "id": "433823dfb4de",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "section": "hourly",
+      "label": "Geopolitical Markets",
+      "title": "Iran Strike Reports Move Oil and Digital Assets",
+      "body": "Reports of new U.S. and Israeli strikes on Iran have become an immediate market focus. MarketWatch reported that oil jumped in offshore trading while bitcoin slid after the strikes; Bitcoin Magazine reported bitcoin falling to $47,000. Barron's described markets as facing a rocky start to 2027. The moves put energy prices and risk appetite in view: higher oil can increase fuel and operating-cost pressures for businesses, while sharp crypto losses signal volatility in a risk-sensitive asset class. For U.S. markets, the key issue is whether geopolitical developments sustain energy-price pressure or prompt broader repricing across assets. The supplied reports do not establish an effect on U.S. consumer prices or company costs.",
+      "uncertainty": "It is not yet known whether the reported oil-price move will persist or affect U.S. consumer prices and business costs.",
+      "sources": [
+        {
+          "name": "Google News: Oil jumps in offshore trading, bitcoin slides as U.S. and Is",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5"
+        },
+        {
+          "name": "Google News: Bitcoin Price Falls to $47,000 After U.S. and Israel Strike ",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hZjJLN01DUE9CVDNTVE1RT0hiNlVqQ3VjRy1nOTR1WnRBYTJlaWFiSFVZU2ZRUS1kUzhNd1ZmUUJSMnZCZzJmNXJnOFRHUmxESFByeTVYYzZkWHhOenR0Vy1JU2VWZFBadUlJWnJBSU52dEYtakRod3hodTU?oc=5"
+        },
+        {
+          "name": "Google News: The Iran War Reignites. Markets Face a Rocky Start to 2027. ",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5"
+        }
+      ]
+    },
     {
       "id": "7647750f87cb",
       "publishedAt": "2027-01-01T22:00:00Z",
